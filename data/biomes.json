@@ -1,0 +1,1079 @@
+{
+  "biomes": [
+    {
+      "id": "crypt",
+      "name": "Ash Crypt",
+      "first": 1,
+      "last": 10,
+      "floor": "floor",
+      "rim": [
+        0.78,
+        0.74,
+        0.8
+      ],
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "music": "music",
+      "hazard": "risen",
+      "hazard_from": 6,
+      "hazard_name": "Restless Graves",
+      "hazard_blurb": "From stage 6, husks claw up out of the ground. A ring marks the spot first.",
+      "props": [
+        [
+          [
+            "td:65",
+            0,
+            0
+          ],
+          [
+            "td:65",
+            20,
+            4
+          ],
+          [
+            "td:65",
+            9,
+            18
+          ]
+        ],
+        [
+          [
+            "td:65",
+            0,
+            0
+          ],
+          [
+            "td:64",
+            18,
+            -2
+          ]
+        ],
+        [
+          [
+            "td:76",
+            0,
+            0
+          ],
+          [
+            "td:77",
+            16,
+            0
+          ],
+          [
+            "td:78",
+            32,
+            0
+          ]
+        ],
+        [
+          [
+            "td:82",
+            0,
+            0
+          ],
+          [
+            "td:82",
+            13,
+            3
+          ],
+          [
+            "td:73",
+            4,
+            16
+          ]
+        ],
+        [
+          [
+            "td:14",
+            0,
+            0
+          ],
+          [
+            "td:14",
+            16,
+            0
+          ],
+          [
+            "td:24",
+            30,
+            6
+          ]
+        ],
+        [
+          [
+            "td:64",
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            "td:6",
+            0,
+            0
+          ],
+          [
+            "td:18",
+            0,
+            16
+          ],
+          [
+            "td:24",
+            15,
+            18
+          ]
+        ],
+        [
+          [
+            "td:67",
+            0,
+            0
+          ],
+          [
+            "td:66",
+            17,
+            4
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "forge",
+      "name": "Ember Forge",
+      "first": 11,
+      "last": 20,
+      "floor": "floor_forge",
+      "rim": [
+        1.0,
+        0.72,
+        0.62
+      ],
+      "tint": [
+        1.0,
+        0.86,
+        0.78
+      ],
+      "music": "music_forge",
+      "hazard": "lava",
+      "hazard_from": 11,
+      "hazard_name": "Lava Cracks",
+      "hazard_blurb": "Cracks glow near you, then burst. Step off the glowing ring.",
+      "props": [
+        [
+          [
+            "td:74",
+            0,
+            0
+          ],
+          [
+            "td:82",
+            16,
+            -3
+          ]
+        ],
+        [
+          [
+            "td:82",
+            0,
+            0
+          ],
+          [
+            "td:82",
+            13,
+            3
+          ],
+          [
+            "td:66",
+            4,
+            16
+          ]
+        ],
+        [
+          [
+            "td:67",
+            0,
+            0
+          ],
+          [
+            "td:66",
+            17,
+            4
+          ]
+        ],
+        [
+          [
+            "td:29",
+            0,
+            0
+          ],
+          [
+            "td:14",
+            16,
+            0
+          ]
+        ],
+        [
+          [
+            "td:6",
+            0,
+            0
+          ],
+          [
+            "td:18",
+            0,
+            16
+          ]
+        ],
+        [
+          [
+            "tw:105",
+            0,
+            0
+          ],
+          [
+            "td:82",
+            14,
+            2
+          ]
+        ],
+        [
+          [
+            "td:74",
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            "td:24",
+            0,
+            0
+          ],
+          [
+            "td:12",
+            16,
+            6
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "frost",
+      "name": "Frost Ruin",
+      "first": 21,
+      "last": 30,
+      "floor": "floor_frost",
+      "rim": [
+        0.82,
+        0.92,
+        1.06
+      ],
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "music": "music_frost",
+      "hazard": "ice",
+      "hazard_from": 21,
+      "hazard_name": "Black Ice",
+      "hazard_blurb": "Pale ice patches: you slide and turn slowly on them. Dash still works.",
+      "props": [
+        [
+          [
+            "sk:6",
+            0,
+            0
+          ],
+          [
+            "sk:18",
+            16,
+            6
+          ]
+        ],
+        [
+          [
+            "sk:7",
+            0,
+            0
+          ],
+          [
+            "sk:19",
+            14,
+            4
+          ]
+        ],
+        [
+          [
+            "sk:81",
+            0,
+            0
+          ],
+          [
+            "sk:81",
+            14,
+            6
+          ]
+        ],
+        [
+          [
+            "sk:69",
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            "sk:6",
+            0,
+            0
+          ],
+          [
+            "sk:6",
+            18,
+            2
+          ],
+          [
+            "sk:18",
+            8,
+            16
+          ]
+        ],
+        [
+          [
+            "td:6",
+            0,
+            0
+          ],
+          [
+            "td:18",
+            0,
+            16
+          ],
+          [
+            "sk:81",
+            15,
+            18
+          ]
+        ],
+        [
+          [
+            "sk:19",
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            "td:64",
+            0,
+            0
+          ],
+          [
+            "sk:18",
+            16,
+            4
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "bog",
+      "name": "Rotmire Bog",
+      "first": 31,
+      "last": 40,
+      "floor": "floor_bog",
+      "rim": [
+        0.55,
+        0.7,
+        0.5
+      ],
+      "tint": [
+        0.58,
+        0.7,
+        0.5
+      ],
+      "music": "music_bog",
+      "hazard": "poison",
+      "hazard_from": 31,
+      "hazard_name": "Poison Pools",
+      "hazard_blurb": "Green pools sting if you stand in them. Passing through quickly is safe.",
+      "props": [
+        [
+          [
+            "tw:29",
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            "tw:4",
+            0,
+            0
+          ],
+          [
+            "tw:16",
+            16,
+            4
+          ]
+        ],
+        [
+          [
+            "tw:106",
+            0,
+            0
+          ],
+          [
+            "tw:29",
+            18,
+            -2
+          ]
+        ],
+        [
+          [
+            "tw:5",
+            0,
+            0
+          ],
+          [
+            "tw:5",
+            14,
+            6
+          ]
+        ],
+        [
+          [
+            "td:65",
+            0,
+            0
+          ],
+          [
+            "tw:29",
+            16,
+            6
+          ]
+        ],
+        [
+          [
+            "tw:28",
+            0,
+            0
+          ],
+          [
+            "tw:4",
+            14,
+            6
+          ],
+          [
+            "tw:5",
+            6,
+            18
+          ]
+        ],
+        [
+          [
+            "tw:16",
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            "tw:106",
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "sky",
+      "name": "Sky Spire",
+      "first": 41,
+      "last": 50,
+      "floor": "floor_sky",
+      "rim": [
+        0.95,
+        0.95,
+        1.08
+      ],
+      "tint": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "music": "music_sky",
+      "hazard": "rocks",
+      "hazard_from": 41,
+      "hazard_name": "Falling Stones",
+      "hazard_blurb": "A shadow grows where a stone will land. Foes under it get hit too.",
+      "props": [
+        [
+          [
+            "td:6",
+            0,
+            0
+          ],
+          [
+            "td:18",
+            0,
+            16
+          ]
+        ],
+        [
+          [
+            "td:64",
+            0,
+            0
+          ],
+          [
+            "td:29",
+            18,
+            -2
+          ]
+        ],
+        [
+          [
+            "td:6",
+            0,
+            0
+          ],
+          [
+            "td:18",
+            0,
+            16
+          ],
+          [
+            "td:6",
+            22,
+            0
+          ],
+          [
+            "td:18",
+            22,
+            16
+          ]
+        ],
+        [
+          [
+            "td:29",
+            0,
+            0
+          ],
+          [
+            "td:28",
+            16,
+            0
+          ]
+        ],
+        [
+          [
+            "td:24",
+            0,
+            0
+          ],
+          [
+            "sk:81",
+            16,
+            6
+          ]
+        ],
+        [
+          [
+            "td:64",
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            "td:56",
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            "td:14",
+            0,
+            0
+          ],
+          [
+            "td:29",
+            16,
+            0
+          ],
+          [
+            "td:14",
+            32,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "void",
+      "name": "The Void",
+      "first": 51,
+      "last": 60,
+      "floor": "floor_void",
+      "rim": [
+        0.55,
+        0.45,
+        0.82
+      ],
+      "tint": [
+        0.7,
+        0.6,
+        0.95
+      ],
+      "music": "music_void",
+      "hazard": "dark",
+      "hazard_from": 51,
+      "hazard_name": "Deep Dark",
+      "hazard_blurb": "You see only what is close. Telegraphs still glow through the dark.",
+      "props": [
+        [
+          [
+            "td:64",
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            "td:65",
+            0,
+            0
+          ],
+          [
+            "td:65",
+            20,
+            4
+          ]
+        ],
+        [
+          [
+            "td:6",
+            0,
+            0
+          ],
+          [
+            "td:18",
+            0,
+            16
+          ]
+        ],
+        [
+          [
+            "td:56",
+            0,
+            0
+          ],
+          [
+            "td:24",
+            16,
+            6
+          ]
+        ],
+        [
+          [
+            "td:67",
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            "td:64",
+            0,
+            0
+          ],
+          [
+            "td:56",
+            18,
+            4
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "reliquary",
+      "name": "Sunken Reliquary",
+      "first": 61,
+      "last": 70,
+      "floor": "floor_reliquary",
+      "rim": [
+        0.45,
+        0.88,
+        0.82
+      ],
+      "tint": [
+        0.82,
+        0.96,
+        0.94
+      ],
+      "music": "music_bog",
+      "hazard": "poison",
+      "hazard_from": 61,
+      "hazard_name": "Brine Geysers",
+      "hazard_blurb": "Corrosive brine pools bubble up across the vault floor. Dash across them quickly.",
+      "props": [
+        [
+          [
+            "tw:29",
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            "td:64",
+            0,
+            0
+          ],
+          [
+            "tw:29",
+            18,
+            -2
+          ]
+        ],
+        [
+          [
+            "td:6",
+            0,
+            0
+          ],
+          [
+            "td:18",
+            0,
+            16
+          ]
+        ],
+        [
+          [
+            "td:65",
+            0,
+            0
+          ],
+          [
+            "tw:29",
+            16,
+            6
+          ]
+        ],
+        [
+          [
+            "td:56",
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            "td:67",
+            0,
+            0
+          ],
+          [
+            "td:66",
+            17,
+            4
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "bastion",
+      "name": "Stormspire Bastion",
+      "first": 71,
+      "last": 80,
+      "floor": "floor_bastion",
+      "rim": [
+        0.58,
+        0.78,
+        1.08
+      ],
+      "tint": [
+        0.88,
+        0.94,
+        1.0
+      ],
+      "music": "music_sky",
+      "hazard": "rocks",
+      "hazard_from": 71,
+      "hazard_name": "Fulminant Debris",
+      "hazard_blurb": "Charged spire masonry crashes from above. Watch the growing shadow rings.",
+      "props": [
+        [
+          [
+            "td:6",
+            0,
+            0
+          ],
+          [
+            "td:18",
+            0,
+            16
+          ]
+        ],
+        [
+          [
+            "td:64",
+            0,
+            0
+          ],
+          [
+            "td:29",
+            18,
+            -2
+          ]
+        ],
+        [
+          [
+            "td:6",
+            0,
+            0
+          ],
+          [
+            "td:18",
+            0,
+            16
+          ],
+          [
+            "td:6",
+            22,
+            0
+          ],
+          [
+            "td:18",
+            22,
+            16
+          ]
+        ],
+        [
+          [
+            "td:29",
+            0,
+            0
+          ],
+          [
+            "td:28",
+            16,
+            0
+          ]
+        ],
+        [
+          [
+            "td:56",
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            "td:14",
+            0,
+            0
+          ],
+          [
+            "td:29",
+            16,
+            0
+          ],
+          [
+            "td:14",
+            32,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "sanctum",
+      "name": "Voidrift Sanctum",
+      "first": 81,
+      "last": 90,
+      "floor": "floor_sanctum",
+      "rim": [
+        0.92,
+        0.42,
+        0.78
+      ],
+      "tint": [
+        0.92,
+        0.78,
+        0.98
+      ],
+      "music": "music_void",
+      "hazard": "risen",
+      "hazard_from": 81,
+      "hazard_name": "Rift Incursions",
+      "hazard_blurb": "Dimensional fissures tear open beneath your feet, disgorging void-touched husks.",
+      "props": [
+        [
+          [
+            "td:64",
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            "td:65",
+            0,
+            0
+          ],
+          [
+            "td:65",
+            20,
+            4
+          ]
+        ],
+        [
+          [
+            "td:6",
+            0,
+            0
+          ],
+          [
+            "td:18",
+            0,
+            16
+          ]
+        ],
+        [
+          [
+            "td:56",
+            0,
+            0
+          ],
+          [
+            "td:24",
+            16,
+            6
+          ]
+        ],
+        [
+          [
+            "td:67",
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            "td:64",
+            0,
+            0
+          ],
+          [
+            "td:56",
+            18,
+            4
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "crucible",
+      "name": "Astral Crucible",
+      "first": 91,
+      "last": 100,
+      "floor": "floor_crucible",
+      "rim": [
+        1.05,
+        0.86,
+        0.48
+      ],
+      "tint": [
+        1.0,
+        0.95,
+        0.85
+      ],
+      "music": "music_forge",
+      "hazard": "lava",
+      "hazard_from": 91,
+      "hazard_name": "Solar Fissures",
+      "hazard_blurb": "Starfire vents ignite near your position and erupt in searing solar pillars.",
+      "props": [
+        [
+          [
+            "td:74",
+            0,
+            0
+          ],
+          [
+            "td:82",
+            16,
+            -3
+          ]
+        ],
+        [
+          [
+            "td:82",
+            0,
+            0
+          ],
+          [
+            "td:82",
+            13,
+            3
+          ],
+          [
+            "td:66",
+            4,
+            16
+          ]
+        ],
+        [
+          [
+            "td:67",
+            0,
+            0
+          ],
+          [
+            "td:66",
+            17,
+            4
+          ]
+        ],
+        [
+          [
+            "td:29",
+            0,
+            0
+          ],
+          [
+            "td:14",
+            16,
+            0
+          ]
+        ],
+        [
+          [
+            "td:6",
+            0,
+            0
+          ],
+          [
+            "td:18",
+            0,
+            16
+          ]
+        ],
+        [
+          [
+            "td:74",
+            0,
+            0
+          ]
+        ]
+      ]
+    }
+  ]
+}

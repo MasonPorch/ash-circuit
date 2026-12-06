@@ -1,0 +1,6244 @@
+{
+  "stages": [
+    {
+      "id": 1,
+      "name": "First Ash",
+      "clear": 100,
+      "boss": "",
+      "reward": 10,
+      "cap": 10,
+      "drafts": [
+        35,
+        80
+      ],
+      "waves": [
+        {
+          "until": 35,
+          "interval": 1.6,
+          "mix": {
+            "basic": 5
+          }
+        },
+        {
+          "until": 70,
+          "interval": 1.35,
+          "mix": {
+            "basic": 5,
+            "fast": 1
+          }
+        },
+        {
+          "until": 100,
+          "interval": 1.2,
+          "mix": {
+            "basic": 4,
+            "fast": 1
+          }
+        }
+      ],
+      "biome": "crypt",
+      "affix_chance": 0.0
+    },
+    {
+      "id": 2,
+      "name": "Husk Path",
+      "clear": 135,
+      "boss": "",
+      "reward": 12,
+      "cap": 14,
+      "drafts": [
+        36,
+        83
+      ],
+      "waves": [
+        {
+          "until": 45,
+          "interval": 1.41,
+          "mix": {
+            "basic": 5
+          }
+        },
+        {
+          "until": 90,
+          "interval": 1.24,
+          "mix": {
+            "basic": 4,
+            "fast": 1
+          }
+        },
+        {
+          "until": 135,
+          "interval": 1.16,
+          "mix": {
+            "basic": 4,
+            "fast": 1
+          }
+        }
+      ],
+      "biome": "crypt",
+      "affix_chance": 0.0
+    },
+    {
+      "id": 3,
+      "name": "Swift Lane",
+      "clear": 115,
+      "boss": "",
+      "reward": 14,
+      "cap": 14,
+      "drafts": [
+        36,
+        71
+      ],
+      "waves": [
+        {
+          "until": 39,
+          "interval": 1.4,
+          "mix": {
+            "basic": 4,
+            "fast": 1
+          }
+        },
+        {
+          "until": 77,
+          "interval": 1.23,
+          "mix": {
+            "basic": 4,
+            "fast": 1
+          }
+        },
+        {
+          "until": 115,
+          "interval": 1.15,
+          "mix": {
+            "basic": 4,
+            "fast": 1
+          }
+        }
+      ],
+      "biome": "crypt",
+      "affix_chance": 0.0
+    },
+    {
+      "id": 4,
+      "name": "Lantern Row",
+      "clear": 125,
+      "boss": "",
+      "reward": 16,
+      "cap": 14,
+      "drafts": [
+        36,
+        77
+      ],
+      "waves": [
+        {
+          "until": 42,
+          "interval": 1.38,
+          "mix": {
+            "basic": 4,
+            "fast": 1
+          }
+        },
+        {
+          "until": 83,
+          "interval": 1.21,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1
+          }
+        },
+        {
+          "until": 125,
+          "interval": 1.13,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1
+          }
+        }
+      ],
+      "biome": "crypt",
+      "affix_chance": 0.0
+    },
+    {
+      "id": 5,
+      "name": "Warden's Step",
+      "clear": 100,
+      "boss": "boss",
+      "reward": 18,
+      "cap": 14,
+      "drafts": [
+        28,
+        62
+      ],
+      "waves": [
+        {
+          "until": 34,
+          "interval": 1.25,
+          "mix": {
+            "basic": 4,
+            "fast": 1
+          }
+        },
+        {
+          "until": 67,
+          "interval": 1.09,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1
+          }
+        },
+        {
+          "until": 100,
+          "interval": 1.02,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1
+          }
+        }
+      ],
+      "boss_hp_mult": 1.1,
+      "biome": "crypt",
+      "affix_chance": 0.0
+    },
+    {
+      "id": 6,
+      "name": "Split Yard",
+      "clear": 115,
+      "boss": "",
+      "reward": 20,
+      "cap": 16,
+      "drafts": [
+        36,
+        71
+      ],
+      "waves": [
+        {
+          "until": 39,
+          "interval": 1.01,
+          "mix": {
+            "basic": 4,
+            "fast": 1
+          }
+        },
+        {
+          "until": 77,
+          "interval": 0.87,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1,
+            "ranged": 1,
+            "splitter": 1
+          }
+        },
+        {
+          "until": 115,
+          "interval": 0.82,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1,
+            "ranged": 1,
+            "splitter": 1
+          }
+        }
+      ],
+      "biome": "crypt",
+      "affix_chance": 0.0
+    },
+    {
+      "id": 7,
+      "name": "Spark Alley",
+      "clear": 125,
+      "boss": "",
+      "reward": 22,
+      "cap": 16,
+      "drafts": [
+        36,
+        77
+      ],
+      "waves": [
+        {
+          "until": 42,
+          "interval": 1.0,
+          "mix": {
+            "basic": 4,
+            "fast": 1
+          }
+        },
+        {
+          "until": 83,
+          "interval": 0.86,
+          "mix": {
+            "basic": 3.88,
+            "fast": 1,
+            "tank": 1,
+            "ranged": 2,
+            "splitter": 1,
+            "summoner": 0.48
+          }
+        },
+        {
+          "until": 125,
+          "interval": 0.8,
+          "mix": {
+            "basic": 3.88,
+            "fast": 1,
+            "tank": 1,
+            "ranged": 2,
+            "splitter": 1,
+            "summoner": 0.48
+          }
+        }
+      ],
+      "biome": "crypt",
+      "affix_chance": 0.0
+    },
+    {
+      "id": 8,
+      "name": "Bulwark Line",
+      "clear": 135,
+      "boss": "",
+      "reward": 24,
+      "cap": 16,
+      "drafts": [
+        36,
+        83
+      ],
+      "waves": [
+        {
+          "until": 45,
+          "interval": 0.99,
+          "mix": {
+            "basic": 4,
+            "fast": 1
+          }
+        },
+        {
+          "until": 90,
+          "interval": 0.86,
+          "mix": {
+            "basic": 3.88,
+            "fast": 1,
+            "tank": 1,
+            "ranged": 2,
+            "splitter": 1,
+            "summoner": 0.48
+          }
+        },
+        {
+          "until": 135,
+          "interval": 0.8,
+          "mix": {
+            "basic": 3.88,
+            "fast": 1,
+            "tank": 1,
+            "ranged": 2,
+            "splitter": 1,
+            "summoner": 0.48
+          }
+        }
+      ],
+      "biome": "crypt",
+      "affix_chance": 0.02
+    },
+    {
+      "id": 9,
+      "name": "Kindling Court",
+      "clear": 115,
+      "boss": "",
+      "reward": 26,
+      "cap": 16,
+      "drafts": [
+        36,
+        71
+      ],
+      "waves": [
+        {
+          "until": 39,
+          "interval": 1.02,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1
+          }
+        },
+        {
+          "until": 77,
+          "interval": 0.89,
+          "mix": {
+            "basic": 3.68,
+            "fast": 1,
+            "tank": 1,
+            "ranged": 2,
+            "splitter": 1,
+            "summoner": 0.8,
+            "archer": 0.48
+          }
+        },
+        {
+          "until": 115,
+          "interval": 0.83,
+          "mix": {
+            "basic": 3.68,
+            "fast": 1,
+            "tank": 1,
+            "ranged": 2,
+            "splitter": 1,
+            "summoner": 0.8,
+            "archer": 0.48
+          }
+        }
+      ],
+      "biome": "crypt",
+      "affix_chance": 0.023
+    },
+    {
+      "id": 10,
+      "name": "Cinder Gate",
+      "clear": 100,
+      "boss": "cinder",
+      "reward": 28,
+      "cap": 14,
+      "drafts": [
+        28,
+        62
+      ],
+      "waves": [
+        {
+          "until": 34,
+          "interval": 1.27,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1
+          }
+        },
+        {
+          "until": 67,
+          "interval": 1.1,
+          "mix": {
+            "basic": 3.68,
+            "fast": 1,
+            "tank": 1,
+            "ranged": 1,
+            "splitter": 1,
+            "summoner": 0.8,
+            "archer": 0.48
+          }
+        },
+        {
+          "until": 100,
+          "interval": 1.02,
+          "mix": {
+            "basic": 3.68,
+            "fast": 1,
+            "tank": 1,
+            "ranged": 1,
+            "splitter": 1,
+            "summoner": 0.8,
+            "archer": 0.48
+          }
+        }
+      ],
+      "boss_hp_mult": 0.72,
+      "biome": "crypt",
+      "affix_chance": 0.026
+    },
+    {
+      "id": 11,
+      "name": "Ash Mile",
+      "clear": 135,
+      "boss": "",
+      "reward": 30,
+      "cap": 14,
+      "drafts": [
+        36,
+        83
+      ],
+      "waves": [
+        {
+          "until": 45,
+          "interval": 1.25,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1
+          }
+        },
+        {
+          "until": 90,
+          "interval": 1.08,
+          "mix": {
+            "basic": 3.68,
+            "fast": 1,
+            "tank": 1,
+            "ranged": 1,
+            "splitter": 1,
+            "bomber": 0.48,
+            "summoner": 0.4,
+            "archer": 0.4
+          }
+        },
+        {
+          "until": 135,
+          "interval": 1.0,
+          "mix": {
+            "basic": 3.68,
+            "fast": 1,
+            "tank": 1,
+            "ranged": 1,
+            "splitter": 1,
+            "bomber": 0.48,
+            "summoner": 0.4,
+            "archer": 0.4
+          }
+        }
+      ],
+      "biome": "forge",
+      "affix_chance": 0.028
+    },
+    {
+      "id": 12,
+      "name": "Swarm Cut",
+      "clear": 115,
+      "boss": "",
+      "reward": 32,
+      "cap": 14,
+      "drafts": [
+        36,
+        71
+      ],
+      "waves": [
+        {
+          "until": 39,
+          "interval": 1.23,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1
+          }
+        },
+        {
+          "until": 77,
+          "interval": 1.06,
+          "mix": {
+            "basic": 3.68,
+            "fast": 1,
+            "tank": 1,
+            "ranged": 1,
+            "splitter": 1,
+            "elite": 1,
+            "bomber": 0.48,
+            "summoner": 0.4,
+            "archer": 0.4
+          }
+        },
+        {
+          "until": 115,
+          "interval": 0.98,
+          "mix": {
+            "basic": 3.68,
+            "fast": 1,
+            "tank": 1,
+            "ranged": 1,
+            "splitter": 1,
+            "elite": 1,
+            "bomber": 0.48,
+            "summoner": 0.4,
+            "archer": 0.4
+          }
+        }
+      ],
+      "biome": "forge",
+      "affix_chance": 0.031
+    },
+    {
+      "id": 13,
+      "name": "Elite Watch",
+      "clear": 125,
+      "boss": "",
+      "reward": 34,
+      "cap": 14,
+      "drafts": [
+        36,
+        77
+      ],
+      "waves": [
+        {
+          "until": 42,
+          "interval": 1.22,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1
+          }
+        },
+        {
+          "until": 83,
+          "interval": 1.05,
+          "mix": {
+            "basic": 3.43,
+            "fast": 1,
+            "tank": 1,
+            "ranged": 1,
+            "splitter": 1,
+            "elite": 1,
+            "bomber": 0.8,
+            "ember_mite": 0.67,
+            "summoner": 0.4,
+            "archer": 0.4
+          }
+        },
+        {
+          "until": 125,
+          "interval": 0.97,
+          "mix": {
+            "basic": 3.43,
+            "fast": 1,
+            "tank": 1,
+            "ranged": 1,
+            "splitter": 1,
+            "elite": 1,
+            "bomber": 0.8,
+            "ember_mite": 0.67,
+            "summoner": 0.4,
+            "archer": 0.4
+          }
+        }
+      ],
+      "biome": "forge",
+      "affix_chance": 0.034
+    },
+    {
+      "id": 14,
+      "name": "Broken Ring",
+      "clear": 135,
+      "boss": "",
+      "reward": 36,
+      "cap": 14,
+      "drafts": [
+        36,
+        83
+      ],
+      "waves": [
+        {
+          "until": 45,
+          "interval": 1.2,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1
+          }
+        },
+        {
+          "until": 90,
+          "interval": 1.03,
+          "mix": {
+            "basic": 3.43,
+            "fast": 1,
+            "tank": 1,
+            "ranged": 1,
+            "splitter": 1,
+            "elite": 1,
+            "bomber": 0.8,
+            "ember_mite": 0.67,
+            "summoner": 0.4,
+            "archer": 0.4
+          }
+        },
+        {
+          "until": 135,
+          "interval": 0.95,
+          "mix": {
+            "basic": 3.43,
+            "fast": 1,
+            "tank": 1,
+            "ranged": 1,
+            "splitter": 1,
+            "elite": 1,
+            "bomber": 0.8,
+            "ember_mite": 0.67,
+            "summoner": 0.4,
+            "archer": 0.4
+          }
+        }
+      ],
+      "biome": "forge",
+      "affix_chance": 0.037
+    },
+    {
+      "id": 15,
+      "name": "Warden's Return",
+      "clear": 100,
+      "boss": "mimic",
+      "reward": 38,
+      "cap": 16,
+      "drafts": [
+        28,
+        62
+      ],
+      "waves": [
+        {
+          "until": 34,
+          "interval": 1.18,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1
+          }
+        },
+        {
+          "until": 67,
+          "interval": 1.01,
+          "mix": {
+            "basic": 3.32,
+            "fast": 1,
+            "tank": 1,
+            "ranged": 1,
+            "splitter": 1,
+            "elite": 1,
+            "bomber": 0.8,
+            "ember_mite": 1.12,
+            "summoner": 0.4,
+            "archer": 0.4
+          }
+        },
+        {
+          "until": 100,
+          "interval": 0.93,
+          "mix": {
+            "basic": 3.32,
+            "fast": 1,
+            "tank": 1,
+            "ranged": 1,
+            "splitter": 1,
+            "elite": 1,
+            "bomber": 0.8,
+            "ember_mite": 1.12,
+            "summoner": 0.4,
+            "archer": 0.4
+          }
+        }
+      ],
+      "boss_hp_mult": 1.0,
+      "biome": "forge",
+      "affix_chance": 0.04
+    },
+    {
+      "id": 16,
+      "name": "Pyre Road",
+      "clear": 125,
+      "boss": "",
+      "reward": 40,
+      "cap": 16,
+      "drafts": [
+        36,
+        77
+      ],
+      "waves": [
+        {
+          "until": 42,
+          "interval": 1.16,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1
+          }
+        },
+        {
+          "until": 83,
+          "interval": 0.99,
+          "mix": {
+            "basic": 3.2,
+            "fast": 1,
+            "tank": 1,
+            "ranged": 1,
+            "splitter": 1,
+            "elite": 1,
+            "bomber": 0.8,
+            "ember_mite": 1.12,
+            "shield": 0.48,
+            "summoner": 0.4,
+            "archer": 0.4
+          }
+        },
+        {
+          "until": 125,
+          "interval": 0.91,
+          "mix": {
+            "basic": 3.2,
+            "fast": 1,
+            "tank": 1,
+            "ranged": 1,
+            "splitter": 1,
+            "elite": 1,
+            "bomber": 0.8,
+            "ember_mite": 1.12,
+            "shield": 0.48,
+            "summoner": 0.4,
+            "archer": 0.4
+          }
+        }
+      ],
+      "biome": "forge",
+      "affix_chance": 0.042
+    },
+    {
+      "id": 17,
+      "name": "Coin Vein",
+      "clear": 135,
+      "boss": "",
+      "reward": 42,
+      "cap": 16,
+      "drafts": [
+        36,
+        83
+      ],
+      "waves": [
+        {
+          "until": 45,
+          "interval": 1.14,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1
+          }
+        },
+        {
+          "until": 90,
+          "interval": 0.97,
+          "mix": {
+            "basic": 3.2,
+            "fast": 1,
+            "tank": 1,
+            "ranged": 1,
+            "splitter": 1,
+            "elite": 1,
+            "bomber": 0.8,
+            "ember_mite": 1.12,
+            "shield": 0.48,
+            "summoner": 0.4,
+            "archer": 0.4
+          }
+        },
+        {
+          "until": 135,
+          "interval": 0.89,
+          "mix": {
+            "basic": 3.2,
+            "fast": 1,
+            "tank": 1,
+            "ranged": 1,
+            "splitter": 1,
+            "elite": 1,
+            "bomber": 0.8,
+            "ember_mite": 1.12,
+            "shield": 0.48,
+            "summoner": 0.4,
+            "archer": 0.4
+          }
+        }
+      ],
+      "biome": "forge",
+      "affix_chance": 0.045
+    },
+    {
+      "id": 18,
+      "name": "Long Ember",
+      "clear": 115,
+      "boss": "",
+      "reward": 44,
+      "cap": 16,
+      "drafts": [
+        36,
+        71
+      ],
+      "waves": [
+        {
+          "until": 39,
+          "interval": 1.13,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1
+          }
+        },
+        {
+          "until": 77,
+          "interval": 0.96,
+          "mix": {
+            "basic": 3.12,
+            "fast": 2,
+            "tank": 1,
+            "ranged": 2,
+            "splitter": 1,
+            "elite": 1,
+            "bomber": 0.8,
+            "ember_mite": 1.12,
+            "shield": 0.8,
+            "summoner": 0.4,
+            "archer": 0.4
+          }
+        },
+        {
+          "until": 115,
+          "interval": 0.88,
+          "mix": {
+            "basic": 3.12,
+            "fast": 2,
+            "tank": 1,
+            "ranged": 2,
+            "splitter": 1,
+            "elite": 1,
+            "bomber": 0.8,
+            "ember_mite": 1.12,
+            "shield": 0.8,
+            "summoner": 0.4,
+            "archer": 0.4
+          }
+        }
+      ],
+      "biome": "forge",
+      "affix_chance": 0.048
+    },
+    {
+      "id": 19,
+      "name": "Night Circuit",
+      "clear": 125,
+      "boss": "",
+      "reward": 46,
+      "cap": 16,
+      "drafts": [
+        36,
+        77
+      ],
+      "waves": [
+        {
+          "until": 42,
+          "interval": 1.11,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1
+          }
+        },
+        {
+          "until": 83,
+          "interval": 0.94,
+          "mix": {
+            "basic": 3.12,
+            "fast": 2,
+            "tank": 1,
+            "ranged": 2,
+            "splitter": 1,
+            "elite": 1,
+            "bomber": 0.8,
+            "ember_mite": 1.12,
+            "shield": 0.8,
+            "summoner": 0.4,
+            "archer": 0.4
+          }
+        },
+        {
+          "until": 125,
+          "interval": 0.86,
+          "mix": {
+            "basic": 3.12,
+            "fast": 2,
+            "tank": 1,
+            "ranged": 2,
+            "splitter": 1,
+            "elite": 1,
+            "bomber": 0.8,
+            "ember_mite": 1.12,
+            "shield": 0.8,
+            "summoner": 0.4,
+            "archer": 0.4
+          }
+        }
+      ],
+      "biome": "forge",
+      "affix_chance": 0.051
+    },
+    {
+      "id": 20,
+      "name": "Cinder Crown",
+      "clear": 100,
+      "boss": "cinder",
+      "reward": 48,
+      "cap": 16,
+      "drafts": [
+        28,
+        62
+      ],
+      "waves": [
+        {
+          "until": 34,
+          "interval": 1.09,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1
+          }
+        },
+        {
+          "until": 67,
+          "interval": 0.92,
+          "mix": {
+            "basic": 3.12,
+            "fast": 2,
+            "tank": 1,
+            "ranged": 2,
+            "splitter": 1,
+            "elite": 1,
+            "bomber": 0.8,
+            "ember_mite": 1.12,
+            "shield": 0.8,
+            "summoner": 0.4,
+            "archer": 0.4
+          }
+        },
+        {
+          "until": 100,
+          "interval": 0.84,
+          "mix": {
+            "basic": 3.12,
+            "fast": 2,
+            "tank": 1,
+            "ranged": 2,
+            "splitter": 1,
+            "elite": 1,
+            "bomber": 0.8,
+            "ember_mite": 1.12,
+            "shield": 0.8,
+            "summoner": 0.4,
+            "archer": 0.4
+          }
+        }
+      ],
+      "boss_hp_mult": 0.8,
+      "biome": "forge",
+      "affix_chance": 0.054
+    },
+    {
+      "id": 21,
+      "name": "Inferno Mile",
+      "clear": 130,
+      "boss": "",
+      "reward": 50,
+      "cap": 16,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 43,
+          "interval": 1.07,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1
+          }
+        },
+        {
+          "until": 87,
+          "interval": 0.9,
+          "mix": {
+            "basic": 3.64,
+            "fast": 2,
+            "tank": 1,
+            "ranged": 2,
+            "splitter": 1,
+            "elite": 1,
+            "ram": 0.48,
+            "bomber": 0.4,
+            "ember_mite": 0.56
+          }
+        },
+        {
+          "until": 130,
+          "interval": 0.82,
+          "mix": {
+            "basic": 3.64,
+            "fast": 2,
+            "tank": 1,
+            "ranged": 2,
+            "splitter": 1,
+            "elite": 1,
+            "ram": 0.48,
+            "bomber": 0.4,
+            "ember_mite": 0.56
+          }
+        }
+      ],
+      "biome": "frost",
+      "affix_chance": 0.056
+    },
+    {
+      "id": 22,
+      "name": "Dense Ash",
+      "clear": 135,
+      "boss": "",
+      "reward": 52,
+      "cap": 16,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 45,
+          "interval": 1.05,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1
+          }
+        },
+        {
+          "until": 90,
+          "interval": 0.88,
+          "mix": {
+            "basic": 3.68,
+            "fast": 2,
+            "tank": 1,
+            "ranged": 2,
+            "splitter": 1,
+            "elite": 1,
+            "ram": 0.48,
+            "shield": 0.4,
+            "summoner": 0.4
+          }
+        },
+        {
+          "until": 135,
+          "interval": 0.8,
+          "mix": {
+            "basic": 3.68,
+            "fast": 2,
+            "tank": 1,
+            "ranged": 2,
+            "splitter": 1,
+            "elite": 1,
+            "ram": 0.48,
+            "shield": 0.4,
+            "summoner": 0.4
+          }
+        }
+      ],
+      "biome": "frost",
+      "affix_chance": 0.059
+    },
+    {
+      "id": 23,
+      "name": "Elite Pack",
+      "clear": 140,
+      "boss": "",
+      "reward": 54,
+      "cap": 16,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 47,
+          "interval": 1.04,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1
+          }
+        },
+        {
+          "until": 93,
+          "interval": 0.87,
+          "mix": {
+            "basic": 3.48,
+            "fast": 2,
+            "tank": 1,
+            "ranged": 2,
+            "splitter": 1,
+            "elite": 1,
+            "ram": 0.8,
+            "revenant": 0.48,
+            "archer": 0.4,
+            "bomber": 0.4
+          }
+        },
+        {
+          "until": 140,
+          "interval": 0.79,
+          "mix": {
+            "basic": 3.48,
+            "fast": 2,
+            "tank": 1,
+            "ranged": 2,
+            "splitter": 1,
+            "elite": 1,
+            "ram": 0.8,
+            "revenant": 0.48,
+            "archer": 0.4,
+            "bomber": 0.4
+          }
+        }
+      ],
+      "biome": "frost",
+      "affix_chance": 0.062
+    },
+    {
+      "id": 24,
+      "name": "Red Gate",
+      "clear": 140,
+      "boss": "",
+      "reward": 56,
+      "cap": 16,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 47,
+          "interval": 1.02,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1
+          }
+        },
+        {
+          "until": 93,
+          "interval": 0.85,
+          "mix": {
+            "basic": 3.44,
+            "fast": 2,
+            "tank": 1.5,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.25,
+            "ram": 0.8,
+            "revenant": 0.48,
+            "ember_mite": 0.56,
+            "shield": 0.4
+          }
+        },
+        {
+          "until": 140,
+          "interval": 0.77,
+          "mix": {
+            "basic": 3.44,
+            "fast": 2,
+            "tank": 1.5,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.25,
+            "ram": 0.8,
+            "revenant": 0.48,
+            "ember_mite": 0.56,
+            "shield": 0.4
+          }
+        }
+      ],
+      "biome": "frost",
+      "affix_chance": 0.065
+    },
+    {
+      "id": 25,
+      "name": "Warden Pyre",
+      "clear": 100,
+      "boss": "boss",
+      "reward": 58,
+      "cap": 16,
+      "drafts": [
+        28,
+        62
+      ],
+      "waves": [
+        {
+          "until": 34,
+          "interval": 1.0,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1
+          }
+        },
+        {
+          "until": 67,
+          "interval": 0.83,
+          "mix": {
+            "basic": 3.4,
+            "fast": 2,
+            "tank": 1.75,
+            "ranged": 2,
+            "splitter": 1.75,
+            "elite": 1.5,
+            "ram": 0.8,
+            "revenant": 0.8,
+            "summoner": 0.4,
+            "archer": 0.4
+          }
+        },
+        {
+          "until": 100,
+          "interval": 0.75,
+          "mix": {
+            "basic": 3.4,
+            "fast": 2,
+            "tank": 1.75,
+            "ranged": 2,
+            "splitter": 1.75,
+            "elite": 1.5,
+            "ram": 0.8,
+            "revenant": 0.8,
+            "summoner": 0.4,
+            "archer": 0.4
+          }
+        }
+      ],
+      "boss_hp_mult": 1.05,
+      "biome": "frost",
+      "affix_chance": 0.068
+    },
+    {
+      "id": 26,
+      "name": "Relic Dust",
+      "clear": 140,
+      "boss": "",
+      "reward": 60,
+      "cap": 16,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 47,
+          "interval": 0.98,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1
+          }
+        },
+        {
+          "until": 93,
+          "interval": 0.81,
+          "mix": {
+            "basic": 3.24,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 2,
+            "elite": 1.5,
+            "ram": 0.8,
+            "revenant": 0.8,
+            "wisp": 0.48,
+            "bomber": 0.4,
+            "ember_mite": 0.56
+          }
+        },
+        {
+          "until": 140,
+          "interval": 0.73,
+          "mix": {
+            "basic": 3.24,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 2,
+            "elite": 1.5,
+            "ram": 0.8,
+            "revenant": 0.8,
+            "wisp": 0.48,
+            "bomber": 0.4,
+            "ember_mite": 0.56
+          }
+        }
+      ],
+      "biome": "frost",
+      "affix_chance": 0.07
+    },
+    {
+      "id": 27,
+      "name": "Last Swarm",
+      "clear": 140,
+      "boss": "",
+      "reward": 62,
+      "cap": 16,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 47,
+          "interval": 0.96,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1
+          }
+        },
+        {
+          "until": 93,
+          "interval": 0.79,
+          "mix": {
+            "basic": 3.28,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 2,
+            "elite": 1.75,
+            "ram": 0.8,
+            "revenant": 0.8,
+            "wisp": 0.48,
+            "shield": 0.4,
+            "summoner": 0.4
+          }
+        },
+        {
+          "until": 140,
+          "interval": 0.71,
+          "mix": {
+            "basic": 3.28,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 2,
+            "elite": 1.75,
+            "ram": 0.8,
+            "revenant": 0.8,
+            "wisp": 0.48,
+            "shield": 0.4,
+            "summoner": 0.4
+          }
+        }
+      ],
+      "biome": "frost",
+      "affix_chance": 0.073
+    },
+    {
+      "id": 28,
+      "name": "Inferno Court",
+      "clear": 140,
+      "boss": "",
+      "reward": 64,
+      "cap": 16,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 47,
+          "interval": 0.95,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1
+          }
+        },
+        {
+          "until": 93,
+          "interval": 0.78,
+          "mix": {
+            "basic": 3.2,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 2,
+            "elite": 1.75,
+            "ram": 0.8,
+            "revenant": 0.8,
+            "wisp": 0.8,
+            "archer": 0.4,
+            "bomber": 0.4
+          }
+        },
+        {
+          "until": 140,
+          "interval": 0.7,
+          "mix": {
+            "basic": 3.2,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 2,
+            "elite": 1.75,
+            "ram": 0.8,
+            "revenant": 0.8,
+            "wisp": 0.8,
+            "archer": 0.4,
+            "bomber": 0.4
+          }
+        }
+      ],
+      "biome": "frost",
+      "affix_chance": 0.076
+    },
+    {
+      "id": 29,
+      "name": "Quiet Relic",
+      "clear": 140,
+      "boss": "",
+      "reward": 66,
+      "cap": 16,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 47,
+          "interval": 0.93,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1
+          }
+        },
+        {
+          "until": 93,
+          "interval": 0.77,
+          "mix": {
+            "basic": 3.16,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 2,
+            "elite": 1.75,
+            "ram": 0.8,
+            "revenant": 0.8,
+            "wisp": 0.8,
+            "ember_mite": 0.56,
+            "shield": 0.4
+          }
+        },
+        {
+          "until": 140,
+          "interval": 0.69,
+          "mix": {
+            "basic": 3.16,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 2,
+            "elite": 1.75,
+            "ram": 0.8,
+            "revenant": 0.8,
+            "wisp": 0.8,
+            "ember_mite": 0.56,
+            "shield": 0.4
+          }
+        }
+      ],
+      "biome": "frost",
+      "affix_chance": 0.079
+    },
+    {
+      "id": 30,
+      "name": "Relic Warden",
+      "clear": 100,
+      "boss": "titan",
+      "reward": 68,
+      "cap": 16,
+      "drafts": [
+        28,
+        62
+      ],
+      "waves": [
+        {
+          "until": 34,
+          "interval": 0.91,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1
+          }
+        },
+        {
+          "until": 67,
+          "interval": 0.77,
+          "mix": {
+            "basic": 3.2,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 2,
+            "elite": 1.75,
+            "ram": 0.8,
+            "revenant": 0.8,
+            "wisp": 0.8,
+            "summoner": 0.4,
+            "archer": 0.4
+          }
+        },
+        {
+          "until": 100,
+          "interval": 0.69,
+          "mix": {
+            "basic": 3.2,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 2,
+            "elite": 1.75,
+            "ram": 0.8,
+            "revenant": 0.8,
+            "wisp": 0.8,
+            "summoner": 0.4,
+            "archer": 0.4
+          }
+        }
+      ],
+      "boss_hp_mult": 1.0,
+      "biome": "frost",
+      "affix_chance": 0.082
+    },
+    {
+      "id": 31,
+      "name": "Mire Gate",
+      "clear": 130,
+      "boss": "",
+      "reward": 72,
+      "cap": 17,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 43,
+          "interval": 0.92,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1,
+            "lurker": 1.1,
+            "archer": 0.6,
+            "bomber": 0.6,
+            "ember_mite": 0.84
+          }
+        },
+        {
+          "until": 87,
+          "interval": 0.78,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "lurker": 1.1,
+            "archer": 0.6,
+            "bomber": 0.6,
+            "ember_mite": 0.84
+          }
+        },
+        {
+          "until": 130,
+          "interval": 0.688,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "lurker": 1.1,
+            "archer": 0.6,
+            "bomber": 0.6,
+            "ember_mite": 0.84
+          }
+        }
+      ],
+      "biome": "bog",
+      "affix_chance": 0.084,
+      "foe_hp_mult": 1.15
+    },
+    {
+      "id": 32,
+      "name": "Reed Maze",
+      "clear": 135,
+      "boss": "",
+      "reward": 74,
+      "cap": 17,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 45,
+          "interval": 0.916,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1,
+            "lurker": 1.1,
+            "summoner": 0.6,
+            "archer": 0.6,
+            "bomber": 0.6
+          }
+        },
+        {
+          "until": 90,
+          "interval": 0.776,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "lurker": 1.1,
+            "summoner": 0.6,
+            "archer": 0.6,
+            "bomber": 0.6
+          }
+        },
+        {
+          "until": 135,
+          "interval": 0.685,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "lurker": 1.1,
+            "summoner": 0.6,
+            "archer": 0.6,
+            "bomber": 0.6
+          }
+        }
+      ],
+      "biome": "bog",
+      "affix_chance": 0.087,
+      "foe_hp_mult": 1.18
+    },
+    {
+      "id": 33,
+      "name": "Sunken Path",
+      "clear": 140,
+      "boss": "",
+      "reward": 76,
+      "cap": 17,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 47,
+          "interval": 0.912,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1,
+            "lurker": 1.1,
+            "healer": 1.1,
+            "wisp": 0.6,
+            "summoner": 0.6,
+            "archer": 0.6
+          }
+        },
+        {
+          "until": 93,
+          "interval": 0.772,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "lurker": 1.1,
+            "healer": 1.1,
+            "wisp": 0.6,
+            "summoner": 0.6,
+            "archer": 0.6
+          }
+        },
+        {
+          "until": 140,
+          "interval": 0.682,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "lurker": 1.1,
+            "healer": 1.1,
+            "wisp": 0.6,
+            "summoner": 0.6,
+            "archer": 0.6
+          }
+        }
+      ],
+      "biome": "bog",
+      "affix_chance": 0.09,
+      "foe_hp_mult": 1.21
+    },
+    {
+      "id": 34,
+      "name": "Rot Hollow",
+      "clear": 145,
+      "boss": "",
+      "reward": 78,
+      "cap": 17,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 48,
+          "interval": 0.908,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1,
+            "lurker": 1.1,
+            "healer": 1.1,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "summoner": 0.6
+          }
+        },
+        {
+          "until": 97,
+          "interval": 0.768,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "lurker": 1.1,
+            "healer": 1.1,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "summoner": 0.6
+          }
+        },
+        {
+          "until": 145,
+          "interval": 0.678,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "lurker": 1.1,
+            "healer": 1.1,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "summoner": 0.6
+          }
+        }
+      ],
+      "biome": "bog",
+      "affix_chance": 0.093,
+      "foe_hp_mult": 1.24
+    },
+    {
+      "id": 35,
+      "name": "Mire Warden",
+      "clear": 100,
+      "boss": "brood",
+      "reward": 80,
+      "cap": 17,
+      "drafts": [
+        28,
+        62
+      ],
+      "waves": [
+        {
+          "until": 33,
+          "interval": 0.904,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1,
+            "lurker": 1.1,
+            "healer": 1.1,
+            "ram": 0.6,
+            "revenant": 0.6,
+            "wisp": 0.6
+          }
+        },
+        {
+          "until": 67,
+          "interval": 0.764,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "lurker": 1.1,
+            "healer": 1.1,
+            "ram": 0.6,
+            "revenant": 0.6,
+            "wisp": 0.6
+          }
+        },
+        {
+          "until": 100,
+          "interval": 0.675,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "lurker": 1.1,
+            "healer": 1.1,
+            "ram": 0.6,
+            "revenant": 0.6,
+            "wisp": 0.6
+          }
+        }
+      ],
+      "biome": "bog",
+      "affix_chance": 0.096,
+      "foe_hp_mult": 1.27,
+      "boss_hp_mult": 1.0
+    },
+    {
+      "id": 36,
+      "name": "Leech Fen",
+      "clear": 135,
+      "boss": "",
+      "reward": 82,
+      "cap": 17,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 45,
+          "interval": 0.9,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1,
+            "lurker": 1.1,
+            "healer": 1.1,
+            "weaver": 1.1,
+            "shield": 0.6,
+            "ram": 0.6,
+            "revenant": 0.6
+          }
+        },
+        {
+          "until": 90,
+          "interval": 0.76,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "lurker": 1.1,
+            "healer": 1.1,
+            "weaver": 1.1,
+            "shield": 0.6,
+            "ram": 0.6,
+            "revenant": 0.6
+          }
+        },
+        {
+          "until": 135,
+          "interval": 0.672,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "lurker": 1.1,
+            "healer": 1.1,
+            "weaver": 1.1,
+            "shield": 0.6,
+            "ram": 0.6,
+            "revenant": 0.6
+          }
+        }
+      ],
+      "biome": "bog",
+      "affix_chance": 0.098,
+      "foe_hp_mult": 1.3
+    },
+    {
+      "id": 37,
+      "name": "Drowned Chapel",
+      "clear": 140,
+      "boss": "",
+      "reward": 84,
+      "cap": 17,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 47,
+          "interval": 0.896,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1,
+            "lurker": 1.1,
+            "healer": 1.1,
+            "weaver": 1.1,
+            "ember_mite": 0.84,
+            "shield": 0.6,
+            "ram": 0.6
+          }
+        },
+        {
+          "until": 93,
+          "interval": 0.756,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "lurker": 1.1,
+            "healer": 1.1,
+            "weaver": 1.1,
+            "ember_mite": 0.84,
+            "shield": 0.6,
+            "ram": 0.6
+          }
+        },
+        {
+          "until": 140,
+          "interval": 0.669,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "lurker": 1.1,
+            "healer": 1.1,
+            "weaver": 1.1,
+            "ember_mite": 0.84,
+            "shield": 0.6,
+            "ram": 0.6
+          }
+        }
+      ],
+      "biome": "bog",
+      "affix_chance": 0.101,
+      "foe_hp_mult": 1.33
+    },
+    {
+      "id": 38,
+      "name": "Witchlight",
+      "clear": 145,
+      "boss": "",
+      "reward": 86,
+      "cap": 17,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 48,
+          "interval": 0.892,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1,
+            "lurker": 1.1,
+            "healer": 1.1,
+            "weaver": 1.1,
+            "burrower": 1.1,
+            "bomber": 0.6,
+            "ember_mite": 0.84,
+            "shield": 0.6
+          }
+        },
+        {
+          "until": 97,
+          "interval": 0.752,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "lurker": 1.1,
+            "healer": 1.1,
+            "weaver": 1.1,
+            "burrower": 1.1,
+            "bomber": 0.6,
+            "ember_mite": 0.84,
+            "shield": 0.6
+          }
+        },
+        {
+          "until": 145,
+          "interval": 0.666,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "lurker": 1.1,
+            "healer": 1.1,
+            "weaver": 1.1,
+            "burrower": 1.1,
+            "bomber": 0.6,
+            "ember_mite": 0.84,
+            "shield": 0.6
+          }
+        }
+      ],
+      "biome": "bog",
+      "affix_chance": 0.104,
+      "foe_hp_mult": 1.36
+    },
+    {
+      "id": 39,
+      "name": "Black Water",
+      "clear": 130,
+      "boss": "",
+      "reward": 88,
+      "cap": 18,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 43,
+          "interval": 0.888,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1,
+            "lurker": 1.1,
+            "healer": 1.1,
+            "weaver": 1.1,
+            "burrower": 1.1,
+            "archer": 0.6,
+            "bomber": 0.6,
+            "ember_mite": 0.84
+          }
+        },
+        {
+          "until": 87,
+          "interval": 0.748,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "lurker": 1.1,
+            "healer": 1.1,
+            "weaver": 1.1,
+            "burrower": 1.1,
+            "archer": 0.6,
+            "bomber": 0.6,
+            "ember_mite": 0.84
+          }
+        },
+        {
+          "until": 130,
+          "interval": 0.662,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "lurker": 1.1,
+            "healer": 1.1,
+            "weaver": 1.1,
+            "burrower": 1.1,
+            "archer": 0.6,
+            "bomber": 0.6,
+            "ember_mite": 0.84
+          }
+        }
+      ],
+      "biome": "bog",
+      "affix_chance": 0.107,
+      "foe_hp_mult": 1.39
+    },
+    {
+      "id": 40,
+      "name": "The Witch's Ring",
+      "clear": 100,
+      "boss": "witch",
+      "reward": 90,
+      "cap": 18,
+      "drafts": [
+        28,
+        62
+      ],
+      "waves": [
+        {
+          "until": 33,
+          "interval": 0.884,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1,
+            "lurker": 1.1,
+            "healer": 1.1,
+            "weaver": 1.1,
+            "burrower": 1.1,
+            "summoner": 0.6,
+            "archer": 0.6,
+            "bomber": 0.6
+          }
+        },
+        {
+          "until": 67,
+          "interval": 0.744,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "lurker": 1.1,
+            "healer": 1.1,
+            "weaver": 1.1,
+            "burrower": 1.1,
+            "summoner": 0.6,
+            "archer": 0.6,
+            "bomber": 0.6
+          }
+        },
+        {
+          "until": 100,
+          "interval": 0.659,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "lurker": 1.1,
+            "healer": 1.1,
+            "weaver": 1.1,
+            "burrower": 1.1,
+            "summoner": 0.6,
+            "archer": 0.6,
+            "bomber": 0.6
+          }
+        }
+      ],
+      "biome": "bog",
+      "affix_chance": 0.11,
+      "foe_hp_mult": 1.42,
+      "boss_hp_mult": 1.0
+    },
+    {
+      "id": 41,
+      "name": "Cloud Stair",
+      "clear": 140,
+      "boss": "",
+      "reward": 92,
+      "cap": 18,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 47,
+          "interval": 0.88,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1,
+            "harpy": 1.1,
+            "burrower": 0.6,
+            "summoner": 0.6,
+            "archer": 0.6
+          }
+        },
+        {
+          "until": 93,
+          "interval": 0.74,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "harpy": 1.1,
+            "burrower": 0.6,
+            "summoner": 0.6,
+            "archer": 0.6
+          }
+        },
+        {
+          "until": 140,
+          "interval": 0.656,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "harpy": 1.1,
+            "burrower": 0.6,
+            "summoner": 0.6,
+            "archer": 0.6
+          }
+        }
+      ],
+      "biome": "sky",
+      "affix_chance": 0.112,
+      "foe_hp_mult": 1.45
+    },
+    {
+      "id": 42,
+      "name": "Wind Shelf",
+      "clear": 145,
+      "boss": "",
+      "reward": 94,
+      "cap": 18,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 48,
+          "interval": 0.876,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1,
+            "harpy": 1.1,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 97,
+          "interval": 0.736,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.5,
+            "harpy": 1.1,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 145,
+          "interval": 0.653,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.5,
+            "harpy": 1.1,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        }
+      ],
+      "biome": "sky",
+      "affix_chance": 0.115,
+      "foe_hp_mult": 1.48
+    },
+    {
+      "id": 43,
+      "name": "Broken Bridge",
+      "clear": 130,
+      "boss": "",
+      "reward": 96,
+      "cap": 18,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 43,
+          "interval": 0.872,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1,
+            "harpy": 1.1,
+            "archer": 0.6,
+            "bomber": 0.6,
+            "ember_mite": 0.84
+          }
+        },
+        {
+          "until": 87,
+          "interval": 0.732,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "harpy": 1.1,
+            "archer": 0.6,
+            "bomber": 0.6,
+            "ember_mite": 0.84
+          }
+        },
+        {
+          "until": 130,
+          "interval": 0.65,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "harpy": 1.1,
+            "archer": 0.6,
+            "bomber": 0.6,
+            "ember_mite": 0.84
+          }
+        }
+      ],
+      "biome": "sky",
+      "affix_chance": 0.118,
+      "foe_hp_mult": 1.51
+    },
+    {
+      "id": 44,
+      "name": "Storm Ledge",
+      "clear": 135,
+      "boss": "",
+      "reward": 98,
+      "cap": 18,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 45,
+          "interval": 0.868,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1,
+            "harpy": 1.1,
+            "lurker": 0.6,
+            "healer": 0.6,
+            "weaver": 0.6
+          }
+        },
+        {
+          "until": 90,
+          "interval": 0.728,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "harpy": 1.1,
+            "lurker": 0.6,
+            "healer": 0.6,
+            "weaver": 0.6
+          }
+        },
+        {
+          "until": 135,
+          "interval": 0.646,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "harpy": 1.1,
+            "lurker": 0.6,
+            "healer": 0.6,
+            "weaver": 0.6
+          }
+        }
+      ],
+      "biome": "sky",
+      "affix_chance": 0.121,
+      "foe_hp_mult": 1.54
+    },
+    {
+      "id": 45,
+      "name": "Spire Warden",
+      "clear": 100,
+      "boss": "cinder",
+      "reward": 100,
+      "cap": 18,
+      "drafts": [
+        28,
+        62
+      ],
+      "waves": [
+        {
+          "until": 33,
+          "interval": 0.864,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1,
+            "harpy": 1.1,
+            "ember_mite": 0.84,
+            "shield": 0.6,
+            "ram": 0.6
+          }
+        },
+        {
+          "until": 67,
+          "interval": 0.724,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "harpy": 1.1,
+            "ember_mite": 0.84,
+            "shield": 0.6,
+            "ram": 0.6
+          }
+        },
+        {
+          "until": 100,
+          "interval": 0.643,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "harpy": 1.1,
+            "ember_mite": 0.84,
+            "shield": 0.6,
+            "ram": 0.6
+          }
+        }
+      ],
+      "biome": "sky",
+      "affix_chance": 0.124,
+      "foe_hp_mult": 1.57,
+      "boss_hp_mult": 1.2
+    },
+    {
+      "id": 46,
+      "name": "Bell Tower",
+      "clear": 145,
+      "boss": "",
+      "reward": 102,
+      "cap": 18,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 48,
+          "interval": 0.86,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1,
+            "harpy": 1.1,
+            "weaver": 0.6,
+            "burrower": 0.6,
+            "summoner": 0.6
+          }
+        },
+        {
+          "until": 97,
+          "interval": 0.72,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "harpy": 1.1,
+            "weaver": 0.6,
+            "burrower": 0.6,
+            "summoner": 0.6
+          }
+        },
+        {
+          "until": 145,
+          "interval": 0.64,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "harpy": 1.1,
+            "weaver": 0.6,
+            "burrower": 0.6,
+            "summoner": 0.6
+          }
+        }
+      ],
+      "biome": "sky",
+      "affix_chance": 0.126,
+      "foe_hp_mult": 1.6
+    },
+    {
+      "id": 47,
+      "name": "Falling Court",
+      "clear": 130,
+      "boss": "",
+      "reward": 104,
+      "cap": 19,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 43,
+          "interval": 0.856,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1,
+            "harpy": 1.1,
+            "ram": 0.6,
+            "revenant": 0.6,
+            "wisp": 0.6
+          }
+        },
+        {
+          "until": 87,
+          "interval": 0.716,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "harpy": 1.1,
+            "ram": 0.6,
+            "revenant": 0.6,
+            "wisp": 0.6
+          }
+        },
+        {
+          "until": 130,
+          "interval": 0.637,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "harpy": 1.1,
+            "ram": 0.6,
+            "revenant": 0.6,
+            "wisp": 0.6
+          }
+        }
+      ],
+      "biome": "sky",
+      "affix_chance": 0.129,
+      "foe_hp_mult": 1.63
+    },
+    {
+      "id": 48,
+      "name": "High Vane",
+      "clear": 135,
+      "boss": "",
+      "reward": 106,
+      "cap": 19,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 45,
+          "interval": 0.852,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1,
+            "harpy": 1.1,
+            "summoner": 0.6,
+            "archer": 0.6,
+            "bomber": 0.6
+          }
+        },
+        {
+          "until": 90,
+          "interval": 0.712,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "harpy": 1.1,
+            "summoner": 0.6,
+            "archer": 0.6,
+            "bomber": 0.6
+          }
+        },
+        {
+          "until": 135,
+          "interval": 0.634,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "harpy": 1.1,
+            "summoner": 0.6,
+            "archer": 0.6,
+            "bomber": 0.6
+          }
+        }
+      ],
+      "biome": "sky",
+      "affix_chance": 0.132,
+      "foe_hp_mult": 1.66
+    },
+    {
+      "id": 49,
+      "name": "Thunder Walk",
+      "clear": 140,
+      "boss": "",
+      "reward": 108,
+      "cap": 19,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 47,
+          "interval": 0.848,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1,
+            "harpy": 1.1,
+            "wisp": 0.6,
+            "lurker": 0.6,
+            "healer": 0.6
+          }
+        },
+        {
+          "until": 93,
+          "interval": 0.708,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "harpy": 1.1,
+            "wisp": 0.6,
+            "lurker": 0.6,
+            "healer": 0.6
+          }
+        },
+        {
+          "until": 140,
+          "interval": 0.63,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "harpy": 1.1,
+            "wisp": 0.6,
+            "lurker": 0.6,
+            "healer": 0.6
+          }
+        }
+      ],
+      "biome": "sky",
+      "affix_chance": 0.135,
+      "foe_hp_mult": 1.69
+    },
+    {
+      "id": 50,
+      "name": "Storm Crown",
+      "clear": 100,
+      "boss": "herald",
+      "reward": 110,
+      "cap": 19,
+      "drafts": [
+        28,
+        62
+      ],
+      "waves": [
+        {
+          "until": 33,
+          "interval": 0.844,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1,
+            "harpy": 1.1,
+            "bomber": 0.6,
+            "ember_mite": 0.84,
+            "shield": 0.6
+          }
+        },
+        {
+          "until": 67,
+          "interval": 0.704,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "harpy": 1.1,
+            "bomber": 0.6,
+            "ember_mite": 0.84,
+            "shield": 0.6
+          }
+        },
+        {
+          "until": 100,
+          "interval": 0.627,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "harpy": 1.1,
+            "bomber": 0.6,
+            "ember_mite": 0.84,
+            "shield": 0.6
+          }
+        }
+      ],
+      "biome": "sky",
+      "affix_chance": 0.138,
+      "foe_hp_mult": 1.72,
+      "boss_hp_mult": 1.0
+    },
+    {
+      "id": 51,
+      "name": "Edge of Night",
+      "clear": 130,
+      "boss": "",
+      "reward": 112,
+      "cap": 19,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 43,
+          "interval": 0.84,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1,
+            "shade": 1.1,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6,
+            "healer": 0.6,
+            "weaver": 0.6
+          }
+        },
+        {
+          "until": 87,
+          "interval": 0.7,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "shade": 1.1,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6,
+            "healer": 0.6,
+            "weaver": 0.6
+          }
+        },
+        {
+          "until": 130,
+          "interval": 0.624,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "shade": 1.1,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6,
+            "healer": 0.6,
+            "weaver": 0.6
+          }
+        }
+      ],
+      "biome": "void",
+      "affix_chance": 0.14,
+      "foe_hp_mult": 1.75
+    },
+    {
+      "id": 52,
+      "name": "Hollow Star",
+      "clear": 135,
+      "boss": "",
+      "reward": 114,
+      "cap": 19,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 45,
+          "interval": 0.836,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1,
+            "shade": 1.1,
+            "summoner": 0.6,
+            "archer": 0.6,
+            "bomber": 0.6,
+            "ember_mite": 0.84,
+            "shield": 0.6
+          }
+        },
+        {
+          "until": 90,
+          "interval": 0.696,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "shade": 1.1,
+            "summoner": 0.6,
+            "archer": 0.6,
+            "bomber": 0.6,
+            "ember_mite": 0.84,
+            "shield": 0.6
+          }
+        },
+        {
+          "until": 135,
+          "interval": 0.621,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "shade": 1.1,
+            "summoner": 0.6,
+            "archer": 0.6,
+            "bomber": 0.6,
+            "ember_mite": 0.84,
+            "shield": 0.6
+          }
+        }
+      ],
+      "biome": "void",
+      "affix_chance": 0.143,
+      "foe_hp_mult": 1.78
+    },
+    {
+      "id": 53,
+      "name": "Quiet Rift",
+      "clear": 140,
+      "boss": "",
+      "reward": 116,
+      "cap": 19,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 47,
+          "interval": 0.832,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1,
+            "shade": 1.1,
+            "wisp": 0.6,
+            "lurker": 0.6,
+            "healer": 0.6,
+            "weaver": 0.6,
+            "burrower": 0.6
+          }
+        },
+        {
+          "until": 93,
+          "interval": 0.692,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "shade": 1.1,
+            "wisp": 0.6,
+            "lurker": 0.6,
+            "healer": 0.6,
+            "weaver": 0.6,
+            "burrower": 0.6
+          }
+        },
+        {
+          "until": 140,
+          "interval": 0.618,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "shade": 1.1,
+            "wisp": 0.6,
+            "lurker": 0.6,
+            "healer": 0.6,
+            "weaver": 0.6,
+            "burrower": 0.6
+          }
+        }
+      ],
+      "biome": "void",
+      "affix_chance": 0.146,
+      "foe_hp_mult": 1.81
+    },
+    {
+      "id": 54,
+      "name": "Pale Orbit",
+      "clear": 145,
+      "boss": "",
+      "reward": 118,
+      "cap": 19,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 48,
+          "interval": 0.828,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1,
+            "shade": 1.1,
+            "archer": 0.6,
+            "bomber": 0.6,
+            "ember_mite": 0.84,
+            "shield": 0.6,
+            "ram": 0.6
+          }
+        },
+        {
+          "until": 97,
+          "interval": 0.688,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "shade": 1.1,
+            "archer": 0.6,
+            "bomber": 0.6,
+            "ember_mite": 0.84,
+            "shield": 0.6,
+            "ram": 0.6
+          }
+        },
+        {
+          "until": 145,
+          "interval": 0.614,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "shade": 1.1,
+            "archer": 0.6,
+            "bomber": 0.6,
+            "ember_mite": 0.84,
+            "shield": 0.6,
+            "ram": 0.6
+          }
+        }
+      ],
+      "biome": "void",
+      "affix_chance": 0.149,
+      "foe_hp_mult": 1.84
+    },
+    {
+      "id": 55,
+      "name": "Void Warden",
+      "clear": 100,
+      "boss": "lich",
+      "reward": 120,
+      "cap": 20,
+      "drafts": [
+        28,
+        62
+      ],
+      "waves": [
+        {
+          "until": 33,
+          "interval": 0.824,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1,
+            "shade": 1.1,
+            "lurker": 0.6,
+            "healer": 0.6,
+            "weaver": 0.6,
+            "burrower": 0.6,
+            "harpy": 0.6
+          }
+        },
+        {
+          "until": 67,
+          "interval": 0.684,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "shade": 1.1,
+            "lurker": 0.6,
+            "healer": 0.6,
+            "weaver": 0.6,
+            "burrower": 0.6,
+            "harpy": 0.6
+          }
+        },
+        {
+          "until": 100,
+          "interval": 0.611,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "shade": 1.1,
+            "lurker": 0.6,
+            "healer": 0.6,
+            "weaver": 0.6,
+            "burrower": 0.6,
+            "harpy": 0.6
+          }
+        }
+      ],
+      "biome": "void",
+      "affix_chance": 0.152,
+      "foe_hp_mult": 1.87,
+      "boss_hp_mult": 1.0
+    },
+    {
+      "id": 56,
+      "name": "Null Garden",
+      "clear": 135,
+      "boss": "",
+      "reward": 122,
+      "cap": 20,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 45,
+          "interval": 0.82,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1,
+            "shade": 1.1,
+            "bomber": 0.6,
+            "ember_mite": 0.84,
+            "shield": 0.45,
+            "ram": 0.45,
+            "revenant": 0.6
+          }
+        },
+        {
+          "until": 90,
+          "interval": 0.68,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.4,
+            "shade": 1.1,
+            "bomber": 0.6,
+            "ember_mite": 0.84,
+            "shield": 0.45,
+            "ram": 0.45,
+            "revenant": 0.6
+          }
+        },
+        {
+          "until": 135,
+          "interval": 0.608,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.4,
+            "shade": 1.1,
+            "bomber": 0.6,
+            "ember_mite": 0.84,
+            "shield": 0.45,
+            "ram": 0.45,
+            "revenant": 0.6
+          }
+        }
+      ],
+      "biome": "void",
+      "affix_chance": 0.154,
+      "foe_hp_mult": 1.9
+    },
+    {
+      "id": 57,
+      "name": "Last Light",
+      "clear": 140,
+      "boss": "",
+      "reward": 124,
+      "cap": 20,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 47,
+          "interval": 0.816,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1,
+            "shade": 1.1,
+            "healer": 0.6,
+            "weaver": 0.6,
+            "burrower": 0.6,
+            "harpy": 0.6,
+            "summoner": 0.6
+          }
+        },
+        {
+          "until": 93,
+          "interval": 0.676,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "shade": 1.1,
+            "healer": 0.6,
+            "weaver": 0.6,
+            "burrower": 0.6,
+            "harpy": 0.6,
+            "summoner": 0.6
+          }
+        },
+        {
+          "until": 140,
+          "interval": 0.605,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "shade": 1.1,
+            "healer": 0.6,
+            "weaver": 0.6,
+            "burrower": 0.6,
+            "harpy": 0.6,
+            "summoner": 0.6
+          }
+        }
+      ],
+      "biome": "void",
+      "affix_chance": 0.157,
+      "foe_hp_mult": 1.93
+    },
+    {
+      "id": 58,
+      "name": "Ember's End",
+      "clear": 145,
+      "boss": "",
+      "reward": 126,
+      "cap": 20,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 48,
+          "interval": 0.812,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1,
+            "shade": 1.1,
+            "ember_mite": 0.84,
+            "shield": 0.6,
+            "ram": 0.6,
+            "revenant": 0.6,
+            "wisp": 0.6
+          }
+        },
+        {
+          "until": 97,
+          "interval": 0.672,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "shade": 1.1,
+            "ember_mite": 0.84,
+            "shield": 0.6,
+            "ram": 0.6,
+            "revenant": 0.6,
+            "wisp": 0.6
+          }
+        },
+        {
+          "until": 145,
+          "interval": 0.602,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "shade": 1.1,
+            "ember_mite": 0.84,
+            "shield": 0.6,
+            "ram": 0.6,
+            "revenant": 0.6,
+            "wisp": 0.6
+          }
+        }
+      ],
+      "biome": "void",
+      "affix_chance": 0.16,
+      "foe_hp_mult": 1.96
+    },
+    {
+      "id": 59,
+      "name": "Throne Steps",
+      "clear": 130,
+      "boss": "",
+      "reward": 128,
+      "cap": 20,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 43,
+          "interval": 0.808,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1,
+            "shade": 1.1,
+            "weaver": 0.6,
+            "burrower": 0.6,
+            "harpy": 0.6,
+            "summoner": 0.6,
+            "archer": 0.6
+          }
+        },
+        {
+          "until": 87,
+          "interval": 0.668,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "shade": 1.1,
+            "weaver": 0.6,
+            "burrower": 0.6,
+            "harpy": 0.6,
+            "summoner": 0.6,
+            "archer": 0.6
+          }
+        },
+        {
+          "until": 130,
+          "interval": 0.598,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "shade": 1.1,
+            "weaver": 0.6,
+            "burrower": 0.6,
+            "harpy": 0.6,
+            "summoner": 0.6,
+            "archer": 0.6
+          }
+        }
+      ],
+      "biome": "void",
+      "affix_chance": 0.16,
+      "foe_hp_mult": 1.99
+    },
+    {
+      "id": 60,
+      "name": "The Ash Throne",
+      "clear": 100,
+      "boss": "ashking",
+      "reward": 130,
+      "cap": 20,
+      "drafts": [
+        28,
+        62
+      ],
+      "waves": [
+        {
+          "until": 33,
+          "interval": 0.804,
+          "mix": {
+            "basic": 4,
+            "fast": 1,
+            "tank": 1,
+            "shade": 1.1,
+            "shield": 0.6,
+            "ram": 0.6,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 67,
+          "interval": 0.664,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "shade": 1.1,
+            "shield": 0.6,
+            "ram": 0.6,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 100,
+          "interval": 0.595,
+          "mix": {
+            "basic": 3,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.75,
+            "shade": 1.1,
+            "shield": 0.6,
+            "ram": 0.6,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        }
+      ],
+      "biome": "void",
+      "affix_chance": 0.16,
+      "foe_hp_mult": 2.02,
+      "boss_hp_mult": 1.0
+    },
+    {
+      "id": 61,
+      "name": "Drowned Vestibule",
+      "clear": 135,
+      "boss": "",
+      "reward": 132,
+      "cap": 20,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 45,
+          "interval": 0.787,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "siren": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 90,
+          "interval": 0.657,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "siren": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.25
+          }
+        },
+        {
+          "until": 135,
+          "interval": 0.592,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "siren": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.25
+          }
+        }
+      ],
+      "biome": "reliquary",
+      "affix_chance": 0.162,
+      "foe_hp_mult": 2.06
+    },
+    {
+      "id": 62,
+      "name": "Brine Catacombs",
+      "clear": 140,
+      "boss": "",
+      "reward": 134,
+      "cap": 20,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 46,
+          "interval": 0.7842,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "siren": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 93,
+          "interval": 0.6542,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "siren": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.26
+          }
+        },
+        {
+          "until": 140,
+          "interval": 0.5892,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "siren": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.26
+          }
+        }
+      ],
+      "biome": "reliquary",
+      "affix_chance": 0.165,
+      "foe_hp_mult": 2.095
+    },
+    {
+      "id": 63,
+      "name": "Coral Ossuary",
+      "clear": 145,
+      "boss": "",
+      "reward": 136,
+      "cap": 20,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 48,
+          "interval": 0.7814,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "siren": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 96,
+          "interval": 0.6514,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "siren": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.27
+          }
+        },
+        {
+          "until": 145,
+          "interval": 0.5864,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "siren": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.27
+          }
+        }
+      ],
+      "biome": "reliquary",
+      "affix_chance": 0.168,
+      "foe_hp_mult": 2.13
+    },
+    {
+      "id": 64,
+      "name": "Siren's Gallery",
+      "clear": 135,
+      "boss": "",
+      "reward": 138,
+      "cap": 20,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 45,
+          "interval": 0.7786,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "siren": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 90,
+          "interval": 0.6486,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "siren": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.28
+          }
+        },
+        {
+          "until": 135,
+          "interval": 0.5836,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "siren": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.28
+          }
+        }
+      ],
+      "biome": "reliquary",
+      "affix_chance": 0.17,
+      "foe_hp_mult": 2.165
+    },
+    {
+      "id": 65,
+      "name": "Tidebound Vault",
+      "clear": 140,
+      "boss": "",
+      "reward": 140,
+      "cap": 20,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 46,
+          "interval": 0.7758,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "siren": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 93,
+          "interval": 0.6458,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "siren": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.29
+          }
+        },
+        {
+          "until": 140,
+          "interval": 0.5808,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "siren": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.29
+          }
+        }
+      ],
+      "biome": "reliquary",
+      "affix_chance": 0.173,
+      "foe_hp_mult": 2.2
+    },
+    {
+      "id": 66,
+      "name": "Barnacle Nave",
+      "clear": 145,
+      "boss": "",
+      "reward": 142,
+      "cap": 20,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 48,
+          "interval": 0.773,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "siren": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 96,
+          "interval": 0.643,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "siren": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.3
+          }
+        },
+        {
+          "until": 145,
+          "interval": 0.578,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "siren": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.3
+          }
+        }
+      ],
+      "biome": "reliquary",
+      "affix_chance": 0.176,
+      "foe_hp_mult": 2.235
+    },
+    {
+      "id": 67,
+      "name": "Sunken Scriptorium",
+      "clear": 135,
+      "boss": "",
+      "reward": 144,
+      "cap": 20,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 45,
+          "interval": 0.7702,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "siren": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 90,
+          "interval": 0.6402,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "siren": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.31
+          }
+        },
+        {
+          "until": 135,
+          "interval": 0.5752,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "siren": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.31
+          }
+        }
+      ],
+      "biome": "reliquary",
+      "affix_chance": 0.179,
+      "foe_hp_mult": 2.27
+    },
+    {
+      "id": 68,
+      "name": "Abyssal Cistern",
+      "clear": 140,
+      "boss": "",
+      "reward": 146,
+      "cap": 20,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 46,
+          "interval": 0.7674,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "siren": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 93,
+          "interval": 0.6374,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "siren": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.32
+          }
+        },
+        {
+          "until": 140,
+          "interval": 0.5724,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "siren": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.32
+          }
+        }
+      ],
+      "biome": "reliquary",
+      "affix_chance": 0.182,
+      "foe_hp_mult": 2.305
+    },
+    {
+      "id": 69,
+      "name": "Trench Reliquary",
+      "clear": 145,
+      "boss": "",
+      "reward": 148,
+      "cap": 20,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 48,
+          "interval": 0.7646,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "siren": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 96,
+          "interval": 0.6346,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "siren": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.33
+          }
+        },
+        {
+          "until": 145,
+          "interval": 0.5696,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "siren": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.33
+          }
+        }
+      ],
+      "biome": "reliquary",
+      "affix_chance": 0.184,
+      "foe_hp_mult": 2.34
+    },
+    {
+      "id": 70,
+      "name": "The Leviathan's Altar",
+      "clear": 105,
+      "boss": "leviathan",
+      "reward": 150,
+      "cap": 20,
+      "drafts": [
+        28,
+        62
+      ],
+      "waves": [
+        {
+          "until": 35,
+          "interval": 0.7618,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "siren": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 70,
+          "interval": 0.6318,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "siren": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.34
+          }
+        },
+        {
+          "until": 105,
+          "interval": 0.5668,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "siren": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.34
+          }
+        }
+      ],
+      "biome": "reliquary",
+      "affix_chance": 0.187,
+      "foe_hp_mult": 2.375,
+      "boss_hp_mult": 1.05
+    },
+    {
+      "id": 71,
+      "name": "Fulminant Causeway",
+      "clear": 140,
+      "boss": "",
+      "reward": 152,
+      "cap": 20,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 46,
+          "interval": 0.759,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "construct": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 93,
+          "interval": 0.629,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "construct": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.35
+          }
+        },
+        {
+          "until": 140,
+          "interval": 0.564,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "construct": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.35
+          }
+        }
+      ],
+      "biome": "bastion",
+      "affix_chance": 0.19,
+      "foe_hp_mult": 2.41
+    },
+    {
+      "id": 72,
+      "name": "Lodestone Ramparts",
+      "clear": 145,
+      "boss": "",
+      "reward": 154,
+      "cap": 20,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 48,
+          "interval": 0.7562,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "construct": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 96,
+          "interval": 0.6262,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "construct": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.36
+          }
+        },
+        {
+          "until": 145,
+          "interval": 0.5612,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "construct": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.36
+          }
+        }
+      ],
+      "biome": "bastion",
+      "affix_chance": 0.193,
+      "foe_hp_mult": 2.445
+    },
+    {
+      "id": 73,
+      "name": "Arc-Coil Courtyard",
+      "clear": 135,
+      "boss": "",
+      "reward": 156,
+      "cap": 20,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 45,
+          "interval": 0.7534,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "construct": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 90,
+          "interval": 0.6234,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "construct": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.37
+          }
+        },
+        {
+          "until": 135,
+          "interval": 0.5584,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "construct": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.37
+          }
+        }
+      ],
+      "biome": "bastion",
+      "affix_chance": 0.196,
+      "foe_hp_mult": 2.48
+    },
+    {
+      "id": 74,
+      "name": "Thunderhead Spire",
+      "clear": 140,
+      "boss": "",
+      "reward": 158,
+      "cap": 20,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 46,
+          "interval": 0.7506,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "construct": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 93,
+          "interval": 0.6206,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "construct": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.38
+          }
+        },
+        {
+          "until": 140,
+          "interval": 0.5556,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "construct": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.38
+          }
+        }
+      ],
+      "biome": "bastion",
+      "affix_chance": 0.198,
+      "foe_hp_mult": 2.515
+    },
+    {
+      "id": 75,
+      "name": "Gale Watchtower",
+      "clear": 145,
+      "boss": "",
+      "reward": 160,
+      "cap": 20,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 48,
+          "interval": 0.7478,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "construct": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 96,
+          "interval": 0.6178,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "construct": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.39
+          }
+        },
+        {
+          "until": 145,
+          "interval": 0.5528,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "construct": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.39
+          }
+        }
+      ],
+      "biome": "bastion",
+      "affix_chance": 0.201,
+      "foe_hp_mult": 2.55
+    },
+    {
+      "id": 76,
+      "name": "Capacitor Hall",
+      "clear": 135,
+      "boss": "",
+      "reward": 162,
+      "cap": 20,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 45,
+          "interval": 0.745,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "construct": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 90,
+          "interval": 0.615,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "construct": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.4
+          }
+        },
+        {
+          "until": 135,
+          "interval": 0.55,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "construct": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.4
+          }
+        }
+      ],
+      "biome": "bastion",
+      "affix_chance": 0.204,
+      "foe_hp_mult": 2.585
+    },
+    {
+      "id": 77,
+      "name": "Tempest Promenade",
+      "clear": 140,
+      "boss": "",
+      "reward": 164,
+      "cap": 20,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 46,
+          "interval": 0.7422,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "construct": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 93,
+          "interval": 0.6122,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "construct": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.41
+          }
+        },
+        {
+          "until": 140,
+          "interval": 0.5472,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "construct": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.41
+          }
+        }
+      ],
+      "biome": "bastion",
+      "affix_chance": 0.207,
+      "foe_hp_mult": 2.62
+    },
+    {
+      "id": 78,
+      "name": "Ion Battlements",
+      "clear": 145,
+      "boss": "",
+      "reward": 166,
+      "cap": 20,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 48,
+          "interval": 0.7394,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "construct": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 96,
+          "interval": 0.6094,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "construct": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.42
+          }
+        },
+        {
+          "until": 145,
+          "interval": 0.5444,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "construct": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.42
+          }
+        }
+      ],
+      "biome": "bastion",
+      "affix_chance": 0.21,
+      "foe_hp_mult": 2.655
+    },
+    {
+      "id": 79,
+      "name": "Cloudpiercer Keep",
+      "clear": 135,
+      "boss": "",
+      "reward": 168,
+      "cap": 20,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 45,
+          "interval": 0.7366,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "construct": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 90,
+          "interval": 0.6066,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "construct": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.43
+          }
+        },
+        {
+          "until": 135,
+          "interval": 0.5416,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "construct": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.43
+          }
+        }
+      ],
+      "biome": "bastion",
+      "affix_chance": 0.212,
+      "foe_hp_mult": 2.69
+    },
+    {
+      "id": 80,
+      "name": "Throne of the Archon",
+      "clear": 105,
+      "boss": "archon",
+      "reward": 170,
+      "cap": 20,
+      "drafts": [
+        28,
+        62
+      ],
+      "waves": [
+        {
+          "until": 35,
+          "interval": 0.7338,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "construct": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 70,
+          "interval": 0.6038,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "construct": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.44
+          }
+        },
+        {
+          "until": 105,
+          "interval": 0.5388,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "construct": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.44
+          }
+        }
+      ],
+      "biome": "bastion",
+      "affix_chance": 0.215,
+      "foe_hp_mult": 2.725,
+      "boss_hp_mult": 1.13
+    },
+    {
+      "id": 81,
+      "name": "Fractured Narthex",
+      "clear": 145,
+      "boss": "",
+      "reward": 172,
+      "cap": 21,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 48,
+          "interval": 0.731,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "voidling": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 96,
+          "interval": 0.601,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "voidling": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.45
+          }
+        },
+        {
+          "until": 145,
+          "interval": 0.536,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "voidling": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.45
+          }
+        }
+      ],
+      "biome": "sanctum",
+      "affix_chance": 0.218,
+      "foe_hp_mult": 2.76
+    },
+    {
+      "id": 82,
+      "name": "Whispering Cloister",
+      "clear": 135,
+      "boss": "",
+      "reward": 174,
+      "cap": 21,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 45,
+          "interval": 0.7282,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "voidling": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 90,
+          "interval": 0.5982,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "voidling": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.46
+          }
+        },
+        {
+          "until": 135,
+          "interval": 0.5332,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "voidling": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.46
+          }
+        }
+      ],
+      "biome": "sanctum",
+      "affix_chance": 0.221,
+      "foe_hp_mult": 2.795
+    },
+    {
+      "id": 83,
+      "name": "Eventide Chancel",
+      "clear": 140,
+      "boss": "",
+      "reward": 176,
+      "cap": 21,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 46,
+          "interval": 0.7254,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "voidling": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 93,
+          "interval": 0.5954,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "voidling": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.47
+          }
+        },
+        {
+          "until": 140,
+          "interval": 0.5304,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "voidling": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.47
+          }
+        }
+      ],
+      "biome": "sanctum",
+      "affix_chance": 0.224,
+      "foe_hp_mult": 2.83
+    },
+    {
+      "id": 84,
+      "name": "Null-Glass Nave",
+      "clear": 145,
+      "boss": "",
+      "reward": 178,
+      "cap": 21,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 48,
+          "interval": 0.7226,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "voidling": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 96,
+          "interval": 0.5926,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "voidling": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.48
+          }
+        },
+        {
+          "until": 145,
+          "interval": 0.5276,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "voidling": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.48
+          }
+        }
+      ],
+      "biome": "sanctum",
+      "affix_chance": 0.226,
+      "foe_hp_mult": 2.865
+    },
+    {
+      "id": 85,
+      "name": "Singularity Choir",
+      "clear": 135,
+      "boss": "",
+      "reward": 180,
+      "cap": 21,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 45,
+          "interval": 0.7198,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "voidling": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 90,
+          "interval": 0.5898,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "voidling": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.49
+          }
+        },
+        {
+          "until": 135,
+          "interval": 0.5248,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "voidling": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.49
+          }
+        }
+      ],
+      "biome": "sanctum",
+      "affix_chance": 0.229,
+      "foe_hp_mult": 2.9
+    },
+    {
+      "id": 86,
+      "name": "Eclipsed Reliquary",
+      "clear": 140,
+      "boss": "",
+      "reward": 182,
+      "cap": 21,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 46,
+          "interval": 0.717,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "voidling": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 93,
+          "interval": 0.587,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "voidling": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.5
+          }
+        },
+        {
+          "until": 140,
+          "interval": 0.522,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "voidling": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.5
+          }
+        }
+      ],
+      "biome": "sanctum",
+      "affix_chance": 0.232,
+      "foe_hp_mult": 2.935
+    },
+    {
+      "id": 87,
+      "name": "Warp-Stone Terrace",
+      "clear": 145,
+      "boss": "",
+      "reward": 184,
+      "cap": 21,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 48,
+          "interval": 0.7142,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "voidling": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 96,
+          "interval": 0.5842,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "voidling": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.51
+          }
+        },
+        {
+          "until": 145,
+          "interval": 0.5192,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "voidling": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.51
+          }
+        }
+      ],
+      "biome": "sanctum",
+      "affix_chance": 0.235,
+      "foe_hp_mult": 2.97
+    },
+    {
+      "id": 88,
+      "name": "Breach Sanctum",
+      "clear": 135,
+      "boss": "",
+      "reward": 186,
+      "cap": 21,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 45,
+          "interval": 0.7114,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "voidling": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 90,
+          "interval": 0.5814,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "voidling": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.52
+          }
+        },
+        {
+          "until": 135,
+          "interval": 0.5164,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "voidling": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.52
+          }
+        }
+      ],
+      "biome": "sanctum",
+      "affix_chance": 0.238,
+      "foe_hp_mult": 3.005
+    },
+    {
+      "id": 89,
+      "name": "Six-Winged Threshold",
+      "clear": 140,
+      "boss": "",
+      "reward": 188,
+      "cap": 21,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 46,
+          "interval": 0.7086,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "voidling": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 93,
+          "interval": 0.5786,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "voidling": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.53
+          }
+        },
+        {
+          "until": 140,
+          "interval": 0.5136,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "voidling": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.53
+          }
+        }
+      ],
+      "biome": "sanctum",
+      "affix_chance": 0.24,
+      "foe_hp_mult": 3.04
+    },
+    {
+      "id": 90,
+      "name": "Choir of the Seraph",
+      "clear": 105,
+      "boss": "seraph",
+      "reward": 190,
+      "cap": 21,
+      "drafts": [
+        28,
+        62
+      ],
+      "waves": [
+        {
+          "until": 35,
+          "interval": 0.7058,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "voidling": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 70,
+          "interval": 0.5758,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "voidling": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.54
+          }
+        },
+        {
+          "until": 105,
+          "interval": 0.5108,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "voidling": 1.3,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7,
+            "seraphim": 0.54
+          }
+        }
+      ],
+      "biome": "sanctum",
+      "affix_chance": 0.243,
+      "foe_hp_mult": 3.075,
+      "boss_hp_mult": 1.21
+    },
+    {
+      "id": 91,
+      "name": "Starlit Foundry",
+      "clear": 135,
+      "boss": "",
+      "reward": 192,
+      "cap": 21,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 45,
+          "interval": 0.703,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "seraphim": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 90,
+          "interval": 0.573,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "seraphim": 0.55,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7
+          }
+        },
+        {
+          "until": 135,
+          "interval": 0.508,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "seraphim": 0.55,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7
+          }
+        }
+      ],
+      "biome": "crucible",
+      "affix_chance": 0.246,
+      "foe_hp_mult": 3.11
+    },
+    {
+      "id": 92,
+      "name": "Solar Anvil",
+      "clear": 140,
+      "boss": "",
+      "reward": 194,
+      "cap": 21,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 46,
+          "interval": 0.7002,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "seraphim": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 93,
+          "interval": 0.5702,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "seraphim": 0.56,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7
+          }
+        },
+        {
+          "until": 140,
+          "interval": 0.5052,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "seraphim": 0.56,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7
+          }
+        }
+      ],
+      "biome": "crucible",
+      "affix_chance": 0.249,
+      "foe_hp_mult": 3.145
+    },
+    {
+      "id": 93,
+      "name": "Nebula Kiln",
+      "clear": 145,
+      "boss": "",
+      "reward": 196,
+      "cap": 21,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 48,
+          "interval": 0.6974,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "seraphim": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 96,
+          "interval": 0.5674,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "seraphim": 0.57,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7
+          }
+        },
+        {
+          "until": 145,
+          "interval": 0.5024,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "seraphim": 0.57,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7
+          }
+        }
+      ],
+      "biome": "crucible",
+      "affix_chance": 0.252,
+      "foe_hp_mult": 3.18
+    },
+    {
+      "id": 94,
+      "name": "Constellation Forge",
+      "clear": 135,
+      "boss": "",
+      "reward": 198,
+      "cap": 21,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 45,
+          "interval": 0.6946,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "seraphim": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 90,
+          "interval": 0.5646,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "seraphim": 0.58,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7
+          }
+        },
+        {
+          "until": 135,
+          "interval": 0.4996,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "seraphim": 0.58,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7
+          }
+        }
+      ],
+      "biome": "crucible",
+      "affix_chance": 0.254,
+      "foe_hp_mult": 3.215
+    },
+    {
+      "id": 95,
+      "name": "Zenith Walk",
+      "clear": 140,
+      "boss": "",
+      "reward": 200,
+      "cap": 21,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 46,
+          "interval": 0.6918,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "seraphim": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 93,
+          "interval": 0.5618,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "seraphim": 0.59,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7
+          }
+        },
+        {
+          "until": 140,
+          "interval": 0.4968,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "seraphim": 0.59,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7
+          }
+        }
+      ],
+      "biome": "crucible",
+      "affix_chance": 0.257,
+      "foe_hp_mult": 3.25
+    },
+    {
+      "id": 96,
+      "name": "Aether Smeltery",
+      "clear": 145,
+      "boss": "",
+      "reward": 202,
+      "cap": 21,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 48,
+          "interval": 0.689,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "seraphim": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 96,
+          "interval": 0.559,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "seraphim": 0.6,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7
+          }
+        },
+        {
+          "until": 145,
+          "interval": 0.494,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "seraphim": 0.6,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7
+          }
+        }
+      ],
+      "biome": "crucible",
+      "affix_chance": 0.26,
+      "foe_hp_mult": 3.285
+    },
+    {
+      "id": 97,
+      "name": "Corona Bastion",
+      "clear": 135,
+      "boss": "",
+      "reward": 204,
+      "cap": 21,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 45,
+          "interval": 0.6862,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "seraphim": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 90,
+          "interval": 0.5562,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "seraphim": 0.61,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7
+          }
+        },
+        {
+          "until": 135,
+          "interval": 0.4912,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "seraphim": 0.61,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7
+          }
+        }
+      ],
+      "biome": "crucible",
+      "affix_chance": 0.263,
+      "foe_hp_mult": 3.32
+    },
+    {
+      "id": 98,
+      "name": "Supernova Nave",
+      "clear": 140,
+      "boss": "",
+      "reward": 206,
+      "cap": 21,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 46,
+          "interval": 0.6834,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "seraphim": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 93,
+          "interval": 0.5534,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "seraphim": 0.62,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7
+          }
+        },
+        {
+          "until": 140,
+          "interval": 0.4884,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "seraphim": 0.62,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7
+          }
+        }
+      ],
+      "biome": "crucible",
+      "affix_chance": 0.266,
+      "foe_hp_mult": 3.355
+    },
+    {
+      "id": 99,
+      "name": "Crown of Embers",
+      "clear": 145,
+      "boss": "",
+      "reward": 208,
+      "cap": 21,
+      "drafts": [
+        36,
+        86
+      ],
+      "waves": [
+        {
+          "until": 48,
+          "interval": 0.6806,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "seraphim": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 96,
+          "interval": 0.5506,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "seraphim": 0.63,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7
+          }
+        },
+        {
+          "until": 145,
+          "interval": 0.4856,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "seraphim": 0.63,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7
+          }
+        }
+      ],
+      "biome": "crucible",
+      "affix_chance": 0.268,
+      "foe_hp_mult": 3.39
+    },
+    {
+      "id": 100,
+      "name": "The Astral Crucible",
+      "clear": 105,
+      "boss": "hierophant",
+      "reward": 210,
+      "cap": 21,
+      "drafts": [
+        28,
+        62
+      ],
+      "waves": [
+        {
+          "until": 35,
+          "interval": 0.6778,
+          "mix": {
+            "basic": 3,
+            "fast": 1.5,
+            "tank": 1.5,
+            "seraphim": 1.2,
+            "shade": 0.8,
+            "revenant": 0.6,
+            "wisp": 0.6,
+            "lurker": 0.6
+          }
+        },
+        {
+          "until": 70,
+          "interval": 0.5478,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "seraphim": 0.64,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7
+          }
+        },
+        {
+          "until": 105,
+          "interval": 0.4828,
+          "mix": {
+            "basic": 2.5,
+            "fast": 2,
+            "tank": 2,
+            "ranged": 2,
+            "splitter": 1.5,
+            "elite": 1.85,
+            "seraphim": 0.64,
+            "shade": 1.0,
+            "shield": 0.65,
+            "ram": 0.65,
+            "revenant": 0.7
+          }
+        }
+      ],
+      "biome": "crucible",
+      "affix_chance": 0.271,
+      "foe_hp_mult": 3.425,
+      "boss_hp_mult": 1.29
+    }
+  ]
+}

@@ -1,0 +1,1027 @@
+{
+  "weapons": [
+    {
+      "id": "orbit",
+      "name": "Orbit Blade",
+      "summary": "Blades circle you and cut whatever steps into the ring.",
+      "unlock": "Yours from the first step.",
+      "rule": "start",
+      "ranks": [
+        "Blades quicken.",
+        "The ring sits wider.",
+        "Each cut reaches a little farther."
+      ],
+      "evolve": {
+        "with": "keen_edge",
+        "name": "Ashen Halo",
+        "desc": "One more blade, and the ring cuts faster.",
+        "effects": [
+          {
+            "stat": "orbit_count",
+            "op": "add",
+            "value": 1
+          },
+          {
+            "stat": "orbit_hit_cd",
+            "op": "mul",
+            "value": 0.8
+          },
+          {
+            "stat": "orbit_hit_radius",
+            "op": "add",
+            "value": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "hammer",
+      "name": "Close Hammer",
+      "summary": "A slow slam in front of you. Stay near. What you hit staggers.",
+      "unlock": "Reach wave 4.",
+      "rule": "wave",
+      "need": 4,
+      "ranks": [
+        "The slam spreads a little wider.",
+        "Stagger lasts a breath longer.",
+        "The hammer bites a little harder."
+      ],
+      "evolve": {
+        "with": "thorn_mail",
+        "name": "Quake Maul",
+        "desc": "The quake reaches the full slam and hits harder.",
+        "effects": [
+          {
+            "stat": "hammer_stun",
+            "op": "add",
+            "value": 0.1
+          },
+          {
+            "stat": "hammer_damage",
+            "op": "add",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "chain",
+      "name": "Chain Lightning",
+      "summary": "Arcs to a nearby foe, then jumps through anyone packed beside them.",
+      "unlock": "Reach wave 7.",
+      "rule": "wave",
+      "need": 7,
+      "ranks": [
+        "The first arc reaches a little farther.",
+        "Jumps search a wider crowd.",
+        "Marked foes drag their feet."
+      ],
+      "evolve": {
+        "with": "crowd_sense",
+        "name": "Tempest",
+        "desc": "Two more jumps, and the arcs come faster.",
+        "effects": [
+          {
+            "stat": "chain_jumps",
+            "op": "add",
+            "value": 2
+          },
+          {
+            "stat": "chain_interval",
+            "op": "mul",
+            "value": 0.82
+          }
+        ]
+      }
+    },
+    {
+      "id": "lance",
+      "name": "Dash Lance",
+      "summary": "Short thrusts while you move. The dash is the real strike.",
+      "unlock": "Break the Warden once.",
+      "rule": "boss",
+      "need": 1,
+      "ranks": [
+        "The dash carries a little farther.",
+        "Thrusts reach farther.",
+        "The dash returns a little sooner."
+      ],
+      "evolve": {
+        "with": "short_breath",
+        "name": "Starfall Lance",
+        "desc": "The dash strike is wider and much heavier.",
+        "effects": [
+          {
+            "stat": "lance_dash_damage",
+            "op": "add",
+            "value": 3
+          },
+          {
+            "stat": "lance_dash_width",
+            "op": "add",
+            "value": 18
+          },
+          {
+            "stat": "lance_damage",
+            "op": "add",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "fan",
+      "name": "Cinder Fan",
+      "summary": "A fast cone in front of you. Keep them in the wedge.",
+      "unlock": "Clear stage 3.",
+      "rule": "stage",
+      "need": 3,
+      "ranks": [
+        "The wedge opens a little.",
+        "It reaches farther.",
+        "The fan comes around sooner."
+      ],
+      "evolve": {
+        "with": "ember_wake",
+        "name": "Dragon's Breath",
+        "desc": "A wider, longer, hotter cone.",
+        "effects": [
+          {
+            "stat": "fan_arc",
+            "op": "add",
+            "value": 0.4
+          },
+          {
+            "stat": "fan_range",
+            "op": "add",
+            "value": 40
+          },
+          {
+            "stat": "fan_damage",
+            "op": "add",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "pike",
+      "name": "Ash Pike",
+      "summary": "A shot that pierces the whole line. Line them up.",
+      "unlock": "Clear stage 8.",
+      "rule": "stage",
+      "need": 8,
+      "ranks": [
+        "The pike flies faster.",
+        "It bites a little harder.",
+        "It returns sooner."
+      ],
+      "evolve": {
+        "with": "long_stride",
+        "name": "Sky Piercer",
+        "desc": "Two pikes fly at once, faster.",
+        "effects": [
+          {
+            "stat": "pike_count",
+            "op": "add",
+            "value": 1
+          },
+          {
+            "stat": "pike_speed",
+            "op": "mul",
+            "value": 1.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "field",
+      "name": "Slow Field",
+      "summary": "A ring that drags nearby foes. Stand where they bunch.",
+      "unlock": "Clear stage 12.",
+      "rule": "stage",
+      "need": 12,
+      "ranks": [
+        "The field sits wider.",
+        "The drag lasts longer.",
+        "The ring pulses sooner."
+      ],
+      "evolve": {
+        "with": "ash_ward",
+        "name": "Gravity Well",
+        "desc": "The field pulls foes in and grows.",
+        "effects": [
+          {
+            "stat": "field_radius",
+            "op": "add",
+            "value": 30
+          },
+          {
+            "stat": "field_pull",
+            "op": "add",
+            "value": 60
+          }
+        ]
+      }
+    },
+    {
+      "id": "burst",
+      "name": "Ember Burst",
+      "summary": "A blast around your body. Dash in, then let it pop.",
+      "unlock": "Clear stage 18.",
+      "rule": "stage",
+      "need": 18,
+      "ranks": [
+        "The blast reaches farther.",
+        "It bites a little harder.",
+        "The next pop comes sooner."
+      ],
+      "evolve": {
+        "with": "glass_tempo",
+        "name": "Supernova",
+        "desc": "A far wider, heavier blast.",
+        "effects": [
+          {
+            "stat": "burst_radius",
+            "op": "add",
+            "value": 40
+          },
+          {
+            "stat": "burst_damage",
+            "op": "add",
+            "value": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "boomerang",
+      "name": "Ash Boomerang",
+      "summary": "Thrown blades fly out and come back. Each one hits going and coming.",
+      "unlock": "Clear stage 6.",
+      "rule": "stage",
+      "need": 6,
+      "tile": -1,
+      "stats": {
+        "boom_interval": 0.92,
+        "boom_range": 330.0,
+        "boom_speed": 860.0,
+        "boom_damage": 3.0,
+        "boom_count": 1.0,
+        "boom_radius": 30.0
+      },
+      "intervals": [
+        "boom_interval"
+      ],
+      "ranks": [
+        "It flies a little farther.",
+        "It comes back sooner.",
+        "It cuts a little wider."
+      ],
+      "mastery": [
+        [
+          {
+            "stat": "boom_range",
+            "op": "add",
+            "value": 20
+          }
+        ],
+        [
+          {
+            "stat": "boom_interval",
+            "op": "mul",
+            "value": 0.94
+          }
+        ],
+        [
+          {
+            "stat": "boom_radius",
+            "op": "add",
+            "value": 4
+          }
+        ]
+      ],
+      "evolve": {
+        "with": "fleetfoot",
+        "name": "Twin Moons",
+        "desc": "Two blades go out, and they come back faster.",
+        "effects": [
+          {
+            "stat": "boom_count",
+            "op": "add",
+            "value": 1
+          },
+          {
+            "stat": "boom_speed",
+            "op": "mul",
+            "value": 1.2
+          }
+        ]
+      }
+    },
+    {
+      "id": "crossbow",
+      "name": "Ash Crossbow",
+      "summary": "Fast bolts at the nearest foe. Great on one big target.",
+      "unlock": "Clear stage 14.",
+      "rule": "stage",
+      "need": 14,
+      "tile": 250,
+      "stats": {
+        "xbow_interval": 0.46,
+        "xbow_speed": 1150.0,
+        "xbow_damage": 3.0,
+        "xbow_count": 1.0,
+        "xbow_pierce": 0.0,
+        "xbow_range": 620.0
+      },
+      "intervals": [
+        "xbow_interval"
+      ],
+      "ranks": [
+        "Bolts fly faster.",
+        "It sees farther.",
+        "It reloads sooner."
+      ],
+      "mastery": [
+        [
+          {
+            "stat": "xbow_speed",
+            "op": "mul",
+            "value": 1.08
+          }
+        ],
+        [
+          {
+            "stat": "xbow_range",
+            "op": "add",
+            "value": 50
+          }
+        ],
+        [
+          {
+            "stat": "xbow_interval",
+            "op": "mul",
+            "value": 0.95
+          }
+        ]
+      ],
+      "evolve": {
+        "with": "crowd_sense",
+        "name": "Ballista",
+        "desc": "Bolts punch through three foes.",
+        "effects": [
+          {
+            "stat": "xbow_pierce",
+            "op": "add",
+            "value": 2
+          },
+          {
+            "stat": "xbow_damage",
+            "op": "add",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "bombs",
+      "name": "Powder Bombs",
+      "summary": "Lobs a bomb at the biggest crowd nearby. The ring shows where it lands.",
+      "unlock": "Clear stage 22.",
+      "rule": "stage",
+      "need": 22,
+      "tile": 237,
+      "stats": {
+        "bomb_interval": 0.92,
+        "bomb_range": 430.0,
+        "bomb_radius": 112.0,
+        "bomb_damage": 6.0,
+        "bomb_fuse": 0.5,
+        "bomb_count": 1.0,
+        "bomb_cluster": 0.0
+      },
+      "intervals": [
+        "bomb_interval"
+      ],
+      "ranks": [
+        "Blasts spread a little wider.",
+        "Fuses burn a little shorter.",
+        "It throws a little sooner."
+      ],
+      "mastery": [
+        [
+          {
+            "stat": "bomb_radius",
+            "op": "add",
+            "value": 8
+          }
+        ],
+        [
+          {
+            "stat": "bomb_fuse",
+            "op": "add",
+            "value": -0.06
+          }
+        ],
+        [
+          {
+            "stat": "bomb_interval",
+            "op": "mul",
+            "value": 0.95
+          }
+        ]
+      ],
+      "evolve": {
+        "with": "ember_wake",
+        "name": "Cluster Charge",
+        "desc": "Each blast throws three small blasts around it.",
+        "effects": [
+          {
+            "stat": "bomb_cluster",
+            "op": "add",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "frost",
+      "name": "Frost Nova",
+      "summary": "A cold blast around you that freezes small foes in place. Bosses only slow.",
+      "unlock": "Clear stage 26.",
+      "rule": "stage",
+      "need": 26,
+      "tile": 128,
+      "stats": {
+        "frost_interval": 1.35,
+        "frost_radius": 205.0,
+        "frost_damage": 4.0,
+        "frost_freeze": 0.5
+      },
+      "intervals": [
+        "frost_interval"
+      ],
+      "ranks": [
+        "The nova reaches farther.",
+        "Ice holds a breath longer.",
+        "It comes around sooner."
+      ],
+      "mastery": [
+        [
+          {
+            "stat": "frost_radius",
+            "op": "add",
+            "value": 12
+          }
+        ],
+        [
+          {
+            "stat": "frost_freeze",
+            "op": "add",
+            "value": 0.1
+          }
+        ],
+        [
+          {
+            "stat": "frost_interval",
+            "op": "mul",
+            "value": 0.95
+          }
+        ]
+      ],
+      "evolve": {
+        "with": "calm_hands",
+        "name": "Absolute Zero",
+        "desc": "A much wider nova that freezes for longer.",
+        "effects": [
+          {
+            "stat": "frost_radius",
+            "op": "add",
+            "value": 50
+          },
+          {
+            "stat": "frost_freeze",
+            "op": "add",
+            "value": 0.4
+          }
+        ]
+      }
+    },
+    {
+      "id": "flame",
+      "name": "Flame Ring",
+      "summary": "A ring of fire burns around you. Keep foes at the edge of the ring.",
+      "unlock": "Clear stage 32.",
+      "rule": "stage",
+      "need": 32,
+      "tile": -1,
+      "stats": {
+        "flame_interval": 0.34,
+        "flame_radius": 132.0,
+        "flame_width": 64.0,
+        "flame_damage": 2.0,
+        "flame_twin": 0.0
+      },
+      "intervals": [
+        "flame_interval"
+      ],
+      "ranks": [
+        "The ring burns wider.",
+        "It sits a little farther out.",
+        "It burns faster."
+      ],
+      "mastery": [
+        [
+          {
+            "stat": "flame_width",
+            "op": "add",
+            "value": 8
+          }
+        ],
+        [
+          {
+            "stat": "flame_radius",
+            "op": "add",
+            "value": 10
+          }
+        ],
+        [
+          {
+            "stat": "flame_interval",
+            "op": "mul",
+            "value": 0.95
+          }
+        ]
+      ],
+      "evolve": {
+        "with": "thorn_mail",
+        "name": "Sun Ring",
+        "desc": "A second ring of fire burns farther out.",
+        "effects": [
+          {
+            "stat": "flame_twin",
+            "op": "add",
+            "value": 1
+          },
+          {
+            "stat": "flame_damage",
+            "op": "add",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "totem",
+      "name": "Storm Totem",
+      "summary": "Plants a totem where you stand. It zaps nearby foes until it fades.",
+      "unlock": "Defeat 6 bosses.",
+      "rule": "boss",
+      "need": 6,
+      "tile": 130,
+      "stats": {
+        "totem_interval": 2.4,
+        "totem_life": 6.5,
+        "totem_zap": 0.55,
+        "totem_damage": 3.0,
+        "totem_range": 310.0,
+        "totem_max": 2.0,
+        "totem_jumps": 0.0
+      },
+      "intervals": [
+        "totem_interval",
+        "totem_zap"
+      ],
+      "ranks": [
+        "Totems see farther.",
+        "They last longer.",
+        "They zap faster."
+      ],
+      "mastery": [
+        [
+          {
+            "stat": "totem_range",
+            "op": "add",
+            "value": 20
+          }
+        ],
+        [
+          {
+            "stat": "totem_life",
+            "op": "add",
+            "value": 1.0
+          }
+        ],
+        [
+          {
+            "stat": "totem_zap",
+            "op": "mul",
+            "value": 0.95
+          }
+        ]
+      ],
+      "evolve": {
+        "with": "short_breath",
+        "name": "Storm Spire",
+        "desc": "One more totem, and its bolts jump.",
+        "effects": [
+          {
+            "stat": "totem_max",
+            "op": "add",
+            "value": 1
+          },
+          {
+            "stat": "totem_jumps",
+            "op": "add",
+            "value": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "scythe",
+      "name": "Reaper Scythe",
+      "summary": "A full sweep around you. The tip of the blade cuts hardest.",
+      "unlock": "Clear stage 44.",
+      "rule": "stage",
+      "need": 44,
+      "tile": 261,
+      "stats": {
+        "scythe_interval": 1.15,
+        "scythe_radius": 184.0,
+        "scythe_damage": 3.0,
+        "scythe_sweep": 0.32
+      },
+      "intervals": [
+        "scythe_interval"
+      ],
+      "ranks": [
+        "The blade reaches farther.",
+        "The sweep is quicker.",
+        "It comes around sooner."
+      ],
+      "mastery": [
+        [
+          {
+            "stat": "scythe_radius",
+            "op": "add",
+            "value": 12
+          }
+        ],
+        [
+          {
+            "stat": "scythe_sweep",
+            "op": "mul",
+            "value": 0.9
+          }
+        ],
+        [
+          {
+            "stat": "scythe_interval",
+            "op": "mul",
+            "value": 0.95
+          }
+        ]
+      ],
+      "evolve": {
+        "with": "glass_tempo",
+        "name": "Harvest Moon",
+        "desc": "A longer reach that bites harder.",
+        "effects": [
+          {
+            "stat": "scythe_radius",
+            "op": "add",
+            "value": 44
+          },
+          {
+            "stat": "scythe_damage",
+            "op": "add",
+            "value": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "wolves",
+      "name": "Spirit Wolves",
+      "summary": "Spirit wolves run down nearby foes and bite. They never leave your side for long.",
+      "unlock": "Clear stage 50.",
+      "rule": "stage",
+      "need": 50,
+      "tile": -1,
+      "stats": {
+        "wolf_count": 2.0,
+        "wolf_speed": 820.0,
+        "wolf_damage": 3.0,
+        "wolf_bite_cd": 0.55,
+        "wolf_range": 440.0
+      },
+      "intervals": [
+        "wolf_bite_cd"
+      ],
+      "ranks": [
+        "Wolves run faster.",
+        "They hunt farther.",
+        "They bite sooner."
+      ],
+      "mastery": [
+        [
+          {
+            "stat": "wolf_speed",
+            "op": "mul",
+            "value": 1.06
+          }
+        ],
+        [
+          {
+            "stat": "wolf_range",
+            "op": "add",
+            "value": 30
+          }
+        ],
+        [
+          {
+            "stat": "wolf_bite_cd",
+            "op": "mul",
+            "value": 0.95
+          }
+        ]
+      ],
+      "evolve": {
+        "with": "ash_ward",
+        "name": "Moon Pack",
+        "desc": "Two more wolves join the pack and bite faster.",
+        "effects": [
+          {
+            "stat": "wolf_count",
+            "op": "add",
+            "value": 2
+          },
+          {
+            "stat": "wolf_bite_cd",
+            "op": "mul",
+            "value": 0.8
+          }
+        ]
+      }
+    },
+    {
+      "id": "chakram",
+      "name": "Sun Chakram",
+      "summary": "Ricocheting solar discs bounce between foes across the arena.",
+      "unlock": "Clear stage 56.",
+      "rule": "stage",
+      "need": 56,
+      "tile": 250,
+      "stats": {
+        "chakram_interval": 0.72,
+        "chakram_damage": 3.0,
+        "chakram_count": 1.0,
+        "chakram_bounces": 3.0,
+        "chakram_range": 480.0,
+        "chakram_speed": 980.0
+      },
+      "intervals": [
+        "chakram_interval"
+      ],
+      "ranks": [
+        "Discs fly faster.",
+        "They seek targets farther out.",
+        "They return to your hand sooner."
+      ],
+      "mastery": [
+        [
+          {
+            "stat": "chakram_speed",
+            "op": "mul",
+            "value": 1.08
+          }
+        ],
+        [
+          {
+            "stat": "chakram_range",
+            "op": "add",
+            "value": 40
+          }
+        ],
+        [
+          {
+            "stat": "chakram_interval",
+            "op": "mul",
+            "value": 0.95
+          }
+        ]
+      ],
+      "evolve": {
+        "with": "keen_edge",
+        "name": "Eclipse Wheel",
+        "desc": "One more solar disc, and each ricochets two additional times.",
+        "effects": [
+          {
+            "stat": "chakram_count",
+            "op": "add",
+            "value": 1
+          },
+          {
+            "stat": "chakram_bounces",
+            "op": "add",
+            "value": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "glaive",
+      "name": "Crescent Glaive",
+      "summary": "Sweeping lunar polearm that cleaves wide arcs in front and behind.",
+      "unlock": "Clear stage 64.",
+      "rule": "stage",
+      "need": 64,
+      "tile": 261,
+      "stats": {
+        "glaive_interval": 0.78,
+        "glaive_damage": 4.0,
+        "glaive_radius": 175.0,
+        "glaive_arc": 2.2,
+        "glaive_echo": 0.0
+      },
+      "intervals": [
+        "glaive_interval"
+      ],
+      "ranks": [
+        "The crescent reaches farther.",
+        "The arc opens wider.",
+        "Swings come around sooner."
+      ],
+      "mastery": [
+        [
+          {
+            "stat": "glaive_radius",
+            "op": "add",
+            "value": 14
+          }
+        ],
+        [
+          {
+            "stat": "glaive_arc",
+            "op": "add",
+            "value": 0.2
+          }
+        ],
+        [
+          {
+            "stat": "glaive_interval",
+            "op": "mul",
+            "value": 0.95
+          }
+        ]
+      ],
+      "evolve": {
+        "with": "long_stride",
+        "name": "Fullmoon Reaver",
+        "desc": "Unleashes a second back-swing echo and bites harder.",
+        "effects": [
+          {
+            "stat": "glaive_echo",
+            "op": "add",
+            "value": 1
+          },
+          {
+            "stat": "glaive_damage",
+            "op": "add",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "sentinel",
+      "name": "Aether Sentinel",
+      "summary": "Floating arcane crystal that fires rapid beams at nearby threats.",
+      "unlock": "Defeat 8 bosses.",
+      "rule": "boss",
+      "need": 8,
+      "tile": 130,
+      "stats": {
+        "sentinel_interval": 0.48,
+        "sentinel_damage": 3.0,
+        "sentinel_range": 420.0,
+        "sentinel_beams": 1.0,
+        "sentinel_arc": 0.0
+      },
+      "intervals": [
+        "sentinel_interval"
+      ],
+      "ranks": [
+        "Beams reach farther.",
+        "Fires slightly faster.",
+        "Crystal locks on quicker."
+      ],
+      "mastery": [
+        [
+          {
+            "stat": "sentinel_range",
+            "op": "add",
+            "value": 30
+          }
+        ],
+        [
+          {
+            "stat": "sentinel_interval",
+            "op": "mul",
+            "value": 0.95
+          }
+        ],
+        [
+          {
+            "stat": "sentinel_range",
+            "op": "add",
+            "value": 25
+          }
+        ]
+      ],
+      "evolve": {
+        "with": "crowd_sense",
+        "name": "Astral Pylon",
+        "desc": "Fires an extra beam and chains an overload spark to a nearby foe.",
+        "effects": [
+          {
+            "stat": "sentinel_beams",
+            "op": "add",
+            "value": 1
+          },
+          {
+            "stat": "sentinel_arc",
+            "op": "add",
+            "value": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "meteor",
+      "name": "Starfall",
+      "summary": "Calls down astral comets onto the densest pack of foes.",
+      "unlock": "Clear stage 74.",
+      "rule": "stage",
+      "need": 74,
+      "tile": 237,
+      "stats": {
+        "meteor_interval": 0.96,
+        "meteor_damage": 6.0,
+        "meteor_radius": 118.0,
+        "meteor_range": 440.0,
+        "meteor_count": 1.0
+      },
+      "intervals": [
+        "meteor_interval"
+      ],
+      "ranks": [
+        "Impact craters spread wider.",
+        "Comets strike farther from you.",
+        "The stars fall sooner."
+      ],
+      "mastery": [
+        [
+          {
+            "stat": "meteor_radius",
+            "op": "add",
+            "value": 10
+          }
+        ],
+        [
+          {
+            "stat": "meteor_range",
+            "op": "add",
+            "value": 30
+          }
+        ],
+        [
+          {
+            "stat": "meteor_interval",
+            "op": "mul",
+            "value": 0.95
+          }
+        ]
+      ],
+      "evolve": {
+        "with": "ember_wake",
+        "name": "Supernova Rain",
+        "desc": "Calls down an additional comet and widens the blast.",
+        "effects": [
+          {
+            "stat": "meteor_count",
+            "op": "add",
+            "value": 1
+          },
+          {
+            "stat": "meteor_radius",
+            "op": "add",
+            "value": 28
+          }
+        ]
+      }
+    }
+  ]
+}

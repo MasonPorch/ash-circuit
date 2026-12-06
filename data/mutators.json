@@ -1,0 +1,89 @@
+{
+  "mutators": [
+    {
+      "id": "glass_night",
+      "name": "Glass Night",
+      "desc": "One less life. They arrive sooner. More ash if you take it.",
+      "ash_mult": 1.25,
+      "interval_mult": 0.84,
+      "effects": [
+        {
+          "stat": "max_hp",
+          "op": "add",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "id": "ash_wind",
+      "name": "Ash Wind",
+      "desc": "You are quicker. They are a step slower.",
+      "ash_mult": 1.25,
+      "enemy_speed_mult": 0.9,
+      "effects": [
+        {
+          "stat": "move_speed",
+          "op": "mul",
+          "value": 1.12
+        }
+      ]
+    },
+    {
+      "id": "crowded",
+      "name": "Crowded Circuit",
+      "desc": "The edges stay busy. They do not move any faster for it.",
+      "ash_mult": 1.25,
+      "interval_mult": 0.7,
+      "enemy_speed_mult": 0.94
+    },
+    {
+      "id": "long_shadows",
+      "name": "Long Shadows",
+      "desc": "Sparks own the rim. Step through their lines.",
+      "ash_mult": 1.25,
+      "ranged_weight": 2.6
+    },
+    {
+      "id": "still_embers",
+      "name": "Still Embers",
+      "desc": "The dash is slower to return, and it always leaves fire.",
+      "ash_mult": 1.25,
+      "effects": [
+        {
+          "stat": "dash_cd",
+          "op": "mul",
+          "value": 1.16
+        },
+        {
+          "stat": "trail_time",
+          "op": "add",
+          "value": 0.4
+        },
+        {
+          "stat": "trail_damage",
+          "op": "add",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "close_quarters",
+      "name": "Close Quarters",
+      "desc": "The field draws in. Close weapons breathe easier.",
+      "ash_mult": 1.25,
+      "arena_extra_inset": 78,
+      "effects": [
+        {
+          "stat": "hammer_radius",
+          "op": "add",
+          "value": 18
+        },
+        {
+          "stat": "orbit_radius",
+          "op": "add",
+          "value": 12
+        }
+      ]
+    }
+  ]
+}

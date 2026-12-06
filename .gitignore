@@ -1,0 +1,17 @@
+.godot/
+builds/
+*.apk
+*.aab
+*.keystore
+*.jks
+export_credentials.cfg
+
+# Cloud keys (copy scripts/cloud_keys.example.gd)
+scripts/cloud_keys.gd
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

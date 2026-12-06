@@ -1,0 +1,1143 @@
+{
+  "pieces": [
+    {
+      "id": "ash_cowl",
+      "name": "Ash Cowl",
+      "slot": "helm",
+      "tier": 1,
+      "stat": "max_hp",
+      "value": 1
+    },
+    {
+      "id": "ash_brow",
+      "name": "Ash Brow",
+      "slot": "helm",
+      "tier": 1,
+      "stat": "pickup",
+      "value": 16
+    },
+    {
+      "id": "ember_hood",
+      "name": "Ember Hood",
+      "slot": "helm",
+      "tier": 2,
+      "stat": "max_hp",
+      "value": 1
+    },
+    {
+      "id": "kindling_crest",
+      "name": "Kindling Crest",
+      "slot": "helm",
+      "tier": 3,
+      "stat": "pickup",
+      "value": 28
+    },
+    {
+      "id": "cinder_crown",
+      "name": "Cinder Crown",
+      "slot": "helm",
+      "tier": 4,
+      "stat": "max_hp",
+      "value": 2
+    },
+    {
+      "id": "pyre_sallet",
+      "name": "Pyre Sallet",
+      "slot": "helm",
+      "tier": 5,
+      "stat": "max_hp",
+      "value": 2
+    },
+    {
+      "id": "inferno_helm",
+      "name": "Inferno Helm",
+      "slot": "helm",
+      "tier": 6,
+      "stat": "move_speed",
+      "value": 28
+    },
+    {
+      "id": "relic_visage",
+      "name": "Relic Visage",
+      "slot": "helm",
+      "tier": 7,
+      "stat": "max_hp",
+      "value": 2
+    },
+    {
+      "id": "ash_vest",
+      "name": "Ash Vest",
+      "slot": "plate",
+      "tier": 1,
+      "stat": "thorn",
+      "value": 1
+    },
+    {
+      "id": "ash_mail",
+      "name": "Ash Mail",
+      "slot": "plate",
+      "tier": 1,
+      "stat": "max_hp",
+      "value": 1
+    },
+    {
+      "id": "ember_plate",
+      "name": "Ember Plate",
+      "slot": "plate",
+      "tier": 2,
+      "stat": "move_speed",
+      "value": 18
+    },
+    {
+      "id": "kindling_hauberk",
+      "name": "Kindling Hauberk",
+      "slot": "plate",
+      "tier": 3,
+      "stat": "thorn",
+      "value": 1
+    },
+    {
+      "id": "cinder_cuirass",
+      "name": "Cinder Cuirass",
+      "slot": "plate",
+      "tier": 4,
+      "stat": "max_hp",
+      "value": 1
+    },
+    {
+      "id": "pyre_plate",
+      "name": "Pyre Plate",
+      "slot": "plate",
+      "tier": 5,
+      "stat": "dash_cd",
+      "value": -0.08
+    },
+    {
+      "id": "inferno_carapace",
+      "name": "Inferno Carapace",
+      "slot": "plate",
+      "tier": 6,
+      "stat": "max_hp",
+      "value": 2
+    },
+    {
+      "id": "relic_aegis",
+      "name": "Relic Aegis",
+      "slot": "plate",
+      "tier": 7,
+      "stat": "thorn",
+      "value": 1
+    },
+    {
+      "id": "ash_bead",
+      "name": "Ash Bead",
+      "slot": "charm",
+      "tier": 1,
+      "stat": "pickup",
+      "value": 16
+    },
+    {
+      "id": "ash_chip",
+      "name": "Ash Chip",
+      "slot": "charm",
+      "tier": 1,
+      "stat": "coin_find",
+      "value": 0.06
+    },
+    {
+      "id": "ember_charm",
+      "name": "Ember Charm",
+      "slot": "charm",
+      "tier": 2,
+      "stat": "dash_cd",
+      "value": -0.06
+    },
+    {
+      "id": "kindling_spark",
+      "name": "Kindling Spark",
+      "slot": "charm",
+      "tier": 3,
+      "stat": "move_speed",
+      "value": 16
+    },
+    {
+      "id": "cinder_locket",
+      "name": "Cinder Locket",
+      "slot": "charm",
+      "tier": 4,
+      "stat": "coin_find",
+      "value": 0.1
+    },
+    {
+      "id": "pyre_sigil",
+      "name": "Pyre Sigil",
+      "slot": "charm",
+      "tier": 5,
+      "stat": "dash_speed",
+      "value": 60
+    },
+    {
+      "id": "inferno_heart",
+      "name": "Inferno Heart",
+      "slot": "charm",
+      "tier": 6,
+      "stat": "hurt_iframes",
+      "value": 0.04
+    },
+    {
+      "id": "relic_ember",
+      "name": "Relic Ember",
+      "slot": "charm",
+      "tier": 7,
+      "stat": "coin_find",
+      "value": 0.12
+    },
+    {
+      "id": "ash_band",
+      "name": "Ash Band",
+      "slot": "ring",
+      "tier": 1,
+      "stat": "dash_cd",
+      "value": -0.04
+    },
+    {
+      "id": "ash_loop",
+      "name": "Ash Loop",
+      "slot": "ring",
+      "tier": 1,
+      "stat": "coin_find",
+      "value": 0.052
+    },
+    {
+      "id": "ember_ring",
+      "name": "Ember Ring",
+      "slot": "ring",
+      "tier": 2,
+      "stat": "move_speed",
+      "value": 16
+    },
+    {
+      "id": "ember_signet",
+      "name": "Ember Signet",
+      "slot": "ring",
+      "tier": 2,
+      "stat": "pickup",
+      "value": 20
+    },
+    {
+      "id": "kindling_band",
+      "name": "Kindling Band",
+      "slot": "ring",
+      "tier": 3,
+      "stat": "dash_speed",
+      "value": 44
+    },
+    {
+      "id": "kindling_coil",
+      "name": "Kindling Coil",
+      "slot": "ring",
+      "tier": 3,
+      "stat": "coin_find",
+      "value": 0.076
+    },
+    {
+      "id": "cinder_ring",
+      "name": "Cinder Ring",
+      "slot": "ring",
+      "tier": 4,
+      "stat": "dash_cd",
+      "value": -0.07
+    },
+    {
+      "id": "cinder_seal",
+      "name": "Cinder Seal",
+      "slot": "ring",
+      "tier": 4,
+      "stat": "move_speed",
+      "value": 22
+    },
+    {
+      "id": "pyre_band",
+      "name": "Pyre Band",
+      "slot": "ring",
+      "tier": 5,
+      "stat": "dash_speed",
+      "value": 60
+    },
+    {
+      "id": "pyre_signet",
+      "name": "Pyre Signet",
+      "slot": "ring",
+      "tier": 5,
+      "stat": "coin_find",
+      "value": 0.1
+    },
+    {
+      "id": "inferno_ring",
+      "name": "Inferno Ring",
+      "slot": "ring",
+      "tier": 6,
+      "stat": "dash_cd",
+      "value": -0.09
+    },
+    {
+      "id": "inferno_coil",
+      "name": "Inferno Coil",
+      "slot": "ring",
+      "tier": 6,
+      "stat": "move_speed",
+      "value": 28
+    },
+    {
+      "id": "relic_band",
+      "name": "Relic Band",
+      "slot": "ring",
+      "tier": 7,
+      "stat": "pickup",
+      "value": 40
+    },
+    {
+      "id": "relic_signet",
+      "name": "Relic Signet",
+      "slot": "ring",
+      "tier": 7,
+      "stat": "dash_cd",
+      "value": -0.1
+    },
+    {
+      "id": "ash_pendant",
+      "name": "Ash Pendant",
+      "slot": "amulet",
+      "tier": 1,
+      "stat": "max_hp",
+      "value": 1
+    },
+    {
+      "id": "ash_token",
+      "name": "Ash Token",
+      "slot": "amulet",
+      "tier": 1,
+      "stat": "thorn",
+      "value": 1
+    },
+    {
+      "id": "ember_amulet",
+      "name": "Ember Amulet",
+      "slot": "amulet",
+      "tier": 2,
+      "stat": "hurt_iframes",
+      "value": 0.02
+    },
+    {
+      "id": "ember_talisman",
+      "name": "Ember Talisman",
+      "slot": "amulet",
+      "tier": 2,
+      "stat": "pickup",
+      "value": 20
+    },
+    {
+      "id": "kindling_pendant",
+      "name": "Kindling Pendant",
+      "slot": "amulet",
+      "tier": 3,
+      "stat": "max_hp",
+      "value": 1
+    },
+    {
+      "id": "kindling_idol",
+      "name": "Kindling Idol",
+      "slot": "amulet",
+      "tier": 3,
+      "stat": "thorn",
+      "value": 1
+    },
+    {
+      "id": "cinder_amulet",
+      "name": "Cinder Amulet",
+      "slot": "amulet",
+      "tier": 4,
+      "stat": "hurt_iframes",
+      "value": 0.02
+    },
+    {
+      "id": "cinder_torc",
+      "name": "Cinder Torc",
+      "slot": "amulet",
+      "tier": 4,
+      "stat": "max_hp",
+      "value": 1
+    },
+    {
+      "id": "pyre_pendant",
+      "name": "Pyre Pendant",
+      "slot": "amulet",
+      "tier": 5,
+      "stat": "thorn",
+      "value": 1
+    },
+    {
+      "id": "pyre_torc",
+      "name": "Pyre Torc",
+      "slot": "amulet",
+      "tier": 5,
+      "stat": "hurt_iframes",
+      "value": 0.03
+    },
+    {
+      "id": "inferno_amulet",
+      "name": "Inferno Amulet",
+      "slot": "amulet",
+      "tier": 6,
+      "stat": "max_hp",
+      "value": 2
+    },
+    {
+      "id": "inferno_idol",
+      "name": "Inferno Idol",
+      "slot": "amulet",
+      "tier": 6,
+      "stat": "coin_find",
+      "value": 0.112
+    },
+    {
+      "id": "relic_torc",
+      "name": "Relic Torc",
+      "slot": "amulet",
+      "tier": 7,
+      "stat": "max_hp",
+      "value": 2
+    },
+    {
+      "id": "relic_idol",
+      "name": "Relic Idol",
+      "slot": "amulet",
+      "tier": 7,
+      "stat": "hurt_iframes",
+      "value": 0.03
+    },
+    {
+      "id": "wardens_visor",
+      "name": "Warden's Visor",
+      "slot": "helm",
+      "tier": 4,
+      "stat": "max_hp",
+      "value": 1,
+      "set": "warden"
+    },
+    {
+      "id": "wardens_mantle",
+      "name": "Warden's Mantle",
+      "slot": "plate",
+      "tier": 5,
+      "stat": "thorn",
+      "value": 1,
+      "set": "warden"
+    },
+    {
+      "id": "wardens_oath",
+      "name": "Warden's Oath",
+      "slot": "ring",
+      "tier": 6,
+      "stat": "hurt_iframes",
+      "value": 0.03,
+      "set": "warden"
+    },
+    {
+      "id": "gale_feather",
+      "name": "Gale Feather",
+      "slot": "charm",
+      "tier": 4,
+      "stat": "move_speed",
+      "value": 22,
+      "set": "gale"
+    },
+    {
+      "id": "gale_loop",
+      "name": "Gale Loop",
+      "slot": "ring",
+      "tier": 5,
+      "stat": "dash_cd",
+      "value": -0.08,
+      "set": "gale"
+    },
+    {
+      "id": "gale_whistle",
+      "name": "Gale Whistle",
+      "slot": "amulet",
+      "tier": 6,
+      "stat": "dash_speed",
+      "value": 68,
+      "set": "gale"
+    },
+    {
+      "id": "hoarders_purse",
+      "name": "Hoarder's Purse",
+      "slot": "charm",
+      "tier": 4,
+      "stat": "coin_find",
+      "value": 0.088,
+      "set": "hoard"
+    },
+    {
+      "id": "hoarders_seal",
+      "name": "Hoarder's Seal",
+      "slot": "ring",
+      "tier": 5,
+      "stat": "pickup",
+      "value": 32,
+      "set": "hoard"
+    },
+    {
+      "id": "hoarders_chain",
+      "name": "Hoarder's Chain",
+      "slot": "amulet",
+      "tier": 6,
+      "stat": "coin_find",
+      "value": 0.112,
+      "set": "hoard"
+    },
+    {
+      "id": "tithe_crown",
+      "name": "Tithe Crown",
+      "slot": "helm",
+      "tier": 5,
+      "stat": "thorn",
+      "value": 1,
+      "set": "tithe"
+    },
+    {
+      "id": "tithe_robe",
+      "name": "Tithe Robe",
+      "slot": "plate",
+      "tier": 4,
+      "stat": "max_hp",
+      "value": 1,
+      "set": "tithe"
+    },
+    {
+      "id": "tithe_censer",
+      "name": "Tithe Censer",
+      "slot": "amulet",
+      "tier": 6,
+      "stat": "thorn",
+      "value": 1,
+      "set": "tithe"
+    },
+    {
+      "id": "ghost_shroud",
+      "name": "Ghost Shroud",
+      "slot": "plate",
+      "tier": 6,
+      "stat": "dash_speed",
+      "value": 68,
+      "set": "ghost"
+    },
+    {
+      "id": "ghost_ring",
+      "name": "Ghost Ring",
+      "slot": "ring",
+      "tier": 4,
+      "stat": "dash_cd",
+      "value": -0.07,
+      "set": "ghost"
+    },
+    {
+      "id": "ghost_lantern",
+      "name": "Ghost Lantern",
+      "slot": "amulet",
+      "tier": 5,
+      "stat": "hurt_iframes",
+      "value": 0.03,
+      "set": "ghost"
+    },
+    {
+      "id": "relic_mimic",
+      "name": "Mimic's Grin",
+      "slot": "relic",
+      "tier": 7,
+      "stat": "coin_find",
+      "value": 0.15,
+      "unique": true,
+      "boss": "mimic",
+      "subs": [
+        {
+          "stat": "pickup",
+          "value": 24.0
+        }
+      ]
+    },
+    {
+      "id": "relic_titan",
+      "name": "Titan's Heart",
+      "slot": "relic",
+      "tier": 7,
+      "stat": "max_hp",
+      "value": 1,
+      "unique": true,
+      "boss": "titan",
+      "subs": [
+        {
+          "stat": "hurt_iframes",
+          "value": 0.03
+        }
+      ]
+    },
+    {
+      "id": "relic_brood",
+      "name": "Brood Silk",
+      "slot": "relic",
+      "tier": 7,
+      "stat": "move_speed",
+      "value": 14,
+      "unique": true,
+      "boss": "brood",
+      "subs": [
+        {
+          "stat": "dash_cd",
+          "value": -0.06
+        }
+      ]
+    },
+    {
+      "id": "relic_witch",
+      "name": "Witch's Ladle",
+      "slot": "relic",
+      "tier": 7,
+      "stat": "thorn",
+      "value": 1,
+      "unique": true,
+      "boss": "witch",
+      "subs": [
+        {
+          "stat": "coin_find",
+          "value": 0.08
+        }
+      ]
+    },
+    {
+      "id": "relic_herald",
+      "name": "Herald's Plume",
+      "slot": "relic",
+      "tier": 7,
+      "stat": "dash_speed",
+      "value": 36,
+      "unique": true,
+      "boss": "herald",
+      "subs": [
+        {
+          "stat": "move_speed",
+          "value": 10.0
+        }
+      ]
+    },
+    {
+      "id": "relic_lich",
+      "name": "Lich's Phylactery",
+      "slot": "relic",
+      "tier": 7,
+      "stat": "max_hp",
+      "value": 1,
+      "unique": true,
+      "boss": "lich",
+      "subs": [
+        {
+          "stat": "thorn",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": "relic_ashking",
+      "name": "Ash Crown",
+      "slot": "relic",
+      "tier": 7,
+      "stat": "max_hp",
+      "value": 1,
+      "unique": true,
+      "boss": "ashking",
+      "subs": [
+        {
+          "stat": "coin_find",
+          "value": 0.1
+        },
+        {
+          "stat": "thorn",
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "id": "tempest_crest",
+      "name": "Tempest Crest",
+      "slot": "helm",
+      "tier": 5,
+      "stat": "move_speed",
+      "value": 24,
+      "set": "tempest"
+    },
+    {
+      "id": "tempest_harness",
+      "name": "Tempest Harness",
+      "slot": "plate",
+      "tier": 6,
+      "stat": "dash_cd",
+      "value": -0.09,
+      "set": "tempest"
+    },
+    {
+      "id": "tempest_spark",
+      "name": "Tempest Spark",
+      "slot": "charm",
+      "tier": 6,
+      "stat": "dash_speed",
+      "value": 68,
+      "set": "tempest"
+    },
+    {
+      "id": "tempest_coil",
+      "name": "Tempest Coil",
+      "slot": "ring",
+      "tier": 7,
+      "stat": "move_speed",
+      "value": 32,
+      "set": "tempest"
+    },
+    {
+      "id": "astral_diadem",
+      "name": "Astral Diadem",
+      "slot": "helm",
+      "tier": 6,
+      "stat": "max_hp",
+      "value": 2,
+      "set": "astral"
+    },
+    {
+      "id": "astral_mantle",
+      "name": "Astral Mantle",
+      "slot": "plate",
+      "tier": 7,
+      "stat": "max_hp",
+      "value": 2,
+      "set": "astral"
+    },
+    {
+      "id": "astral_prism",
+      "name": "Astral Prism",
+      "slot": "charm",
+      "tier": 6,
+      "stat": "coin_find",
+      "value": 0.115,
+      "set": "astral"
+    },
+    {
+      "id": "astral_chime",
+      "name": "Astral Chime",
+      "slot": "amulet",
+      "tier": 7,
+      "stat": "pickup",
+      "value": 42,
+      "set": "astral"
+    },
+    {
+      "id": "abyssal_crown",
+      "name": "Abyssal Crown",
+      "slot": "helm",
+      "tier": 5,
+      "stat": "pickup",
+      "value": 34
+    },
+    {
+      "id": "reliquary_miter",
+      "name": "Reliquary Miter",
+      "slot": "helm",
+      "tier": 6,
+      "stat": "hurt_iframes",
+      "value": 0.035
+    },
+    {
+      "id": "abyssal_brigandine",
+      "name": "Abyssal Brigandine",
+      "slot": "plate",
+      "tier": 5,
+      "stat": "max_hp",
+      "value": 2
+    },
+    {
+      "id": "reliquary_vestment",
+      "name": "Reliquary Vestment",
+      "slot": "plate",
+      "tier": 6,
+      "stat": "thorn",
+      "value": 1
+    },
+    {
+      "id": "abyssal_pearl",
+      "name": "Abyssal Pearl",
+      "slot": "charm",
+      "tier": 5,
+      "stat": "coin_find",
+      "value": 0.105
+    },
+    {
+      "id": "reliquary_censer",
+      "name": "Reliquary Censer",
+      "slot": "charm",
+      "tier": 6,
+      "stat": "pickup",
+      "value": 36
+    },
+    {
+      "id": "abyssal_gyre",
+      "name": "Abyssal Gyre",
+      "slot": "ring",
+      "tier": 5,
+      "stat": "hurt_iframes",
+      "value": 0.03
+    },
+    {
+      "id": "reliquary_signet",
+      "name": "Reliquary Signet",
+      "slot": "ring",
+      "tier": 6,
+      "stat": "coin_find",
+      "value": 0.115
+    },
+    {
+      "id": "abyssal_talisman",
+      "name": "Abyssal Talisman",
+      "slot": "amulet",
+      "tier": 5,
+      "stat": "dash_cd",
+      "value": -0.08
+    },
+    {
+      "id": "reliquary_ankh",
+      "name": "Reliquary Ankh",
+      "slot": "amulet",
+      "tier": 6,
+      "stat": "thorn",
+      "value": 1
+    },
+    {
+      "id": "sovereign_halo",
+      "name": "Sovereign Halo",
+      "slot": "helm",
+      "tier": 7,
+      "stat": "max_hp",
+      "value": 2
+    },
+    {
+      "id": "voidrift_visage",
+      "name": "Voidrift Visage",
+      "slot": "helm",
+      "tier": 7,
+      "stat": "dash_cd",
+      "value": -0.1
+    },
+    {
+      "id": "sovereign_raiment",
+      "name": "Sovereign Raiment",
+      "slot": "plate",
+      "tier": 7,
+      "stat": "max_hp",
+      "value": 2
+    },
+    {
+      "id": "voidrift_plate",
+      "name": "Voidrift Plate",
+      "slot": "plate",
+      "tier": 7,
+      "stat": "hurt_iframes",
+      "value": 0.04
+    },
+    {
+      "id": "sovereign_orb",
+      "name": "Sovereign Orb",
+      "slot": "charm",
+      "tier": 7,
+      "stat": "coin_find",
+      "value": 0.13
+    },
+    {
+      "id": "sovereign_band",
+      "name": "Sovereign Band",
+      "slot": "ring",
+      "tier": 7,
+      "stat": "dash_speed",
+      "value": 72
+    },
+    {
+      "id": "relic_leviathan",
+      "name": "Tideheart Anchor",
+      "slot": "relic",
+      "tier": 7,
+      "stat": "max_hp",
+      "value": 2,
+      "unique": true,
+      "boss": "leviathan",
+      "subs": [
+        {
+          "stat": "hurt_iframes",
+          "value": 0.035
+        }
+      ]
+    },
+    {
+      "id": "relic_archon",
+      "name": "Stormspire Capacitor",
+      "slot": "relic",
+      "tier": 7,
+      "stat": "dash_cd",
+      "value": -0.1,
+      "unique": true,
+      "boss": "archon",
+      "subs": [
+        {
+          "stat": "move_speed",
+          "value": 20.0
+        }
+      ]
+    },
+    {
+      "id": "relic_seraph",
+      "name": "Voidrift Feather",
+      "slot": "relic",
+      "tier": 7,
+      "stat": "dash_speed",
+      "value": 64,
+      "unique": true,
+      "boss": "seraph",
+      "subs": [
+        {
+          "stat": "coin_find",
+          "value": 0.12
+        }
+      ]
+    },
+    {
+      "id": "relic_hierophant",
+      "name": "Astral Astrolabe",
+      "slot": "relic",
+      "tier": 7,
+      "stat": "max_hp",
+      "value": 2,
+      "unique": true,
+      "boss": "hierophant",
+      "subs": [
+        {
+          "stat": "coin_find",
+          "value": 0.14
+        },
+        {
+          "stat": "pickup",
+          "value": 36.0
+        }
+      ]
+    }
+  ],
+  "sets": [
+    {
+      "id": "warden",
+      "name": "Warden's Vigil",
+      "bonus": [
+        {
+          "need": 2,
+          "desc": "+1 health",
+          "effects": [
+            {
+              "stat": "max_hp",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "need": 3,
+          "desc": "+30 ms hurt grace and +1 thorn",
+          "effects": [
+            {
+              "stat": "hurt_iframes",
+              "value": 0.03
+            },
+            {
+              "stat": "thorn",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gale",
+      "name": "Gale Runner",
+      "bonus": [
+        {
+          "need": 2,
+          "desc": "+14 move speed",
+          "effects": [
+            {
+              "stat": "move_speed",
+              "value": 14
+            }
+          ]
+        },
+        {
+          "need": 3,
+          "desc": "Dash returns 0.10s sooner",
+          "effects": [
+            {
+              "stat": "dash_cd",
+              "value": -0.1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hoard",
+      "name": "Gilded Hoard",
+      "bonus": [
+        {
+          "need": 2,
+          "desc": "+10% coin find",
+          "effects": [
+            {
+              "stat": "coin_find",
+              "value": 0.1
+            }
+          ]
+        },
+        {
+          "need": 3,
+          "desc": "+40 pickup reach",
+          "effects": [
+            {
+              "stat": "pickup",
+              "value": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tithe",
+      "name": "Ember Tithe",
+      "bonus": [
+        {
+          "need": 2,
+          "desc": "+1 thorn",
+          "effects": [
+            {
+              "stat": "thorn",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "need": 3,
+          "desc": "+1 health",
+          "effects": [
+            {
+              "stat": "max_hp",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ghost",
+      "name": "Ghost Step",
+      "bonus": [
+        {
+          "need": 2,
+          "desc": "+40 dash distance",
+          "effects": [
+            {
+              "stat": "dash_speed",
+              "value": 40
+            }
+          ]
+        },
+        {
+          "need": 3,
+          "desc": "+30 ms hurt grace",
+          "effects": [
+            {
+              "stat": "hurt_iframes",
+              "value": 0.03
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tempest",
+      "name": "Stormforged Regalia",
+      "bonus": [
+        {
+          "need": 2,
+          "desc": "+18 move speed",
+          "effects": [
+            {
+              "stat": "move_speed",
+              "value": 18
+            }
+          ]
+        },
+        {
+          "need": 3,
+          "desc": "Dash returns 0.10s sooner and +45 dash distance",
+          "effects": [
+            {
+              "stat": "dash_cd",
+              "value": -0.1
+            },
+            {
+              "stat": "dash_speed",
+              "value": 45
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "astral",
+      "name": "Celestial Vestments",
+      "bonus": [
+        {
+          "need": 2,
+          "desc": "+1 health and +12% coin find",
+          "effects": [
+            {
+              "stat": "max_hp",
+              "value": 1
+            },
+            {
+              "stat": "coin_find",
+              "value": 0.12
+            }
+          ]
+        },
+        {
+          "need": 3,
+          "desc": "+1 health, +1 thorn, and +36 pickup reach",
+          "effects": [
+            {
+              "stat": "max_hp",
+              "value": 1
+            },
+            {
+              "stat": "thorn",
+              "value": 1
+            },
+            {
+              "stat": "pickup",
+              "value": 36
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

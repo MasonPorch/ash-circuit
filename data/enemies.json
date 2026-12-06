@@ -1,0 +1,1685 @@
+{
+  "hp_scale_per_wave": 0.0,
+  "speed_scale_per_wave": 0.055,
+  "boss_time": 122.0,
+  "draft_times": [
+    30,
+    60,
+    90,
+    120
+  ],
+  "cap": 16,
+  "kinds": {
+    "basic": {
+      "name": "Husk",
+      "hp": 2,
+      "speed": 170,
+      "radius": 30,
+      "contact": 1,
+      "score": 10,
+      "death": "Cut down by a husk",
+      "threat": 0
+    },
+    "fast": {
+      "name": "Charger",
+      "hp": 2,
+      "speed": 300,
+      "radius": 32,
+      "contact": 1,
+      "score": 14,
+      "death": "Run down by a charger",
+      "charge": 2.1,
+      "charge_wind": 0.36,
+      "charge_time": 0.28,
+      "charge_mult": 2.65,
+      "threat": 0.3
+    },
+    "tank": {
+      "name": "Bulwark",
+      "hp": 10,
+      "speed": 112,
+      "radius": 52,
+      "contact": 2,
+      "score": 26,
+      "death": "Crushed by a bulwark",
+      "threat": 1
+    },
+    "ranged": {
+      "name": "Spark",
+      "hp": 3,
+      "speed": 156,
+      "radius": 28,
+      "contact": 1,
+      "score": 18,
+      "death": "Pierced by a spark",
+      "prefer": 340,
+      "shot": 1.85,
+      "wind": 0.58,
+      "bolt_speed": 460,
+      "bolt": 1,
+      "threat": 0.5
+    },
+    "boss": {
+      "name": "Warden",
+      "hp": 92,
+      "speed": 108,
+      "radius": 72,
+      "contact": 2,
+      "score": 700,
+      "death": "Broken by the Warden",
+      "erupt": 2,
+      "erupt_radius": 128,
+      "erupt_every": 2.65,
+      "boss": true
+    },
+    "splitter": {
+      "name": "Pod",
+      "hp": 6,
+      "speed": 148,
+      "radius": 32,
+      "contact": 1,
+      "score": 16,
+      "death": "Split by a pod",
+      "split": 2,
+      "threat": 1
+    },
+    "mite": {
+      "name": "Mote",
+      "hp": 2,
+      "speed": 248,
+      "radius": 16,
+      "contact": 1,
+      "score": 4,
+      "death": "Nicked by a mote",
+      "threat": 0.2
+    },
+    "elite": {
+      "name": "Elite",
+      "hp": 14,
+      "speed": 118,
+      "radius": 42,
+      "contact": 2,
+      "score": 40,
+      "death": "Broken by an elite",
+      "shock": 2.5,
+      "shock_r": 82,
+      "shock_d": 1,
+      "threat": 2
+    },
+    "cinder": {
+      "name": "Kiln",
+      "hp": 84,
+      "speed": 102,
+      "radius": 64,
+      "contact": 2,
+      "score": 700,
+      "death": "Burned by the Kiln",
+      "bolt": 1,
+      "bolt_speed": 430,
+      "shot": 2.4,
+      "boss": true
+    },
+    "archer": {
+      "name": "Ash Archer",
+      "hp": 3,
+      "speed": 140,
+      "radius": 28,
+      "contact": 1,
+      "score": 20,
+      "death": "Shot by an ash archer",
+      "ai": "archer",
+      "prefer": 520,
+      "shot": 2.7,
+      "wind": 0.8,
+      "bolt_speed": 820,
+      "bolt": 1,
+      "blurb": "Keeps its distance. A red line shows where the arrow will fly.",
+      "threat": 0.6
+    },
+    "bomber": {
+      "name": "Powder Thrower",
+      "hp": 4,
+      "speed": 130,
+      "radius": 30,
+      "contact": 1,
+      "score": 22,
+      "death": "Blown up by a powder bomb",
+      "ai": "bomber",
+      "prefer": 380,
+      "shot": 3.3,
+      "wind": 0.4,
+      "blast_r": 84,
+      "blast": 1,
+      "flight": 1.0,
+      "blurb": "Lobs bombs where you stand. Leave the ring before it lands.",
+      "threat": 0.8
+    },
+    "shield": {
+      "name": "Shieldbearer",
+      "hp": 8,
+      "speed": 118,
+      "radius": 38,
+      "contact": 1,
+      "score": 28,
+      "death": "Pinned by a shieldbearer",
+      "ai": "shield",
+      "block_arc": 1.15,
+      "turn": 1.6,
+      "blurb": "Its buckler blunts hits from the front. Circle it, or dash through.",
+      "threat": 1
+    },
+    "summoner": {
+      "name": "Bone Caller",
+      "hp": 6,
+      "speed": 110,
+      "radius": 30,
+      "contact": 1,
+      "score": 34,
+      "death": "Swarmed by a bone caller",
+      "ai": "summoner",
+      "prefer": 460,
+      "shot": 4.6,
+      "wind": 0.75,
+      "summon": 2,
+      "blurb": "Hangs back and calls motes. Reach it first.",
+      "threat": 1
+    },
+    "healer": {
+      "name": "Ash Monk",
+      "hp": 5,
+      "speed": 124,
+      "radius": 30,
+      "contact": 1,
+      "score": 30,
+      "death": "Worn down by an ash monk",
+      "ai": "healer",
+      "prefer": 300,
+      "shot": 3.4,
+      "heal_r": 230,
+      "heal": 3,
+      "blurb": "Mends the foes around it with a green pulse. Kill it first.",
+      "threat": 1
+    },
+    "wisp": {
+      "name": "Wisp",
+      "hp": 3,
+      "speed": 150,
+      "radius": 24,
+      "contact": 1,
+      "score": 18,
+      "death": "Chilled by a wisp",
+      "ai": "wisp",
+      "shot": 3.4,
+      "wind": 0.6,
+      "blurb": "Blinks next to you. A shimmer marks where it will appear.",
+      "threat": 0.6
+    },
+    "shade": {
+      "name": "Void Shade",
+      "hp": 6,
+      "speed": 172,
+      "radius": 34,
+      "contact": 1,
+      "score": 26,
+      "death": "Taken by a void shade",
+      "ai": "shade",
+      "solid": 2.2,
+      "phase": 1.5,
+      "blurb": "Fades out of reach for a moment, then comes back solid.",
+      "threat": 0.8
+    },
+    "burrower": {
+      "name": "Tunneler",
+      "hp": 6,
+      "speed": 250,
+      "radius": 32,
+      "contact": 1,
+      "score": 26,
+      "death": "Dragged under by a tunneler",
+      "ai": "burrower",
+      "shot": 2.8,
+      "wind": 0.85,
+      "emerge_r": 72,
+      "emerge": 1,
+      "blurb": "Moves underground. Step off the dust ring before it bursts up.",
+      "threat": 0.8
+    },
+    "ember_mite": {
+      "name": "Ember Mite",
+      "hp": 1,
+      "speed": 268,
+      "radius": 18,
+      "contact": 1,
+      "score": 6,
+      "death": "Caught in an ember mite's blast",
+      "ai": "exploder",
+      "fuse": 0.7,
+      "blast_r": 84,
+      "blast": 1,
+      "blurb": "Rushes in and blows up after a short fuse. Kill it or step away.",
+      "threat": 0.5
+    },
+    "ram": {
+      "name": "Rime Ram",
+      "hp": 9,
+      "speed": 128,
+      "radius": 40,
+      "contact": 2,
+      "score": 30,
+      "death": "Trampled by a rime ram",
+      "ai": "ram",
+      "charge": 3.8,
+      "charge_wind": 0.9,
+      "charge_time": 0.75,
+      "charge_mult": 5.0,
+      "daze": 1.0,
+      "blurb": "Lines up a long charge. Step off the line, then hit it while it is dazed.",
+      "threat": 1.2
+    },
+    "revenant": {
+      "name": "Frost Revenant",
+      "hp": 14,
+      "speed": 102,
+      "radius": 48,
+      "contact": 1,
+      "score": 36,
+      "death": "Frozen by a frost revenant",
+      "ai": "revenant",
+      "aura_r": 190,
+      "aura_slow": 0.68,
+      "blurb": "Its cold aura slows you. Fight it from range or keep moving.",
+      "threat": 1.5
+    },
+    "weaver": {
+      "name": "Weaver",
+      "hp": 5,
+      "speed": 140,
+      "radius": 34,
+      "contact": 1,
+      "score": 26,
+      "death": "Webbed by a weaver",
+      "ai": "weaver",
+      "prefer": 320,
+      "shot": 3.0,
+      "wind": 0.5,
+      "web_r": 92,
+      "web_life": 4.5,
+      "flight": 0.9,
+      "blurb": "Spits webs that slow you. Webs fade in a few seconds.",
+      "threat": 0.8
+    },
+    "lurker": {
+      "name": "Bog Lurker",
+      "hp": 8,
+      "speed": 124,
+      "radius": 40,
+      "contact": 1,
+      "score": 28,
+      "death": "Poisoned by a bog lurker",
+      "ai": "lurker",
+      "trail": 0.7,
+      "trail_r": 46,
+      "trail_life": 3.2,
+      "blurb": "Leaves a poison trail. Do not chase it through its own wake.",
+      "threat": 1
+    },
+    "harpy": {
+      "name": "Harpy",
+      "hp": 4,
+      "speed": 210,
+      "radius": 30,
+      "contact": 1,
+      "score": 24,
+      "death": "Swooped by a harpy",
+      "ai": "harpy",
+      "circle_r": 330,
+      "charge": 3.0,
+      "charge_wind": 0.55,
+      "charge_time": 0.6,
+      "charge_mult": 3.4,
+      "blurb": "Circles you, then dives. Its wings flare just before the dive.",
+      "threat": 0.8
+    },
+    "mimic": {
+      "name": "Hoard Mimic",
+      "hp": 92,
+      "speed": 104,
+      "radius": 62,
+      "contact": 2,
+      "score": 900,
+      "death": "Swallowed by the Hoard Mimic",
+      "boss": true,
+      "ai": "brain",
+      "prefer": 260,
+      "time": 60,
+      "relic": "relic_mimic",
+      "blurb": "A chest with teeth. It lunges along a red lane; step off the lane.",
+      "phases": [
+        {
+          "hp": 1.0,
+          "speed": 1.0,
+          "rest": 1.25,
+          "prefer": 240,
+          "moves": [
+            {
+              "do": "lunge",
+              "tell": 0.8,
+              "mult": 3.4,
+              "time": 0.42,
+              "daze": 0.6
+            },
+            {
+              "do": "fan",
+              "tell": 0.7,
+              "n": 5,
+              "spread": 0.9,
+              "speed": 360
+            },
+            {
+              "do": "lunge",
+              "tell": 0.8,
+              "mult": 3.4,
+              "time": 0.42,
+              "daze": 0.6
+            },
+            {
+              "do": "rain",
+              "n": 3,
+              "r": 74,
+              "delay": 1.05,
+              "spread": 260,
+              "style": "gold"
+            }
+          ]
+        },
+        {
+          "hp": 0.5,
+          "name": "GREED",
+          "tip": "It lunges three times in a row now. Step aside each time.",
+          "speed": 1.15,
+          "rest": 1.0,
+          "prefer": 240,
+          "moves": [
+            {
+              "do": "lunge",
+              "rep": 3,
+              "tell": 0.65,
+              "mult": 3.6,
+              "time": 0.38,
+              "daze": 0.3
+            },
+            {
+              "do": "rain",
+              "n": 5,
+              "r": 74,
+              "delay": 1.0,
+              "spread": 300,
+              "style": "gold"
+            },
+            {
+              "do": "fan",
+              "tell": 0.65,
+              "n": 7,
+              "spread": 1.2,
+              "speed": 370
+            }
+          ]
+        }
+      ],
+      "threat": 0
+    },
+    "titan": {
+      "name": "Frost Titan",
+      "hp": 82,
+      "speed": 92,
+      "radius": 74,
+      "contact": 2,
+      "score": 900,
+      "death": "Crushed by the Frost Titan",
+      "boss": true,
+      "ai": "brain",
+      "prefer": 260,
+      "time": 66,
+      "relic": "relic_titan",
+      "blurb": "Its slams leave a ring on the ground first. Leave the ring.",
+      "phases": [
+        {
+          "hp": 1.0,
+          "speed": 1.0,
+          "rest": 1.4,
+          "prefer": 280,
+          "moves": [
+            {
+              "do": "slam",
+              "r": 140,
+              "delay": 1.1,
+              "dmg": 1,
+              "style": "frost"
+            },
+            {
+              "do": "volley",
+              "tell": 0.8,
+              "n": 10,
+              "speed": 270
+            },
+            {
+              "do": "slam",
+              "rep": 2,
+              "gap": 0.6,
+              "r": 120,
+              "delay": 1.0,
+              "style": "frost"
+            }
+          ]
+        },
+        {
+          "hp": 0.6,
+          "name": "BLIZZARD",
+          "tip": "Ice sheets and rams join in. Keep moving.",
+          "speed": 1.05,
+          "rest": 1.35,
+          "prefer": 280,
+          "moves": [
+            {
+              "do": "pools",
+              "n": 3,
+              "r": 110,
+              "life": 6.0,
+              "patch": "ice",
+              "flight": 1.0
+            },
+            {
+              "do": "summon",
+              "tell": 0.9,
+              "n": 1,
+              "kind": "ram"
+            },
+            {
+              "do": "slam",
+              "rep": 2,
+              "gap": 0.55,
+              "r": 130,
+              "delay": 1.0,
+              "dmg": 1,
+              "style": "frost"
+            },
+            {
+              "do": "volley",
+              "tell": 0.75,
+              "n": 12,
+              "speed": 270
+            }
+          ]
+        },
+        {
+          "hp": 0.25,
+          "name": "WHITEOUT",
+          "tip": "Three slams, then a double ring of shards.",
+          "speed": 1.15,
+          "rest": 0.95,
+          "prefer": 260,
+          "moves": [
+            {
+              "do": "slam",
+              "rep": 2,
+              "gap": 0.45,
+              "r": 120,
+              "delay": 0.9,
+              "style": "frost"
+            },
+            {
+              "do": "volley",
+              "rep": 2,
+              "tell": 0.65,
+              "n": 14,
+              "speed": 270
+            }
+          ]
+        }
+      ],
+      "threat": 0
+    },
+    "brood": {
+      "name": "Brood Mother",
+      "hp": 136,
+      "speed": 108,
+      "radius": 66,
+      "contact": 2,
+      "score": 900,
+      "death": "Bitten by the Brood Mother",
+      "boss": true,
+      "ai": "brain",
+      "prefer": 260,
+      "time": 66,
+      "relic": "relic_brood",
+      "blurb": "She calls spiderlings and spits webs. Kill the brood, then her.",
+      "phases": [
+        {
+          "hp": 1.0,
+          "speed": 1.0,
+          "rest": 1.2,
+          "prefer": 300,
+          "moves": [
+            {
+              "do": "summon",
+              "tell": 0.8,
+              "n": 3,
+              "kind": "mite"
+            },
+            {
+              "do": "pools",
+              "n": 3,
+              "r": 92,
+              "life": 4.5,
+              "patch": "web",
+              "flight": 0.9
+            },
+            {
+              "do": "fan",
+              "tell": 0.7,
+              "n": 3,
+              "spread": 0.6,
+              "speed": 380
+            }
+          ]
+        },
+        {
+          "hp": 0.5,
+          "name": "HATCHING",
+          "tip": "She leaps at you. Leave the ring before she lands.",
+          "speed": 1.1,
+          "rest": 1.0,
+          "prefer": 280,
+          "moves": [
+            {
+              "do": "leap",
+              "tell": 1.0,
+              "r": 130,
+              "dmg": 1,
+              "style": "poison"
+            },
+            {
+              "do": "summon",
+              "tell": 0.75,
+              "n": 3,
+              "kind": "ember_mite"
+            },
+            {
+              "do": "pools",
+              "n": 4,
+              "r": 92,
+              "life": 4.5,
+              "patch": "web",
+              "flight": 0.9
+            },
+            {
+              "do": "leap",
+              "tell": 0.95,
+              "r": 130,
+              "dmg": 1,
+              "style": "poison"
+            }
+          ]
+        }
+      ],
+      "threat": 0
+    },
+    "witch": {
+      "name": "Bog Witch",
+      "hp": 118,
+      "speed": 96,
+      "radius": 60,
+      "contact": 2,
+      "score": 900,
+      "death": "Hexed by the Bog Witch",
+      "boss": true,
+      "ai": "brain",
+      "prefer": 260,
+      "time": 64,
+      "relic": "relic_witch",
+      "blurb": "She blinks away and lobs poison. Chase her between blinks.",
+      "phases": [
+        {
+          "hp": 1.0,
+          "speed": 1.0,
+          "rest": 1.25,
+          "prefer": 300,
+          "moves": [
+            {
+              "do": "pools",
+              "n": 3,
+              "r": 100,
+              "life": 5.5,
+              "patch": "poison",
+              "flight": 1.0
+            },
+            {
+              "do": "blink",
+              "tell": 0.8,
+              "dist": 300
+            },
+            {
+              "do": "volley",
+              "tell": 0.8,
+              "n": 8,
+              "speed": 300
+            }
+          ]
+        },
+        {
+          "hp": 0.5,
+          "name": "THE ROT RISES",
+          "tip": "A wave of rot rolls toward you. Step off its lane.",
+          "speed": 1.1,
+          "rest": 1.05,
+          "prefer": 300,
+          "moves": [
+            {
+              "do": "summon",
+              "tell": 0.8,
+              "n": 2,
+              "kind": "basic"
+            },
+            {
+              "do": "line",
+              "n": 6,
+              "r": 70,
+              "delay": 0.95,
+              "step": 0.12,
+              "style": "poison",
+              "wind": 0.5
+            },
+            {
+              "do": "blink",
+              "tell": 0.75,
+              "dist": 300
+            },
+            {
+              "do": "volley",
+              "tell": 0.7,
+              "n": 12,
+              "speed": 310
+            },
+            {
+              "do": "pools",
+              "n": 3,
+              "r": 100,
+              "life": 5.5,
+              "patch": "poison",
+              "flight": 1.0
+            }
+          ]
+        }
+      ],
+      "threat": 0
+    },
+    "herald": {
+      "name": "Storm Herald",
+      "hp": 162,
+      "speed": 112,
+      "radius": 66,
+      "contact": 2,
+      "score": 900,
+      "death": "Struck down by the Storm Herald",
+      "boss": true,
+      "ai": "brain",
+      "prefer": 260,
+      "time": 68,
+      "relic": "relic_herald",
+      "blurb": "Calls lightning where you stand. Every strike shows a ring first.",
+      "phases": [
+        {
+          "hp": 1.0,
+          "speed": 1.0,
+          "rest": 1.2,
+          "prefer": 280,
+          "moves": [
+            {
+              "do": "rain",
+              "n": 5,
+              "r": 66,
+              "delay": 0.95,
+              "spread": 300,
+              "style": "storm"
+            },
+            {
+              "do": "lunge",
+              "rep": 2,
+              "tell": 0.75,
+              "mult": 3.2,
+              "time": 0.4,
+              "daze": 0.4
+            }
+          ]
+        },
+        {
+          "hp": 0.6,
+          "name": "THUNDERHEAD",
+          "tip": "Lightning runs in lines now. Cross them, do not follow them.",
+          "speed": 1.05,
+          "rest": 1.05,
+          "prefer": 280,
+          "moves": [
+            {
+              "do": "line",
+              "rep": 2,
+              "gap": 0.5,
+              "n": 7,
+              "r": 62,
+              "delay": 0.9,
+              "step": 0.1,
+              "style": "storm",
+              "wind": 0.45
+            },
+            {
+              "do": "volley",
+              "tell": 0.75,
+              "n": 12,
+              "speed": 330
+            },
+            {
+              "do": "rain",
+              "n": 6,
+              "r": 66,
+              "delay": 0.95,
+              "spread": 320,
+              "style": "storm"
+            }
+          ]
+        },
+        {
+          "hp": 0.3,
+          "name": "EYE OF THE STORM",
+          "tip": "Strikes chase you. Keep moving and dash through.",
+          "speed": 1.2,
+          "rest": 0.9,
+          "prefer": 260,
+          "moves": [
+            {
+              "do": "slam",
+              "rep": 3,
+              "gap": 0.4,
+              "r": 90,
+              "delay": 0.85,
+              "style": "storm"
+            },
+            {
+              "do": "lunge",
+              "rep": 3,
+              "tell": 0.65,
+              "mult": 3.4,
+              "time": 0.36,
+              "daze": 0.3
+            },
+            {
+              "do": "rain",
+              "n": 7,
+              "r": 62,
+              "delay": 0.9,
+              "spread": 340,
+              "style": "storm"
+            }
+          ]
+        }
+      ],
+      "threat": 0
+    },
+    "lich": {
+      "name": "Void Lich",
+      "hp": 128,
+      "speed": 96,
+      "radius": 62,
+      "contact": 2,
+      "score": 900,
+      "death": "Unmade by the Void Lich",
+      "boss": true,
+      "ai": "brain",
+      "prefer": 260,
+      "time": 70,
+      "relic": "relic_lich",
+      "blurb": "Bolts in rings, then it blinks. The gaps in each ring are safe.",
+      "phases": [
+        {
+          "hp": 1.0,
+          "speed": 1.0,
+          "rest": 1.2,
+          "prefer": 320,
+          "moves": [
+            {
+              "do": "volley",
+              "tell": 0.8,
+              "n": 12,
+              "speed": 290
+            },
+            {
+              "do": "blink",
+              "tell": 0.8,
+              "dist": 320
+            },
+            {
+              "do": "fan",
+              "tell": 0.7,
+              "n": 5,
+              "spread": 0.8,
+              "speed": 360
+            }
+          ]
+        },
+        {
+          "hp": 0.55,
+          "name": "THE DARK WAKES",
+          "tip": "A ring of blasts circles the lich. Stand inside it or far out.",
+          "speed": 1.05,
+          "rest": 1.05,
+          "prefer": 300,
+          "moves": [
+            {
+              "do": "summon",
+              "tell": 0.85,
+              "n": 1,
+              "kind": "shade"
+            },
+            {
+              "do": "ring_out",
+              "n": 10,
+              "r": 70,
+              "dist": 230,
+              "delay": 1.0,
+              "style": "void",
+              "wind": 0.5
+            },
+            {
+              "do": "volley",
+              "rep": 1,
+              "gap": 0.3,
+              "tell": 0.7,
+              "n": 12,
+              "speed": 300
+            },
+            {
+              "do": "blink",
+              "tell": 0.75,
+              "dist": 300
+            }
+          ]
+        }
+      ],
+      "threat": 0
+    },
+    "ashking": {
+      "name": "Ash King",
+      "hp": 186,
+      "speed": 106,
+      "radius": 80,
+      "contact": 2,
+      "score": 900,
+      "death": "Burned out by the Ash King",
+      "boss": true,
+      "ai": "brain",
+      "prefer": 260,
+      "time": 80,
+      "relic": "relic_ashking",
+      "blurb": "The last of the circuit. Three phases; each one keeps the last one's tricks.",
+      "phases": [
+        {
+          "hp": 1.0,
+          "speed": 1.0,
+          "rest": 1.2,
+          "prefer": 280,
+          "moves": [
+            {
+              "do": "slam",
+              "rep": 2,
+              "gap": 0.6,
+              "r": 130,
+              "delay": 1.0,
+              "dmg": 2,
+              "style": "ember"
+            },
+            {
+              "do": "fan",
+              "tell": 0.7,
+              "n": 5,
+              "spread": 0.9,
+              "speed": 380
+            },
+            {
+              "do": "lunge",
+              "tell": 0.8,
+              "mult": 3.3,
+              "time": 0.42,
+              "daze": 0.5
+            }
+          ]
+        },
+        {
+          "hp": 0.66,
+          "name": "THE CROWN BURNS",
+          "tip": "Lava rains and mites rush in. Clear the mites first.",
+          "speed": 1.08,
+          "rest": 1.05,
+          "prefer": 280,
+          "moves": [
+            {
+              "do": "rain",
+              "n": 6,
+              "r": 72,
+              "delay": 1.0,
+              "spread": 320,
+              "style": "ember"
+            },
+            {
+              "do": "volley",
+              "tell": 0.75,
+              "n": 14,
+              "speed": 310
+            },
+            {
+              "do": "summon",
+              "tell": 0.8,
+              "n": 3,
+              "kind": "ember_mite"
+            },
+            {
+              "do": "lunge",
+              "rep": 2,
+              "tell": 0.7,
+              "mult": 3.4,
+              "time": 0.4,
+              "daze": 0.4
+            }
+          ]
+        },
+        {
+          "hp": 0.33,
+          "name": "ASH TO ASH",
+          "tip": "Everything at once. Watch the rings and keep moving.",
+          "speed": 1.15,
+          "rest": 0.9,
+          "prefer": 260,
+          "moves": [
+            {
+              "do": "ring_out",
+              "n": 12,
+              "r": 72,
+              "dist": 240,
+              "delay": 1.0,
+              "dmg": 1,
+              "style": "ember",
+              "wind": 0.5
+            },
+            {
+              "do": "slam",
+              "rep": 3,
+              "gap": 0.45,
+              "r": 120,
+              "delay": 0.9,
+              "style": "ember"
+            },
+            {
+              "do": "volley",
+              "rep": 2,
+              "gap": 0.35,
+              "tell": 0.7,
+              "n": 16,
+              "speed": 300
+            },
+            {
+              "do": "rain",
+              "n": 7,
+              "r": 70,
+              "delay": 0.95,
+              "spread": 340,
+              "style": "ember"
+            }
+          ]
+        }
+      ],
+      "threat": 0
+    },
+    "siren": {
+      "name": "Tide Siren",
+      "lore": "Chants from sunken vaults, hurling pressurized brine orbs at intruders.",
+      "hp": 4,
+      "speed": 74,
+      "radius": 12,
+      "score": 20,
+      "color": "2aa8a2",
+      "accent": "94f2e4",
+      "ai": "ranged",
+      "fire_cd": 1.65,
+      "proj_speed": 215,
+      "prefer_range": 175
+    },
+    "construct": {
+      "name": "Storm Construct",
+      "lore": "A brass-and-lodestone automaton engineered to hold the Stormspire bridges.",
+      "hp": 9,
+      "speed": 64,
+      "radius": 15,
+      "score": 26,
+      "color": "3e4e94",
+      "accent": "e8b848",
+      "ai": "shield",
+      "front_mult": 0.35
+    },
+    "voidling": {
+      "name": "Rift Stalker",
+      "lore": "Skittering horrors born from torn ley-lines that blink forward in packs.",
+      "hp": 4,
+      "speed": 134,
+      "radius": 10,
+      "score": 20,
+      "color": "6c248a",
+      "accent": "da48ba",
+      "ai": "lunge",
+      "lunge_range": 125,
+      "lunge_cd": 2.2,
+      "lunge_speed": 310
+    },
+    "seraphim": {
+      "name": "Astral Justiciar",
+      "lore": "An elite crucible sentinel wreathed in solar wards that fires volleys of starfire.",
+      "hp": 18,
+      "speed": 68,
+      "radius": 17,
+      "score": 65,
+      "color": "f2bc44",
+      "accent": "fcf4d8",
+      "ai": "elite",
+      "fire_cd": 1.45,
+      "proj_speed": 225,
+      "burst": 5
+    },
+    "leviathan": {
+      "name": "Abyssal Leviathan",
+      "title": "Dread Sovereign of the Reliquary",
+      "lore": "Coiled around the drowned altar, its tidal roar shakes the ancient vaults.",
+      "hp": 125,
+      "speed": 60,
+      "radius": 24,
+      "score": 550,
+      "color": "18767e",
+      "accent": "48dacc",
+      "ai": "brain",
+      "boss": true,
+      "phases": [
+        {
+          "hp": 1.0,
+          "speed": 1.0,
+          "rest": 1.15,
+          "prefer": 270,
+          "moves": [
+            {
+              "do": "fan",
+              "tell": 0.7,
+              "n": 7,
+              "spread": 1.1,
+              "speed": 390
+            },
+            {
+              "do": "pools",
+              "n": 3,
+              "r": 100,
+              "flight": 1.0,
+              "life": 5.0,
+              "patch": "poison",
+              "style": "poison"
+            },
+            {
+              "do": "lunge",
+              "tell": 0.78,
+              "mult": 3.2,
+              "time": 0.42,
+              "daze": 0.45
+            }
+          ]
+        },
+        {
+          "hp": 0.66,
+          "name": "UNDERTIDE SURGE",
+          "tip": "Abyssal sirens answer the call. Keep out of the brine pools.",
+          "speed": 1.08,
+          "rest": 1.0,
+          "prefer": 265,
+          "moves": [
+            {
+              "do": "volley",
+              "tell": 0.72,
+              "n": 14,
+              "speed": 330
+            },
+            {
+              "do": "summon",
+              "tell": 0.78,
+              "n": 3,
+              "kind": "siren"
+            },
+            {
+              "do": "line",
+              "n": 6,
+              "r": 85,
+              "delay": 0.95,
+              "step": 0.12,
+              "dmg": 2,
+              "style": "frost"
+            },
+            {
+              "do": "leap",
+              "tell": 0.75,
+              "r": 135,
+              "dmg": 2,
+              "style": "frost"
+            }
+          ]
+        },
+        {
+          "hp": 0.33,
+          "name": "MAELSTROM WRATH",
+          "tip": "Crushing tidal rings erupt outward. Weave between the blasts.",
+          "speed": 1.16,
+          "rest": 0.9,
+          "prefer": 255,
+          "moves": [
+            {
+              "do": "ring_out",
+              "n": 12,
+              "r": 76,
+              "dist": 235,
+              "delay": 0.95,
+              "dmg": 2,
+              "style": "frost",
+              "wind": 0.5
+            },
+            {
+              "do": "rain",
+              "n": 6,
+              "r": 74,
+              "delay": 0.95,
+              "spread": 330,
+              "style": "frost"
+            },
+            {
+              "do": "fan",
+              "rep": 2,
+              "gap": 0.38,
+              "tell": 0.68,
+              "n": 9,
+              "spread": 1.25,
+              "speed": 410
+            }
+          ]
+        }
+      ],
+      "relic": "relic_leviathan",
+      "blurb": "Ancient coral-armored abyssal serpent of the Sunken Reliquary. Floods the floor with brine geysers and siren packs."
+    },
+    "archon": {
+      "name": "Tempest Archon",
+      "title": "High Conduit of Stormspire",
+      "lore": "Forged to channel lightning from the upper firmament into a single fulgurite crown.",
+      "hp": 135,
+      "speed": 64,
+      "radius": 24,
+      "score": 600,
+      "color": "3056ac",
+      "accent": "eec24e",
+      "ai": "brain",
+      "boss": true,
+      "phases": [
+        {
+          "hp": 1.0,
+          "speed": 1.0,
+          "rest": 1.1,
+          "prefer": 275,
+          "moves": [
+            {
+              "do": "line",
+              "n": 6,
+              "r": 86,
+              "delay": 0.95,
+              "step": 0.11,
+              "dmg": 2,
+              "style": "shock"
+            },
+            {
+              "do": "fan",
+              "tell": 0.68,
+              "n": 6,
+              "spread": 0.95,
+              "speed": 405
+            },
+            {
+              "do": "blink",
+              "tell": 0.68,
+              "dist": 270
+            }
+          ]
+        },
+        {
+          "hp": 0.66,
+          "name": "OVERLOAD CONDUIT",
+          "tip": "Storm constructs march in while lightning rains across the spire.",
+          "speed": 1.1,
+          "rest": 0.98,
+          "prefer": 270,
+          "moves": [
+            {
+              "do": "rain",
+              "n": 6,
+              "r": 72,
+              "delay": 0.95,
+              "spread": 330,
+              "style": "shock"
+            },
+            {
+              "do": "summon",
+              "tell": 0.78,
+              "n": 2,
+              "kind": "construct"
+            },
+            {
+              "do": "volley",
+              "tell": 0.7,
+              "n": 14,
+              "speed": 345
+            },
+            {
+              "do": "lunge",
+              "tell": 0.72,
+              "mult": 3.4,
+              "time": 0.4,
+              "daze": 0.4
+            }
+          ]
+        },
+        {
+          "hp": 0.33,
+          "name": "FULGURITE TEMPEST",
+          "tip": "Double lunges and storm rings. Watch the telegraph lines before dashing.",
+          "speed": 1.18,
+          "rest": 0.88,
+          "prefer": 255,
+          "moves": [
+            {
+              "do": "ring_out",
+              "n": 12,
+              "r": 74,
+              "dist": 240,
+              "delay": 0.92,
+              "dmg": 2,
+              "style": "shock",
+              "wind": 0.48
+            },
+            {
+              "do": "slam",
+              "rep": 2,
+              "gap": 0.48,
+              "r": 122,
+              "delay": 0.92,
+              "dmg": 2,
+              "style": "shock"
+            },
+            {
+              "do": "lunge",
+              "rep": 2,
+              "tell": 0.68,
+              "mult": 3.5,
+              "time": 0.4,
+              "daze": 0.38
+            }
+          ]
+        }
+      ],
+      "relic": "relic_archon",
+      "blurb": "Lightning-crowned warlord of the Stormspire Bastion. Commands brass constructs and chain-tempest bombardments."
+    },
+    "seraph": {
+      "name": "Voidrift Seraph",
+      "title": "Six-Winged Choir of the Breach",
+      "lore": "Its wings fold space itself, singing hymns that unravel memory and stone.",
+      "hp": 145,
+      "speed": 66,
+      "radius": 24,
+      "score": 650,
+      "color": "601c7c",
+      "accent": "d440b0",
+      "ai": "brain",
+      "boss": true,
+      "phases": [
+        {
+          "hp": 1.0,
+          "speed": 1.0,
+          "rest": 1.1,
+          "prefer": 280,
+          "moves": [
+            {
+              "do": "blink",
+              "tell": 0.65,
+              "dist": 280
+            },
+            {
+              "do": "fan",
+              "tell": 0.68,
+              "n": 7,
+              "spread": 1.15,
+              "speed": 410
+            },
+            {
+              "do": "slam",
+              "rep": 2,
+              "gap": 0.52,
+              "r": 125,
+              "delay": 0.95,
+              "dmg": 2,
+              "style": "void"
+            }
+          ]
+        },
+        {
+          "hp": 0.66,
+          "name": "SCHISM OF WINGS",
+          "tip": "Voidlings slip through the rift while singularity rings expand.",
+          "speed": 1.1,
+          "rest": 0.95,
+          "prefer": 270,
+          "moves": [
+            {
+              "do": "ring_out",
+              "n": 12,
+              "r": 74,
+              "dist": 240,
+              "delay": 0.95,
+              "dmg": 2,
+              "style": "void",
+              "wind": 0.5
+            },
+            {
+              "do": "summon",
+              "tell": 0.75,
+              "n": 3,
+              "kind": "voidling"
+            },
+            {
+              "do": "volley",
+              "tell": 0.7,
+              "n": 16,
+              "speed": 340
+            },
+            {
+              "do": "leap",
+              "tell": 0.72,
+              "r": 130,
+              "dmg": 2,
+              "style": "void"
+            }
+          ]
+        },
+        {
+          "hp": 0.33,
+          "name": "NULL APOTHEOSIS",
+          "tip": "Relentless void rain and rapid blinks. Never stand on the same tile twice.",
+          "speed": 1.2,
+          "rest": 0.85,
+          "prefer": 260,
+          "moves": [
+            {
+              "do": "rain",
+              "n": 7,
+              "r": 72,
+              "delay": 0.92,
+              "spread": 340,
+              "style": "void"
+            },
+            {
+              "do": "volley",
+              "rep": 2,
+              "gap": 0.35,
+              "tell": 0.66,
+              "n": 16,
+              "speed": 355
+            },
+            {
+              "do": "line",
+              "n": 7,
+              "r": 84,
+              "delay": 0.92,
+              "step": 0.11,
+              "dmg": 2,
+              "style": "void"
+            }
+          ]
+        }
+      ],
+      "relic": "relic_seraph",
+      "blurb": "Six-winged dimensional arbiter of the Voidrift Sanctum. Blinks through reality and tears gravity wells across the floor."
+    },
+    "hierophant": {
+      "name": "Astral Hierophant",
+      "title": "Architect of the Eternal Crucible",
+      "lore": "Keeper of the hundredth seal, forging constellations from the ashes of fallen worlds.",
+      "hp": 165,
+      "speed": 66,
+      "radius": 26,
+      "score": 800,
+      "color": "f8c444",
+      "accent": "88e8ff",
+      "ai": "brain",
+      "boss": true,
+      "phases": [
+        {
+          "hp": 1.0,
+          "speed": 1.0,
+          "rest": 1.08,
+          "prefer": 280,
+          "moves": [
+            {
+              "do": "slam",
+              "rep": 2,
+              "gap": 0.52,
+              "r": 130,
+              "delay": 0.95,
+              "dmg": 2,
+              "style": "ember"
+            },
+            {
+              "do": "fan",
+              "tell": 0.68,
+              "n": 8,
+              "spread": 1.25,
+              "speed": 415
+            },
+            {
+              "do": "line",
+              "n": 6,
+              "r": 88,
+              "delay": 0.95,
+              "step": 0.11,
+              "dmg": 2,
+              "style": "ember"
+            }
+          ]
+        },
+        {
+          "hp": 0.66,
+          "name": "CONSTELLATION FALL",
+          "tip": "Astral seraphim descend while starfire rains across the crucible.",
+          "speed": 1.12,
+          "rest": 0.95,
+          "prefer": 270,
+          "moves": [
+            {
+              "do": "rain",
+              "n": 7,
+              "r": 74,
+              "delay": 0.92,
+              "spread": 340,
+              "style": "ember"
+            },
+            {
+              "do": "summon",
+              "tell": 0.76,
+              "n": 2,
+              "kind": "seraphim"
+            },
+            {
+              "do": "volley",
+              "tell": 0.68,
+              "n": 16,
+              "speed": 350
+            },
+            {
+              "do": "lunge",
+              "rep": 2,
+              "tell": 0.68,
+              "mult": 3.5,
+              "time": 0.4,
+              "daze": 0.4
+            }
+          ]
+        },
+        {
+          "hp": 0.33,
+          "name": "ETERNAL CRUCIBLE",
+          "tip": "The final judgment of the 100th stage. Every astral law converges at once.",
+          "speed": 1.22,
+          "rest": 0.84,
+          "prefer": 260,
+          "moves": [
+            {
+              "do": "ring_out",
+              "n": 14,
+              "r": 76,
+              "dist": 245,
+              "delay": 0.92,
+              "dmg": 2,
+              "style": "ember",
+              "wind": 0.48
+            },
+            {
+              "do": "slam",
+              "rep": 3,
+              "gap": 0.44,
+              "r": 124,
+              "delay": 0.9,
+              "dmg": 2,
+              "style": "ember"
+            },
+            {
+              "do": "volley",
+              "rep": 2,
+              "gap": 0.34,
+              "tell": 0.65,
+              "n": 18,
+              "speed": 360
+            },
+            {
+              "do": "rain",
+              "n": 8,
+              "r": 72,
+              "delay": 0.92,
+              "spread": 350,
+              "style": "ember"
+            }
+          ]
+        }
+      ],
+      "relic": "relic_hierophant",
+      "blurb": "Supreme sovereign of the Astral Crucible. Commands starfire cataclysms, seraphim choirs, and the final judgment of the circuit."
+    }
+  },
+  "waves": [
+    {
+      "until": 24,
+      "interval": 1.4,
+      "mix": {
+        "basic": 5
+      }
+    },
+    {
+      "until": 46,
+      "interval": 1.08,
+      "mix": {
+        "basic": 4,
+        "fast": 2
+      }
+    },
+    {
+      "until": 68,
+      "interval": 0.86,
+      "mix": {
+        "basic": 3,
+        "fast": 3,
+        "tank": 1
+      }
+    },
+    {
+      "until": 90,
+      "interval": 0.7,
+      "mix": {
+        "basic": 2,
+        "fast": 3,
+        "tank": 2,
+        "ranged": 2
+      }
+    },
+    {
+      "until": 110,
+      "interval": 0.56,
+      "mix": {
+        "basic": 2,
+        "fast": 3,
+        "tank": 2,
+        "ranged": 3
+      }
+    },
+    {
+      "until": 122,
+      "interval": 0.46,
+      "mix": {
+        "fast": 4,
+        "tank": 2,
+        "ranged": 3,
+        "basic": 2
+      }
+    }
+  ],
+  "affixes": {
+    "hasted": {
+      "name": "Hasted",
+      "color": "2ab0c8",
+      "hp": 1.8,
+      "speed": 1.42,
+      "blurb": "Moves much faster."
+    },
+    "shielded": {
+      "name": "Shielded",
+      "color": "c0cbdc",
+      "hp": 1.6,
+      "shield": 3,
+      "blurb": "A ward soaks the first hits."
+    },
+    "vampiric": {
+      "name": "Vampiric",
+      "color": "e84537",
+      "hp": 2.0,
+      "regen": 1.1,
+      "blurb": "Heals over time and when it hurts you."
+    },
+    "molten": {
+      "name": "Molten",
+      "color": "fe8a34",
+      "hp": 1.9,
+      "trail": 0.8,
+      "blurb": "Leaves burning ground behind it."
+    },
+    "frozen": {
+      "name": "Frozen",
+      "color": "8ef0ff",
+      "hp": 1.9,
+      "aura_r": 170,
+      "aura_slow": 0.74,
+      "blurb": "A cold aura slows you near it."
+    }
+  }
+}

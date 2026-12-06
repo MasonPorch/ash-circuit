@@ -1,0 +1,185 @@
+{
+ "nodes": [
+  {
+   "id": "ash_sense",
+   "name": "Ash Sense",
+   "desc": "You cross the field a little quicker.",
+   "cost": 70,
+   "requires": [],
+   "x": 0.28,
+   "effects": [
+    {
+     "stat": "move_speed",
+     "op": "mul",
+     "value": 1.08
+    }
+   ]
+  },
+  {
+   "id": "iron_lining",
+   "name": "Iron Lining",
+   "desc": "You can take one more hit.",
+   "cost": 90,
+   "requires": [],
+   "effects": [
+    {
+     "stat": "max_hp",
+     "op": "add",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "id": "long_dash",
+   "name": "Long Dash",
+   "desc": "The dash covers a little more ground.",
+   "cost": 155,
+   "requires": [
+    "ash_sense"
+   ],
+   "effects": [
+    {
+     "stat": "dash_speed",
+     "op": "mul",
+     "value": 1.1
+    }
+   ]
+  },
+  {
+   "id": "quick_recovery",
+   "name": "Quick Recovery",
+   "desc": "The dash returns a little sooner.",
+   "cost": 180,
+   "requires": [
+    "ash_sense"
+   ],
+   "effects": [
+    {
+     "stat": "dash_cd",
+     "op": "mul",
+     "value": 0.92
+    }
+   ]
+  },
+  {
+   "id": "wide_guard",
+   "name": "Wide Guard",
+   "desc": "Your reach grows a little, whatever you carry.",
+   "cost": 270,
+   "requires": [
+    "iron_lining"
+   ],
+   "effects": [
+    {
+     "stat": "orbit_radius",
+     "op": "add",
+     "value": 10
+    },
+    {
+     "stat": "hammer_radius",
+     "op": "add",
+     "value": 10
+    },
+    {
+     "stat": "lance_length",
+     "op": "add",
+     "value": 8
+    },
+    {
+     "stat": "chain_range",
+     "op": "add",
+     "value": 18
+    }
+   ]
+  },
+  {
+   "id": "second_wind",
+   "name": "Second Wind",
+   "desc": "When the Warden steps in, you catch one breath.",
+   "cost": 310,
+   "requires": [
+    "iron_lining"
+   ],
+   "special": "second_wind"
+  },
+  {
+   "id": "trail_study",
+   "name": "Trail Study",
+   "desc": "A short seam of heat follows your dash.",
+   "cost": 360,
+   "requires": [
+    "long_dash"
+   ],
+   "effects": [
+    {
+     "stat": "trail_time",
+     "op": "add",
+     "value": 0.2
+    },
+    {
+     "stat": "trail_damage",
+     "op": "add",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "id": "keen_practice",
+   "name": "Keen Practice",
+   "desc": "Your weapon bites a little harder. This is the only direct lesson in damage, and it does not double anything.",
+   "cost": 1350,
+   "requires": [
+    "wide_guard",
+    "quick_recovery"
+   ],
+   "effects": [
+    {
+     "stat": "dmg_mult",
+     "op": "add",
+     "value": 0.06
+    }
+   ]
+  },
+  {
+   "id": "storm_study",
+   "name": "Storm Study",
+   "desc": "Chains jump once more. Any other weapon just pays a little more ash.",
+   "cost": 405,
+   "requires": [
+    "wide_guard"
+   ],
+   "special": "storm_study"
+  },
+  {
+   "id": "veteran_eye",
+   "name": "Veteran Eye",
+   "desc": "Drafts lean toward the weapon in your hand.",
+   "cost": 450,
+   "requires": [
+    "quick_recovery"
+   ],
+   "special": "veteran_eye"
+  },
+  {
+   "id": "ember_heart",
+   "name": "Ember Heart",
+   "desc": "You mend one hit every so often if you are still standing.",
+   "cost": 720,
+   "requires": [
+    "second_wind"
+   ],
+   "special": "ember_heart"
+  },
+  {
+   "id": "opener",
+   "name": "Opener",
+   "desc": "The first draft comes a few seconds sooner.",
+   "cost": 855,
+   "requires": [
+    "trail_study",
+    "veteran_eye"
+   ],
+   "special": "opener"
+  }
+ ]
+}

@@ -1,0 +1,973 @@
+{
+  "achievements": [
+    {
+      "id": "clear_1",
+      "name": "First Ash",
+      "desc": "Clear your first stage.",
+      "stat": "clears",
+      "need": 1,
+      "reward": {
+        "title": "Ashborn"
+      }
+    },
+    {
+      "id": "clear_5",
+      "name": "Husk Path Walked",
+      "desc": "Clear stage 5.",
+      "stat": "clears",
+      "need": 5,
+      "reward": {
+        "title": "Path Walker"
+      }
+    },
+    {
+      "id": "clear_10",
+      "name": "Crypt Breaker",
+      "desc": "Clear stage 10.",
+      "stat": "clears",
+      "need": 10,
+      "reward": {
+        "title": "Crypt Breaker"
+      }
+    },
+    {
+      "id": "clear_20",
+      "name": "Through the Forge",
+      "desc": "Clear stage 20.",
+      "stat": "clears",
+      "need": 20,
+      "reward": {
+        "cape": "rust"
+      }
+    },
+    {
+      "id": "clear_30",
+      "name": "Frost Ruin Cleared",
+      "desc": "Clear stage 30.",
+      "stat": "clears",
+      "need": 30,
+      "reward": {
+        "title": "Rime-Touched"
+      }
+    },
+    {
+      "id": "clear_40",
+      "name": "Out of the Bog",
+      "desc": "Clear stage 40.",
+      "stat": "clears",
+      "need": 40,
+      "reward": {
+        "knight": "moss"
+      }
+    },
+    {
+      "id": "clear_50",
+      "name": "Above the Clouds",
+      "desc": "Clear stage 50.",
+      "stat": "clears",
+      "need": 50,
+      "reward": {
+        "title": "Spire Climber"
+      }
+    },
+    {
+      "id": "clear_60",
+      "name": "The Circuit Ends",
+      "desc": "Clear stage 60.",
+      "stat": "clears",
+      "need": 60,
+      "reward": {
+        "knight": "gilt"
+      }
+    },
+    {
+      "id": "boss_1",
+      "name": "Warden's Bane",
+      "desc": "Defeat 1 boss.",
+      "stat": "boss_kills",
+      "need": 1,
+      "reward": {
+        "title": "Warden's Bane"
+      }
+    },
+    {
+      "id": "boss_5",
+      "name": "Crown Taker",
+      "desc": "Defeat 5 bosses.",
+      "stat": "boss_kills",
+      "need": 5,
+      "reward": {
+        "title": "Crown Taker"
+      }
+    },
+    {
+      "id": "boss_15",
+      "name": "Kingslayer",
+      "desc": "Defeat 15 bosses.",
+      "stat": "boss_kills",
+      "need": 15,
+      "reward": {
+        "cape": "blood"
+      }
+    },
+    {
+      "id": "boss_40",
+      "name": "Bane of Bosses",
+      "desc": "Defeat 40 bosses.",
+      "stat": "boss_kills",
+      "need": 40,
+      "reward": {
+        "title": "Bane of Bosses"
+      }
+    },
+    {
+      "id": "kills_500",
+      "name": "Cinder Sweeper",
+      "desc": "Defeat 500 foes in all.",
+      "stat": "kills",
+      "need": 500,
+      "reward": {
+        "title": "Sweeper"
+      }
+    },
+    {
+      "id": "kills_2500",
+      "name": "Ash Harvest",
+      "desc": "Defeat 2,500 foes in all.",
+      "stat": "kills",
+      "need": 2500,
+      "reward": {
+        "title": "Harvester"
+      }
+    },
+    {
+      "id": "kills_10000",
+      "name": "Ten Thousand Embers",
+      "desc": "Defeat 10,000 foes in all.",
+      "stat": "kills",
+      "need": 10000,
+      "reward": {
+        "trail": "blood"
+      }
+    },
+    {
+      "id": "kills_50000",
+      "name": "Endless Tide",
+      "desc": "Defeat 50,000 foes in all.",
+      "stat": "kills",
+      "need": 50000,
+      "reward": {
+        "title": "Tidebreaker"
+      }
+    },
+    {
+      "id": "runs_10",
+      "name": "Regular",
+      "desc": "Play 10 runs.",
+      "stat": "runs",
+      "need": 10,
+      "reward": {
+        "title": "Regular"
+      }
+    },
+    {
+      "id": "runs_50",
+      "name": "Old Hand",
+      "desc": "Play 50 runs.",
+      "stat": "runs",
+      "need": 50,
+      "reward": {
+        "title": "Old Hand"
+      }
+    },
+    {
+      "id": "runs_200",
+      "name": "Lifer",
+      "desc": "Play 200 runs.",
+      "stat": "runs",
+      "need": 200,
+      "reward": {
+        "cape": "moss"
+      }
+    },
+    {
+      "id": "codex_10",
+      "name": "Field Notes",
+      "desc": "See 10 different foes or bosses.",
+      "stat": "codex",
+      "need": 10,
+      "reward": {
+        "title": "Scholar"
+      }
+    },
+    {
+      "id": "codex_20",
+      "name": "Bestiary",
+      "desc": "See 20 different foes or bosses.",
+      "stat": "codex",
+      "need": 20,
+      "reward": {
+        "title": "Loremaster"
+      }
+    },
+    {
+      "id": "codex_30",
+      "name": "Every Face",
+      "desc": "See 30 different foes or bosses.",
+      "stat": "codex",
+      "need": 30,
+      "reward": {
+        "trail": "sky"
+      }
+    },
+    {
+      "id": "affix_all",
+      "name": "Every Mark",
+      "desc": "Defeat a foe with each of the five affixes.",
+      "stat": "affix_kinds",
+      "need": 5,
+      "reward": {
+        "title": "Markbreaker"
+      }
+    },
+    {
+      "id": "evo_1",
+      "name": "Evolution",
+      "desc": "Evolve 1 weapon.",
+      "stat": "evolutions",
+      "need": 1,
+      "reward": {
+        "title": "Tempered"
+      }
+    },
+    {
+      "id": "evo_4",
+      "name": "Four Forms",
+      "desc": "Evolve 4 weapons.",
+      "stat": "evolutions",
+      "need": 4,
+      "reward": {
+        "title": "Smith of Forms"
+      }
+    },
+    {
+      "id": "evo_8",
+      "name": "Half the Armoury",
+      "desc": "Evolve 8 weapons.",
+      "stat": "evolutions",
+      "need": 8,
+      "reward": {
+        "knight": "frost"
+      }
+    },
+    {
+      "id": "evo_16",
+      "name": "Every Form",
+      "desc": "Evolve 16 weapons.",
+      "stat": "evolutions",
+      "need": 16,
+      "reward": {
+        "cape": "gilt"
+      }
+    },
+    {
+      "id": "heroes_2",
+      "name": "Company",
+      "desc": "Have 2 heroes.",
+      "stat": "heroes",
+      "need": 2,
+      "reward": {
+        "title": "Companion"
+      }
+    },
+    {
+      "id": "heroes_5",
+      "name": "Full Company",
+      "desc": "Have 5 heroes.",
+      "stat": "heroes",
+      "need": 5,
+      "reward": {
+        "cape": "frost"
+      }
+    },
+    {
+      "id": "weapons_8",
+      "name": "Armed",
+      "desc": "Unlock 8 weapons.",
+      "stat": "weapons",
+      "need": 8,
+      "reward": {
+        "title": "Armed"
+      }
+    },
+    {
+      "id": "weapons_16",
+      "name": "Armoury",
+      "desc": "Unlock 16 weapons.",
+      "stat": "weapons",
+      "need": 16,
+      "reward": {
+        "title": "Armsmaster"
+      }
+    },
+    {
+      "id": "gear_10",
+      "name": "Kit",
+      "desc": "Own 10 gear pieces.",
+      "stat": "gear",
+      "need": 10,
+      "reward": {
+        "title": "Outfitted"
+      }
+    },
+    {
+      "id": "gear_30",
+      "name": "Wardrobe",
+      "desc": "Own 30 gear pieces.",
+      "stat": "gear",
+      "need": 30,
+      "reward": {
+        "title": "Collector"
+      }
+    },
+    {
+      "id": "gear_60",
+      "name": "Vault",
+      "desc": "Own 60 gear pieces.",
+      "stat": "gear",
+      "need": 60,
+      "reward": {
+        "trail": "frost"
+      }
+    },
+    {
+      "id": "endless_300",
+      "name": "Five Minutes",
+      "desc": "Last 5 minutes in one Endless run.",
+      "stat": "endless_best",
+      "need": 300,
+      "reward": {
+        "title": "Survivor"
+      }
+    },
+    {
+      "id": "endless_600",
+      "name": "Ten Minutes",
+      "desc": "Last 10 minutes in one Endless run.",
+      "stat": "endless_best",
+      "need": 600,
+      "reward": {
+        "title": "Enduring"
+      }
+    },
+    {
+      "id": "endless_1200",
+      "name": "Twenty Minutes",
+      "desc": "Last 20 minutes in one Endless run.",
+      "stat": "endless_best",
+      "need": 1200,
+      "reward": {
+        "knight": "void"
+      }
+    },
+    {
+      "id": "endless_b3",
+      "name": "Three Crowns",
+      "desc": "Defeat 3 bosses in one Endless run.",
+      "stat": "endless_bosses",
+      "need": 3,
+      "reward": {
+        "title": "Crownbearer"
+      }
+    },
+    {
+      "id": "endless_b6",
+      "name": "Six Crowns",
+      "desc": "Defeat 6 bosses in one Endless run.",
+      "stat": "endless_bosses",
+      "need": 6,
+      "reward": {
+        "trail": "void"
+      }
+    },
+    {
+      "id": "rush_3",
+      "name": "Rushed",
+      "desc": "Defeat 3 bosses in one Boss Rush.",
+      "stat": "rush_most",
+      "need": 3,
+      "reward": {
+        "title": "Rusher"
+      }
+    },
+    {
+      "id": "rush_9",
+      "name": "The Long Rush",
+      "desc": "Defeat 9 bosses in one Boss Rush.",
+      "stat": "rush_most",
+      "need": 9,
+      "reward": {
+        "cape": "void"
+      }
+    },
+    {
+      "id": "daily_1",
+      "name": "Daily Bread",
+      "desc": "Clear 1 Daily Run.",
+      "stat": "daily_clears",
+      "need": 1,
+      "reward": {
+        "title": "Early Riser"
+      }
+    },
+    {
+      "id": "daily_7",
+      "name": "A Week of Days",
+      "desc": "Clear 7 Daily Runs.",
+      "stat": "daily_clears",
+      "need": 7,
+      "reward": {
+        "title": "Devoted"
+      }
+    },
+    {
+      "id": "daily_30",
+      "name": "A Month of Days",
+      "desc": "Clear 30 Daily Runs.",
+      "stat": "daily_clears",
+      "need": 30,
+      "reward": {
+        "knight": "rust"
+      }
+    },
+    {
+      "id": "trial_1",
+      "name": "Tried",
+      "desc": "Clear 1 Weekly Trial tier.",
+      "stat": "trial_clears",
+      "need": 1,
+      "reward": {
+        "title": "Challenger"
+      }
+    },
+    {
+      "id": "trial_10",
+      "name": "Trial by Fire",
+      "desc": "Clear 10 Weekly Trial tiers.",
+      "stat": "trial_clears",
+      "need": 10,
+      "reward": {
+        "trail": "moss"
+      }
+    },
+    {
+      "id": "flawless_1",
+      "name": "Untouched",
+      "desc": "Clear 1 stage without losing a heart.",
+      "stat": "flawless",
+      "need": 1,
+      "reward": {
+        "title": "Untouched"
+      }
+    },
+    {
+      "id": "flawless_10",
+      "name": "Flawless",
+      "desc": "Clear 10 stages without losing a heart.",
+      "stat": "flawless",
+      "need": 10,
+      "reward": {
+        "title": "Flawless"
+      }
+    },
+    {
+      "id": "quests_10",
+      "name": "Errand Runner",
+      "desc": "Finish 10 daily quests.",
+      "stat": "quests_done",
+      "need": 10,
+      "reward": {
+        "title": "Errand Runner"
+      }
+    },
+    {
+      "id": "quests_50",
+      "name": "Quest Keeper",
+      "desc": "Finish 50 daily quests.",
+      "stat": "quests_done",
+      "need": 50,
+      "reward": {
+        "title": "Quest Keeper"
+      }
+    },
+    {
+      "id": "shrine_10",
+      "name": "First Offering",
+      "desc": "Raise shrine ranks 10 times.",
+      "stat": "shrine_ranks",
+      "need": 10,
+      "reward": {
+        "title": "Devotee"
+      }
+    },
+    {
+      "id": "shrine_40",
+      "name": "Shrine Keeper",
+      "desc": "Raise shrine ranks 40 times.",
+      "stat": "shrine_ranks",
+      "need": 40,
+      "reward": {
+        "title": "Shrine Keeper"
+      }
+    },
+    {
+      "id": "ash_10000",
+      "name": "Ash Hoard",
+      "desc": "Earn 10,000 ash in all.",
+      "stat": "ash_earned",
+      "need": 10000,
+      "reward": {
+        "title": "Hoarder"
+      }
+    },
+    {
+      "id": "ash_100000",
+      "name": "Mountain of Ash",
+      "desc": "Earn 100,000 ash in all.",
+      "stat": "ash_earned",
+      "need": 100000,
+      "reward": {
+        "title": "Ash Lord"
+      }
+    },
+    {
+      "id": "clear_70",
+      "name": "Reliquary Dredged",
+      "desc": "Clear stage 70.",
+      "stat": "clears",
+      "need": 70,
+      "reward": {
+        "cape": "abyss"
+      }
+    },
+    {
+      "id": "clear_80",
+      "name": "Stormspire Conquered",
+      "desc": "Clear stage 80.",
+      "stat": "clears",
+      "need": 80,
+      "reward": {
+        "knight": "storm"
+      }
+    },
+    {
+      "id": "clear_90",
+      "name": "Sanctum Unraveled",
+      "desc": "Clear stage 90.",
+      "stat": "clears",
+      "need": 90,
+      "reward": {
+        "trail": "astral"
+      }
+    },
+    {
+      "id": "clear_100",
+      "name": "Crucible Sovereign",
+      "desc": "Clear stage 100.",
+      "stat": "clears",
+      "need": 100,
+      "reward": {
+        "knight": "astral"
+      }
+    },
+    {
+      "id": "boss_75",
+      "name": "Sovereign Slayer",
+      "desc": "Defeat 75 bosses.",
+      "stat": "boss_kills",
+      "need": 75,
+      "reward": {
+        "title": "Sovereign Slayer"
+      }
+    },
+    {
+      "id": "boss_120",
+      "name": "Godbreaker",
+      "desc": "Defeat 120 bosses.",
+      "stat": "boss_kills",
+      "need": 120,
+      "reward": {
+        "cape": "astral"
+      }
+    },
+    {
+      "id": "kills_100000",
+      "name": "Hundred Thousand Cinders",
+      "desc": "Defeat 100,000 foes in all.",
+      "stat": "kills",
+      "need": 100000,
+      "reward": {
+        "title": "Cataclysm"
+      }
+    },
+    {
+      "id": "kills_250000",
+      "name": "Quarter Million",
+      "desc": "Defeat 250,000 foes in all.",
+      "stat": "kills",
+      "need": 250000,
+      "reward": {
+        "trail": "solar"
+      }
+    },
+    {
+      "id": "runs_500",
+      "name": "Eternal Walker",
+      "desc": "Play 500 runs.",
+      "stat": "runs",
+      "need": 500,
+      "reward": {
+        "title": "Eternal Walker"
+      }
+    },
+    {
+      "id": "codex_35",
+      "name": "Grand Archivist",
+      "desc": "See 35 different foes or bosses.",
+      "stat": "codex",
+      "need": 35,
+      "reward": {
+        "title": "Grand Archivist"
+      }
+    },
+    {
+      "id": "evo_20",
+      "name": "Master of Forms",
+      "desc": "Evolve all 20 weapons.",
+      "stat": "evolutions",
+      "need": 20,
+      "reward": {
+        "title": "Grand Artificer"
+      }
+    },
+    {
+      "id": "heroes_7",
+      "name": "Seven Pillars",
+      "desc": "Have all 7 heroes.",
+      "stat": "heroes",
+      "need": 7,
+      "reward": {
+        "cape": "storm"
+      }
+    },
+    {
+      "id": "weapons_20",
+      "name": "Full Arsenal",
+      "desc": "Unlock all 20 weapons.",
+      "stat": "weapons",
+      "need": 20,
+      "reward": {
+        "title": "Warmaster"
+      }
+    },
+    {
+      "id": "gear_80",
+      "name": "Reliquary Vault",
+      "desc": "Own 80 gear pieces.",
+      "stat": "gear",
+      "need": 80,
+      "reward": {
+        "title": "Curator"
+      }
+    },
+    {
+      "id": "gear_100",
+      "name": "Grand Armory",
+      "desc": "Own 100 gear pieces.",
+      "stat": "gear",
+      "need": 100,
+      "reward": {
+        "knight": "abyss"
+      }
+    },
+    {
+      "id": "endless_1800",
+      "name": "Thirty Minutes",
+      "desc": "Last 30 minutes in one Endless run.",
+      "stat": "endless_best",
+      "need": 1800,
+      "reward": {
+        "title": "Immortal"
+      }
+    },
+    {
+      "id": "endless_b10",
+      "name": "Ten Crowns",
+      "desc": "Defeat 10 bosses in one Endless run.",
+      "stat": "endless_bosses",
+      "need": 10,
+      "reward": {
+        "title": "Tenfold Crown"
+      }
+    },
+    {
+      "id": "rush_13",
+      "name": "The Full Gauntlet",
+      "desc": "Defeat 13 bosses in one Boss Rush.",
+      "stat": "rush_most",
+      "need": 13,
+      "reward": {
+        "title": "Gauntlet Sovereign"
+      }
+    },
+    {
+      "id": "daily_60",
+      "name": "Two Months of Days",
+      "desc": "Clear 60 Daily Runs.",
+      "stat": "daily_clears",
+      "need": 60,
+      "reward": {
+        "title": "Sunsworn"
+      }
+    },
+    {
+      "id": "trial_25",
+      "name": "Seasoned Victor",
+      "desc": "Clear 25 Weekly Trial tiers.",
+      "stat": "trial_clears",
+      "need": 25,
+      "reward": {
+        "title": "Grand Champion"
+      }
+    },
+    {
+      "id": "flawless_25",
+      "name": "Ghost of the Circuit",
+      "desc": "Clear 25 stages without losing a heart.",
+      "stat": "flawless",
+      "need": 25,
+      "reward": {
+        "title": "Untouchable"
+      }
+    },
+    {
+      "id": "ash_250000",
+      "name": "Furnace Sovereign",
+      "desc": "Earn 250,000 ash in all.",
+      "stat": "ash_earned",
+      "need": 250000,
+      "reward": {
+        "title": "Furnace Sovereign"
+      }
+    }
+  ],
+  "days": [
+    {
+      "day": 2,
+      "reward": {
+        "trail": "ember"
+      }
+    },
+    {
+      "day": 3,
+      "reward": {
+        "title": "Familiar Face"
+      }
+    },
+    {
+      "day": 5,
+      "reward": {
+        "cape": "dusk"
+      }
+    },
+    {
+      "day": 7,
+      "reward": {
+        "knight": "dusk"
+      }
+    },
+    {
+      "day": 10,
+      "reward": {
+        "title": "Circuit Regular"
+      }
+    },
+    {
+      "day": 14,
+      "reward": {
+        "cape": "sky"
+      }
+    },
+    {
+      "day": 21,
+      "reward": {
+        "knight": "sky"
+      }
+    },
+    {
+      "day": 30,
+      "reward": {
+        "title": "Keeper of the Circuit"
+      }
+    }
+  ],
+  "quests": [
+    {
+      "id": "kills",
+      "desc": "Defeat %d foes.",
+      "stat": "kills",
+      "need": 400,
+      "ash": 80
+    },
+    {
+      "id": "kills_big",
+      "desc": "Defeat %d foes.",
+      "stat": "kills",
+      "need": 1000,
+      "ash": 150
+    },
+    {
+      "id": "bosses",
+      "desc": "Defeat %d bosses.",
+      "stat": "bosses",
+      "need": 2,
+      "ash": 100
+    },
+    {
+      "id": "stages",
+      "desc": "Clear %d campaign stages.",
+      "stat": "stage_wins",
+      "need": 3,
+      "ash": 90
+    },
+    {
+      "id": "coins",
+      "desc": "Collect %d coins.",
+      "stat": "coins",
+      "need": 150,
+      "ash": 70
+    },
+    {
+      "id": "elites",
+      "desc": "Defeat %d elite or marked foes.",
+      "stat": "elites",
+      "need": 20,
+      "ash": 90
+    },
+    {
+      "id": "runs",
+      "desc": "Play %d runs.",
+      "stat": "runs",
+      "need": 4,
+      "ash": 60
+    },
+    {
+      "id": "flawless",
+      "desc": "Clear %d stage without losing a heart.",
+      "stat": "flawless",
+      "need": 1,
+      "ash": 110
+    },
+    {
+      "id": "evolve",
+      "desc": "Evolve a weapon in %d run.",
+      "stat": "evolved",
+      "need": 1,
+      "ash": 100
+    },
+    {
+      "id": "heroes",
+      "desc": "Play %d runs as a hero other than the knight.",
+      "stat": "hero_runs",
+      "need": 2,
+      "ash": 70,
+      "needs": "hero"
+    },
+    {
+      "id": "daily",
+      "desc": "Finish %d Daily Run.",
+      "stat": "daily_runs",
+      "need": 1,
+      "ash": 60,
+      "needs": "daily"
+    },
+    {
+      "id": "endless",
+      "desc": "Survive %d seconds in Endless, in all.",
+      "stat": "endless_t",
+      "need": 300,
+      "ash": 90,
+      "needs": "endless"
+    },
+    {
+      "id": "rush",
+      "desc": "Defeat %d bosses in Boss Rush.",
+      "stat": "rush_bosses",
+      "need": 3,
+      "ash": 110,
+      "needs": "bossrush"
+    },
+    {
+      "id": "trial",
+      "desc": "Clear %d Weekly Trial tier.",
+      "stat": "trial_wins",
+      "need": 1,
+      "ash": 120,
+      "needs": "trial"
+    }
+  ],
+  "quests_per_day": 3,
+  "shrine": [
+    {
+      "id": "tithe",
+      "name": "Ember Tithe",
+      "desc": "+2% ash from every run.",
+      "stat": "ash_mult",
+      "per": 0.02
+    },
+    {
+      "id": "magnet",
+      "name": "Lodestone",
+      "desc": "Pull coins from 6 farther.",
+      "stat": "pickup",
+      "per": 6.0
+    },
+    {
+      "id": "fortune",
+      "name": "Gilded Palm",
+      "desc": "+2% coin find.",
+      "stat": "coin_find",
+      "per": 0.02
+    },
+    {
+      "id": "stride",
+      "name": "Long Stride",
+      "desc": "+4 move speed.",
+      "stat": "move_speed",
+      "per": 4.0
+    }
+  ],
+  "shrine_ranks": 10,
+  "shrine_base": 220,
+  "shrine_growth": 1.3,
+  "codex_lore": {
+    "basic": "The first dead the ash gave back. Slow, many, and never alone.",
+    "fast": "Lowers its head, then comes in a straight line. Step aside and it runs past.",
+    "tank": "Slow armour that takes a long time to cut down. Do not let it pin you.",
+    "ranged": "Keeps its distance and throws sparks along a line it shows first.",
+    "boss": "The first warden of the circuit. It cracks the ground around it.",
+    "splitter": "Bursts into motes when it falls. Clear the pod away from you.",
+    "mite": "A spark of a foe, born from a pod. Weak, quick and easy to miss.",
+    "elite": "A veteran that sends out a shock ring. Watch its wind-up.",
+    "cinder": "The forge's warden. It looses bolts of slag across the floor.",
+    "siren": "Chants from sunken vaults, hurling pressurized brine orbs at intruders.",
+    "construct": "A brass-and-lodestone automaton engineered to hold the Stormspire bridges.",
+    "voidling": "Skittering horrors born from torn ley-lines that blink forward in packs.",
+    "seraphim": "An elite crucible sentinel wreathed in solar wards that fires volleys of starfire.",
+    "leviathan": "Coiled around the drowned altar, its tidal roar shakes the ancient vaults.",
+    "archon": "Forged to channel lightning from the upper firmament into a single fulgurite crown.",
+    "seraph": "Its wings fold space itself, singing hymns that unravel memory and stone.",
+    "hierophant": "Keeper of the hundredth seal, forging constellations from the ashes of fallen worlds."
+  },
+  "history_keep": 20
+}

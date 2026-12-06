@@ -1,0 +1,1381 @@
+{
+  "upgrades": [
+    {
+      "id": "fleetfoot",
+      "name": "Fleet Foot",
+      "desc": "Your steps cover more of the ash.",
+      "tags": [
+        "any"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "move_speed",
+          "op": "mul",
+          "value": 1.14
+        }
+      ],
+      "element": "wind"
+    },
+    {
+      "id": "long_stride",
+      "name": "Long Stride",
+      "desc": "The dash carries you farther through the crowd.",
+      "tags": [
+        "any"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "dash_speed",
+          "op": "mul",
+          "value": 1.18
+        }
+      ],
+      "element": "wind"
+    },
+    {
+      "id": "short_breath",
+      "name": "Short Breath",
+      "desc": "The dash is ready again sooner.",
+      "tags": [
+        "any"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "dash_cd",
+          "op": "mul",
+          "value": 0.88
+        }
+      ],
+      "element": "wind"
+    },
+    {
+      "id": "ash_ward",
+      "name": "Ash Ward",
+      "desc": "You can take one more hit.",
+      "tags": [
+        "any"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "max_hp",
+          "op": "add",
+          "value": 1
+        }
+      ],
+      "element": "steel"
+    },
+    {
+      "id": "glass_tempo",
+      "name": "Glass Tempo",
+      "desc": "You strike faster, and you are easier to break.",
+      "tags": [
+        "any"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "attack_interval_mult",
+          "op": "mul",
+          "value": 0.82
+        },
+        {
+          "stat": "max_hp",
+          "op": "add",
+          "value": -1
+        }
+      ],
+      "element": "blood"
+    },
+    {
+      "id": "thorn_mail",
+      "name": "Thorn Mail",
+      "desc": "Anything that cuts you is cut back.",
+      "tags": [
+        "any"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "thorn",
+          "op": "add",
+          "value": 1
+        }
+      ],
+      "element": "steel"
+    },
+    {
+      "id": "ember_wake",
+      "name": "Ember Wake",
+      "desc": "Your dash leaves a burning seam.",
+      "tags": [
+        "any"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "trail_time",
+          "op": "add",
+          "value": 0.48
+        },
+        {
+          "stat": "trail_damage",
+          "op": "add",
+          "value": 1
+        }
+      ],
+      "element": "fire"
+    },
+    {
+      "id": "crowd_sense",
+      "name": "Crowd Sense",
+      "desc": "You hit harder when they pack together.",
+      "tags": [
+        "any"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "crowd_bonus",
+          "op": "add",
+          "value": 0.18
+        }
+      ],
+      "element": "shadow"
+    },
+    {
+      "id": "keen_edge",
+      "name": "Keen Edge",
+      "desc": "Your weapon bites harder.",
+      "tags": [
+        "any"
+      ],
+      "max_rank": 2,
+      "effects": [
+        {
+          "stat": "dmg_mult",
+          "op": "add",
+          "value": 0.12
+        }
+      ],
+      "element": "steel"
+    },
+    {
+      "id": "calm_hands",
+      "name": "Calm Hands",
+      "desc": "After a hit, the circuit leaves you alone a little longer.",
+      "tags": [
+        "any"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "hurt_iframes",
+          "op": "add",
+          "value": 0.1
+        }
+      ],
+      "element": "frost"
+    },
+    {
+      "id": "twin_circuit",
+      "name": "Twin Circuit",
+      "desc": "Another blade joins the ring.",
+      "tags": [
+        "orbit"
+      ],
+      "max_rank": 2,
+      "effects": [
+        {
+          "stat": "orbit_count",
+          "op": "add",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "wide_orbit",
+      "name": "Wide Orbit",
+      "desc": "The ring reaches farther from your body.",
+      "tags": [
+        "orbit"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "orbit_radius",
+          "op": "add",
+          "value": 32
+        }
+      ]
+    },
+    {
+      "id": "fast_orbit",
+      "name": "Fast Orbit",
+      "desc": "The blades race around you.",
+      "tags": [
+        "orbit"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "orbit_speed",
+          "op": "mul",
+          "value": 1.26
+        }
+      ]
+    },
+    {
+      "id": "heavy_head",
+      "name": "Heavy Head",
+      "desc": "The slam covers more ground and comes down harder.",
+      "tags": [
+        "hammer"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "hammer_radius",
+          "op": "add",
+          "value": 34
+        },
+        {
+          "stat": "hammer_stun",
+          "op": "add",
+          "value": 0.1
+        },
+        {
+          "stat": "hammer_interval",
+          "op": "mul",
+          "value": 1.06
+        }
+      ]
+    },
+    {
+      "id": "second_crack",
+      "name": "Second Crack",
+      "desc": "A smaller slam follows the first.",
+      "tags": [
+        "hammer"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "hammer_echo",
+          "op": "add",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "guard_break",
+      "name": "Guard Break",
+      "desc": "What you slam stays planted.",
+      "tags": [
+        "hammer"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "hammer_stun",
+          "op": "add",
+          "value": 0.22
+        }
+      ]
+    },
+    {
+      "id": "fork",
+      "name": "Fork",
+      "desc": "The arc jumps through one more foe.",
+      "tags": [
+        "chain"
+      ],
+      "max_rank": 2,
+      "effects": [
+        {
+          "stat": "chain_jumps",
+          "op": "add",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "close_storm",
+      "name": "Close Storm",
+      "desc": "Packed foes are punished. A lone target is just a spark.",
+      "tags": [
+        "chain"
+      ],
+      "max_rank": 1,
+      "special": "close_storm"
+    },
+    {
+      "id": "ion_mark",
+      "name": "Ion Mark",
+      "desc": "Anyone the chain touches drags their feet.",
+      "tags": [
+        "chain"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "chain_slow",
+          "op": "add",
+          "value": 0.3
+        }
+      ]
+    },
+    {
+      "id": "long_reach",
+      "name": "Long Reach",
+      "desc": "Thrusts extend ahead of you.",
+      "tags": [
+        "lance"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "lance_length",
+          "op": "add",
+          "value": 52
+        }
+      ]
+    },
+    {
+      "id": "comet_line",
+      "name": "Comet Line",
+      "desc": "The dash cuts a wider, heavier road.",
+      "tags": [
+        "lance"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "lance_dash_width",
+          "op": "add",
+          "value": 20
+        },
+        {
+          "stat": "lance_dash_damage",
+          "op": "add",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "reprise",
+      "name": "Reprise",
+      "desc": "After you dash, the next thrust is immediate.",
+      "tags": [
+        "lance"
+      ],
+      "max_rank": 1,
+      "special": "reprise"
+    },
+    {
+      "id": "fan_spread",
+      "name": "Wide Fan",
+      "desc": "The cone opens wider.",
+      "tags": [
+        "fan"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "fan_arc",
+          "op": "add",
+          "value": 0.28
+        }
+      ]
+    },
+    {
+      "id": "pike_line",
+      "name": "Long Pike",
+      "desc": "The pierce shot flies faster.",
+      "tags": [
+        "pike"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "pike_speed",
+          "op": "mul",
+          "value": 1.16
+        }
+      ]
+    },
+    {
+      "id": "field_well",
+      "name": "Deep Field",
+      "desc": "The slow ring reaches farther.",
+      "tags": [
+        "field"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "field_radius",
+          "op": "add",
+          "value": 36
+        }
+      ]
+    },
+    {
+      "id": "burst_core",
+      "name": "Hot Core",
+      "desc": "The blast reaches a little farther.",
+      "tags": [
+        "burst"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "burst_radius",
+          "op": "add",
+          "value": 28
+        }
+      ]
+    },
+    {
+      "id": "fan_reach",
+      "name": "Long Cinders",
+      "desc": "The fan reaches farther.",
+      "tags": [
+        "fan"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "fan_range",
+          "op": "add",
+          "value": 36
+        }
+      ]
+    },
+    {
+      "id": "pike_weight",
+      "name": "Heavy Pike",
+      "desc": "The pike is broader and bites harder.",
+      "tags": [
+        "pike"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "pike_damage",
+          "op": "add",
+          "value": 1
+        },
+        {
+          "stat": "pike_radius",
+          "op": "add",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "id": "field_grip",
+      "name": "Deep Field",
+      "desc": "Foes held in the field are slowed more and hurt more.",
+      "tags": [
+        "field"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "field_hold",
+          "op": "add",
+          "value": 1
+        },
+        {
+          "stat": "field_slow",
+          "op": "add",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "burst_quick",
+      "name": "Short Fuse",
+      "desc": "The burst comes around sooner.",
+      "tags": [
+        "burst"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "burst_interval",
+          "op": "mul",
+          "value": 0.86
+        }
+      ]
+    },
+    {
+      "id": "boom_far",
+      "name": "Long Throw",
+      "desc": "Boomerangs fly farther out.",
+      "tags": [
+        "boomerang"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "boom_range",
+          "op": "add",
+          "value": 90
+        }
+      ]
+    },
+    {
+      "id": "boom_edge",
+      "name": "Honed Edge",
+      "desc": "Boomerangs cut harder and wider.",
+      "tags": [
+        "boomerang"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "boom_damage",
+          "op": "add",
+          "value": 1
+        },
+        {
+          "stat": "boom_radius",
+          "op": "add",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "id": "xbow_multi",
+      "name": "Twin Bolts",
+      "desc": "One more bolt per shot.",
+      "tags": [
+        "crossbow"
+      ],
+      "max_rank": 2,
+      "effects": [
+        {
+          "stat": "xbow_count",
+          "op": "add",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "xbow_quick",
+      "name": "Quick Crank",
+      "desc": "The crossbow reloads sooner.",
+      "tags": [
+        "crossbow"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "xbow_interval",
+          "op": "mul",
+          "value": 0.85
+        }
+      ]
+    },
+    {
+      "id": "bomb_big",
+      "name": "Big Powder",
+      "desc": "Blasts are wider.",
+      "tags": [
+        "bombs"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "bomb_radius",
+          "op": "add",
+          "value": 30
+        }
+      ]
+    },
+    {
+      "id": "bomb_more",
+      "name": "Second Bomb",
+      "desc": "One more bomb per throw.",
+      "tags": [
+        "bombs"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "bomb_count",
+          "op": "add",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "frost_reach",
+      "name": "Wide Chill",
+      "desc": "The nova reaches farther.",
+      "tags": [
+        "frost"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "frost_radius",
+          "op": "add",
+          "value": 40
+        }
+      ]
+    },
+    {
+      "id": "frost_bite",
+      "name": "Frostbite",
+      "desc": "Ice holds longer and the nova bites harder.",
+      "tags": [
+        "frost"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "frost_freeze",
+          "op": "add",
+          "value": 0.25
+        },
+        {
+          "stat": "frost_damage",
+          "op": "add",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "flame_wide",
+      "name": "Wide Blaze",
+      "desc": "The ring of fire burns wider.",
+      "tags": [
+        "flame"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "flame_width",
+          "op": "add",
+          "value": 26
+        }
+      ]
+    },
+    {
+      "id": "flame_hot",
+      "name": "White Heat",
+      "desc": "The fire burns hotter.",
+      "tags": [
+        "flame"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "flame_damage",
+          "op": "add",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "totem_reach",
+      "name": "Tall Totem",
+      "desc": "Totems zap farther.",
+      "tags": [
+        "totem"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "totem_range",
+          "op": "add",
+          "value": 80
+        }
+      ]
+    },
+    {
+      "id": "totem_long",
+      "name": "Deep Roots",
+      "desc": "Totems last longer and zap faster.",
+      "tags": [
+        "totem"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "totem_life",
+          "op": "add",
+          "value": 2.0
+        },
+        {
+          "stat": "totem_zap",
+          "op": "mul",
+          "value": 0.85
+        }
+      ]
+    },
+    {
+      "id": "scythe_reach",
+      "name": "Long Haft",
+      "desc": "The scythe reaches farther.",
+      "tags": [
+        "scythe"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "scythe_radius",
+          "op": "add",
+          "value": 36
+        }
+      ]
+    },
+    {
+      "id": "scythe_edge",
+      "name": "Grim Edge",
+      "desc": "The scythe cuts harder.",
+      "tags": [
+        "scythe"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "scythe_damage",
+          "op": "add",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "wolf_pack",
+      "name": "Pack Call",
+      "desc": "Another wolf joins.",
+      "tags": [
+        "wolves"
+      ],
+      "max_rank": 2,
+      "effects": [
+        {
+          "stat": "wolf_count",
+          "op": "add",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "wolf_fang",
+      "name": "Long Fangs",
+      "desc": "Wolves bite harder.",
+      "tags": [
+        "wolves"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "wolf_damage",
+          "op": "add",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "kindle",
+      "name": "Kindle",
+      "desc": "Your hits set foes alight. They burn for 2 s.",
+      "tags": [
+        "any"
+      ],
+      "element": "fire",
+      "icon": 29,
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "burn",
+          "op": "add",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "pyre_heart",
+      "name": "Pyre Heart",
+      "desc": "Your hits set foes alight, and the fire bites harder.",
+      "tags": [
+        "any"
+      ],
+      "element": "fire",
+      "icon": 115,
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "burn",
+          "op": "add",
+          "value": 1
+        },
+        {
+          "stat": "burn_dmg",
+          "op": "add",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "cinder_burst",
+      "name": "Cinder Burst",
+      "desc": "Foes you set alight burst when they fall.",
+      "tags": [
+        "any"
+      ],
+      "element": "fire",
+      "icon": 237,
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "burn",
+          "op": "add",
+          "value": 1
+        },
+        {
+          "stat": "burn_pop",
+          "op": "add",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "chill_touch",
+      "name": "Chill Touch",
+      "desc": "Your hits slow foes for a moment.",
+      "tags": [
+        "any"
+      ],
+      "element": "frost",
+      "icon": 128,
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "chill",
+          "op": "add",
+          "value": 0.6
+        }
+      ]
+    },
+    {
+      "id": "shatter",
+      "name": "Shatter",
+      "desc": "Frozen or stunned foes take 2 more from each hit.",
+      "tags": [
+        "any"
+      ],
+      "element": "frost",
+      "icon": 102,
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "shatter",
+          "op": "add",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "cold_blood",
+      "name": "Cold Blood",
+      "desc": "Your hits slow a little, and hurt grace lasts longer.",
+      "tags": [
+        "any"
+      ],
+      "element": "frost",
+      "icon": 126,
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "chill",
+          "op": "add",
+          "value": 0.3
+        },
+        {
+          "stat": "hurt_iframes",
+          "op": "add",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": "static_charge",
+      "name": "Static Charge",
+      "desc": "Every 6th hit arcs to a nearby foe.",
+      "tags": [
+        "any"
+      ],
+      "element": "shock",
+      "icon": 130,
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "static",
+          "op": "add",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "overload",
+      "name": "Overload",
+      "desc": "Your hits build static, and its arcs jump farther and bite harder.",
+      "tags": [
+        "any"
+      ],
+      "element": "shock",
+      "icon": 125,
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "static",
+          "op": "add",
+          "value": 1
+        },
+        {
+          "stat": "static_dmg",
+          "op": "add",
+          "value": 1
+        },
+        {
+          "stat": "static_jumps",
+          "op": "add",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "conductor",
+      "name": "Conductor",
+      "desc": "You strike a little faster.",
+      "tags": [
+        "any"
+      ],
+      "element": "shock",
+      "icon": 114,
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "attack_interval_mult",
+          "op": "mul",
+          "value": 0.9
+        }
+      ]
+    },
+    {
+      "id": "leech",
+      "name": "Leech",
+      "desc": "Every 30 kills give back one heart.",
+      "tags": [
+        "any"
+      ],
+      "element": "blood",
+      "icon": 127,
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "leech",
+          "op": "add",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "frenzy",
+      "name": "Frenzy",
+      "desc": "At half health or less, you hit 25% harder.",
+      "tags": [
+        "any"
+      ],
+      "element": "blood",
+      "icon": 115,
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "frenzy",
+          "op": "add",
+          "value": 0.25
+        }
+      ]
+    },
+    {
+      "id": "blood_pact",
+      "name": "Blood Pact",
+      "desc": "Two more hearts. You strike a little slower.",
+      "tags": [
+        "any"
+      ],
+      "element": "blood",
+      "icon": 29,
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "max_hp",
+          "op": "add",
+          "value": 2
+        },
+        {
+          "stat": "attack_interval_mult",
+          "op": "mul",
+          "value": 1.08
+        }
+      ]
+    },
+    {
+      "id": "execute",
+      "name": "Executioner",
+      "desc": "Foes below 12% health fall to your next hit. Bosses do not.",
+      "tags": [
+        "any"
+      ],
+      "element": "shadow",
+      "icon": 106,
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "execute",
+          "op": "add",
+          "value": 0.12
+        }
+      ]
+    },
+    {
+      "id": "ambush",
+      "name": "Ambush",
+      "desc": "Your first hit on each foe deals 2 more.",
+      "tags": [
+        "any"
+      ],
+      "element": "shadow",
+      "icon": 104,
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "ambush",
+          "op": "add",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "shade_step",
+      "name": "Shade Step",
+      "desc": "Dash grace lasts longer, and the dash returns sooner.",
+      "tags": [
+        "any"
+      ],
+      "element": "shadow",
+      "icon": 121,
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "dash_iframes",
+          "op": "add",
+          "value": 0.06
+        },
+        {
+          "stat": "dash_cd",
+          "op": "mul",
+          "value": 0.92
+        }
+      ]
+    },
+    {
+      "id": "iron_skin",
+      "name": "Iron Skin",
+      "desc": "One more heart.",
+      "tags": [
+        "any"
+      ],
+      "element": "steel",
+      "icon": 96,
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "max_hp",
+          "op": "add",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "whetstone",
+      "name": "Whetstone",
+      "desc": "Your weapon bites a little harder.",
+      "tags": [
+        "any"
+      ],
+      "element": "steel",
+      "icon": 103,
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "dmg_mult",
+          "op": "add",
+          "value": 0.08
+        }
+      ]
+    },
+    {
+      "id": "tailwind",
+      "name": "Tailwind",
+      "desc": "You move faster and the dash returns sooner.",
+      "tags": [
+        "any"
+      ],
+      "element": "wind",
+      "icon": 116,
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "move_speed",
+          "op": "mul",
+          "value": 1.08
+        },
+        {
+          "stat": "dash_cd",
+          "op": "mul",
+          "value": 0.94
+        }
+      ]
+    },
+    {
+      "id": "magnet",
+      "name": "Lodestone",
+      "desc": "Coins fly to you from farther away.",
+      "tags": [
+        "any"
+      ],
+      "element": "gold",
+      "icon": 249,
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "pickup",
+          "op": "add",
+          "value": 70
+        }
+      ]
+    },
+    {
+      "id": "coin_sense",
+      "name": "Coin Sense",
+      "desc": "Foes drop more coins.",
+      "tags": [
+        "any"
+      ],
+      "element": "gold",
+      "icon": 225,
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "coin_find",
+          "op": "add",
+          "value": 0.2
+        }
+      ]
+    },
+    {
+      "id": "arm_fan",
+      "name": "Take the Fan",
+      "desc": "Swap to the Cinder Fan for this run.",
+      "tags": [
+        "any"
+      ],
+      "max_rank": 1,
+      "special": "arm:fan"
+    },
+    {
+      "id": "arm_pike",
+      "name": "Take the Pike",
+      "desc": "Swap to the Ash Pike for this run.",
+      "tags": [
+        "any"
+      ],
+      "max_rank": 1,
+      "special": "arm:pike"
+    },
+    {
+      "id": "arm_field",
+      "name": "Take the Field",
+      "desc": "Swap to the Slow Field for this run.",
+      "tags": [
+        "any"
+      ],
+      "max_rank": 1,
+      "special": "arm:field"
+    },
+    {
+      "id": "arm_burst",
+      "name": "Take the Burst",
+      "desc": "Swap to the Ember Burst for this run.",
+      "tags": [
+        "any"
+      ],
+      "max_rank": 1,
+      "special": "arm:burst"
+    },
+    {
+      "id": "chakram_edge",
+      "name": "Solar Edge",
+      "desc": "Sun Chakram bounces to one more foe and cuts harder.",
+      "tags": [
+        "chakram"
+      ],
+      "max_rank": 2,
+      "effects": [
+        {
+          "stat": "chakram_bounces",
+          "op": "add",
+          "value": 1
+        },
+        {
+          "stat": "chakram_damage",
+          "op": "add",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "chakram_split",
+      "name": "Twin Corona",
+      "desc": "One more solar disc per throw.",
+      "tags": [
+        "chakram"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "chakram_count",
+          "op": "add",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "glaive_weight",
+      "name": "Moonsteel Edge",
+      "desc": "Crescent Glaive reaches farther and cuts harder.",
+      "tags": [
+        "glaive"
+      ],
+      "max_rank": 2,
+      "effects": [
+        {
+          "stat": "glaive_radius",
+          "op": "add",
+          "value": 24
+        },
+        {
+          "stat": "glaive_damage",
+          "op": "add",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "glaive_spin",
+      "name": "Lunar Echo",
+      "desc": "Crescent Glaive swings faster and wider.",
+      "tags": [
+        "glaive"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "glaive_interval",
+          "op": "mul",
+          "value": 0.85
+        },
+        {
+          "stat": "glaive_arc",
+          "op": "add",
+          "value": 0.35
+        }
+      ]
+    },
+    {
+      "id": "sentinel_coil",
+      "name": "High-Voltage Coil",
+      "desc": "Aether Sentinel fires faster and hits harder.",
+      "tags": [
+        "sentinel"
+      ],
+      "max_rank": 2,
+      "effects": [
+        {
+          "stat": "sentinel_damage",
+          "op": "add",
+          "value": 1
+        },
+        {
+          "stat": "sentinel_interval",
+          "op": "mul",
+          "value": 0.9
+        }
+      ]
+    },
+    {
+      "id": "sentinel_overclock",
+      "name": "Twin Spire",
+      "desc": "Aether Sentinel fires one more beam per pulse.",
+      "tags": [
+        "sentinel"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "sentinel_beams",
+          "op": "add",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "meteor_mass",
+      "name": "Dense Core",
+      "desc": "Starfall blasts cover more ground and hit harder.",
+      "tags": [
+        "meteor"
+      ],
+      "max_rank": 2,
+      "effects": [
+        {
+          "stat": "meteor_radius",
+          "op": "add",
+          "value": 22
+        },
+        {
+          "stat": "meteor_damage",
+          "op": "add",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "meteor_shower",
+      "name": "Binary Comet",
+      "desc": "One more comet falls each cycle.",
+      "tags": [
+        "meteor"
+      ],
+      "max_rank": 1,
+      "effects": [
+        {
+          "stat": "meteor_count",
+          "op": "add",
+          "value": 1
+        }
+      ]
+    }
+  ]
+}

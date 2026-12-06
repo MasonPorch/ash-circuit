@@ -1,0 +1,2 @@
+Vendored from https://github.com/godot-sdk-integrations/godot-google-play-billing v3.3.0 (MIT).
+Local change: export_plugin.gd only injects the AAR into Gradle builds, so a plain APK preset still exports.

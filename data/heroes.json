@@ -1,0 +1,165 @@
+{
+  "heroes": [
+    {
+      "id": "knight",
+      "name": "The Knight",
+      "title": "Keeper of the Circuit",
+      "weapon": "orbit",
+      "rule": "start",
+      "need": 0,
+      "unlock": "Yours from the first step.",
+      "trait": "Steady",
+      "desc": "No strengths, no weaknesses. Wears your armour and cape colours.",
+      "effects": [],
+      "cosmetics": true
+    },
+    {
+      "id": "ranger",
+      "name": "Wren",
+      "title": "Ranger of the Ash Road",
+      "weapon": "crossbow",
+      "rule": "stage",
+      "need": 10,
+      "unlock": "Clear stage 10.",
+      "trait": "Light Feet",
+      "desc": "Moves 6% faster and pulls coins from 50 farther. Starts with the Ash Crossbow.",
+      "effects": [
+        {
+          "stat": "move_speed",
+          "op": "mul",
+          "value": 1.06
+        },
+        {
+          "stat": "pickup",
+          "op": "add",
+          "value": 50
+        }
+      ]
+    },
+    {
+      "id": "sage",
+      "name": "Sage of Cinders",
+      "title": "Last Keeper of the Forge",
+      "weapon": "fan",
+      "rule": "stage",
+      "need": 20,
+      "unlock": "Clear stage 20.",
+      "trait": "Kindled",
+      "desc": "Every hit sets foes alight, but one heart fewer. Starts with the Cinder Fan.",
+      "effects": [
+        {
+          "stat": "burn",
+          "op": "add",
+          "value": 1
+        },
+        {
+          "stat": "max_hp",
+          "op": "add",
+          "value": -1
+        }
+      ]
+    },
+    {
+      "id": "valkyrie",
+      "name": "Brynn",
+      "title": "Valkyrie of the Spire",
+      "weapon": "pike",
+      "rule": "boss",
+      "need": 3,
+      "unlock": "Defeat 3 bosses.",
+      "trait": "Shieldmaiden",
+      "desc": "One more heart, and the dash returns 8% sooner. Starts with the Ash Pike.",
+      "effects": [
+        {
+          "stat": "max_hp",
+          "op": "add",
+          "value": 1
+        },
+        {
+          "stat": "dash_cd",
+          "op": "mul",
+          "value": 0.92
+        }
+      ]
+    },
+    {
+      "id": "reaper",
+      "name": "Mordo",
+      "title": "Reaper of the Void",
+      "weapon": "scythe",
+      "rule": "stage",
+      "need": 40,
+      "unlock": "Clear stage 40.",
+      "trait": "Last Rites",
+      "desc": "Foes below 8% health fall to his next hit (never bosses), but he moves 5% slower. Starts with the Reaper Scythe.",
+      "effects": [
+        {
+          "stat": "execute",
+          "op": "add",
+          "value": 0.08
+        },
+        {
+          "stat": "move_speed",
+          "op": "mul",
+          "value": 0.95
+        }
+      ]
+    },
+    {
+      "id": "warden_hero",
+      "name": "Thane",
+      "title": "Warden of the Reliquary",
+      "weapon": "chakram",
+      "rule": "stage",
+      "need": 60,
+      "unlock": "Clear stage 60.",
+      "trait": "Bastion Oath",
+      "desc": "One more heart and cuts back foes that touch him, but moves 4% slower. Starts with the Sun Chakram.",
+      "effects": [
+        {
+          "stat": "max_hp",
+          "op": "add",
+          "value": 1
+        },
+        {
+          "stat": "thorn",
+          "op": "add",
+          "value": 1
+        },
+        {
+          "stat": "move_speed",
+          "op": "mul",
+          "value": 0.96
+        }
+      ]
+    },
+    {
+      "id": "astrologer",
+      "name": "Lyra",
+      "title": "Seer of the Astral Crucible",
+      "weapon": "meteor",
+      "rule": "boss",
+      "need": 8,
+      "unlock": "Defeat 8 bosses.",
+      "trait": "Starlit Grace",
+      "desc": "Pulls coins from 45 farther, finds 12% more coins, and dash returns 6% sooner. Starts with Starfall.",
+      "effects": [
+        {
+          "stat": "pickup",
+          "op": "add",
+          "value": 45
+        },
+        {
+          "stat": "coin_find",
+          "op": "add",
+          "value": 0.12
+        },
+        {
+          "stat": "dash_cd",
+          "op": "mul",
+          "value": 0.94
+        }
+      ]
+    }
+  ]
+}

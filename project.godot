@@ -1,0 +1,56 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+
+config/name="Ash Circuit"
+config/quit_on_go_back=false
+config/description="One knight, one field, one thumb."
+config/version="1.8.0"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.5", "GL Compatibility")
+boot_splash/bg_color=Color(0.118, 0.071, 0.094, 1)
+boot_splash/image="res://icon.png"
+boot_splash/fullsize=false
+boot_splash/use_filter=false
+config/icon="res://icon.png"
+
+[autoload]
+
+Palette="*res://scripts/palette.gd"
+Fonts="*res://scripts/fonts.gd"
+ArtBank="*res://scripts/art_bank.gd"
+ContentDB="*res://scripts/content_db.gd"
+SaveManager="*res://scripts/save_manager.gd"
+AuthService="*res://scripts/auth_service.gd"
+AudioDirector="*res://scripts/audio_director.gd"
+IAPService="*res://scripts/iap_service.gd"
+AdsService="*res://scripts/ads_service.gd"
+Game="*res://scripts/game.gd"
+
+[display]
+
+window/size/viewport_width=1080
+window/size/viewport_height=1920
+window/size/window_width_override=1080
+window/size/window_height_override=1920
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep_width"
+window/handheld/orientation=1
+window/size/resizable=true
+
+[input_devices]
+
+pointing/emulate_mouse_from_touch=false
+pointing/emulate_touch_from_mouse=false
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+textures/canvas_textures/default_texture_filter=0
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.07, 0.045, 0.05, 1)
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/GodotGooglePlayBilling/plugin.cfg")

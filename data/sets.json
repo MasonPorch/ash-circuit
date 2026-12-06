@@ -1,0 +1,275 @@
+{
+  "sets": [
+    {
+      "element": "fire",
+      "label": "FIRE",
+      "color": "e84537",
+      "tiers": [
+        {
+          "need": 2,
+          "name": "Smolder",
+          "desc": "Burns bite 1 harder.",
+          "effects": [
+            {
+              "stat": "burn_dmg",
+              "op": "add",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "need": 3,
+          "name": "Wildfire",
+          "desc": "Burning foes burst when they fall, and the fire jumps to a neighbour.",
+          "effects": [
+            {
+              "stat": "burn_pop",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "stat": "burn_spread",
+              "op": "add",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "element": "frost",
+      "label": "FROST",
+      "color": "9bd4ff",
+      "tiers": [
+        {
+          "need": 2,
+          "name": "Cold Snap",
+          "desc": "Slows last longer; stunned foes take 1 more.",
+          "effects": [
+            {
+              "stat": "chill",
+              "op": "add",
+              "value": 0.3
+            },
+            {
+              "stat": "shatter",
+              "op": "add",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "need": 3,
+          "name": "Permafrost",
+          "desc": "Every 5th hit freezes a foe (never a boss).",
+          "effects": [
+            {
+              "stat": "freeze_every",
+              "op": "add",
+              "value": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "element": "shock",
+      "label": "SHOCK",
+      "color": "75e3ff",
+      "tiers": [
+        {
+          "need": 2,
+          "name": "Live Wire",
+          "desc": "Static arcs every 4th hit.",
+          "effects": [
+            {
+              "stat": "static_fast",
+              "op": "add",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "need": 3,
+          "name": "Thunderhead",
+          "desc": "Static jumps 2 more and bites 1 harder.",
+          "effects": [
+            {
+              "stat": "static_jumps",
+              "op": "add",
+              "value": 2
+            },
+            {
+              "stat": "static_dmg",
+              "op": "add",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "element": "blood",
+      "label": "BLOOD",
+      "color": "c0392b",
+      "tiers": [
+        {
+          "need": 2,
+          "name": "Thirst",
+          "desc": "Leech every 20 kills instead of 30.",
+          "effects": [
+            {
+              "stat": "leech_fast",
+              "op": "add",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "need": 3,
+          "name": "Crimson Pact",
+          "desc": "One more heart, and Frenzy is stronger.",
+          "effects": [
+            {
+              "stat": "max_hp",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "stat": "frenzy",
+              "op": "add",
+              "value": 0.1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "element": "shadow",
+      "label": "SHADOW",
+      "color": "9b4ca3",
+      "tiers": [
+        {
+          "need": 2,
+          "name": "Dusk",
+          "desc": "Ambush deals 1 more.",
+          "effects": [
+            {
+              "stat": "ambush",
+              "op": "add",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "need": 3,
+          "name": "Eclipse",
+          "desc": "Executioner reaches 18%.",
+          "effects": [
+            {
+              "stat": "execute",
+              "op": "add",
+              "value": 0.06
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "element": "steel",
+      "label": "STEEL",
+      "color": "c0cbdc",
+      "tiers": [
+        {
+          "need": 2,
+          "name": "Tempered",
+          "desc": "One more thorn.",
+          "effects": [
+            {
+              "stat": "thorn",
+              "op": "add",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "need": 3,
+          "name": "Bastion",
+          "desc": "One more heart and longer hurt grace.",
+          "effects": [
+            {
+              "stat": "max_hp",
+              "op": "add",
+              "value": 1
+            },
+            {
+              "stat": "hurt_iframes",
+              "op": "add",
+              "value": 0.08
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "element": "wind",
+      "label": "WIND",
+      "color": "8fd694",
+      "tiers": [
+        {
+          "need": 2,
+          "name": "Gale",
+          "desc": "You move 6% faster.",
+          "effects": [
+            {
+              "stat": "move_speed",
+              "op": "mul",
+              "value": 1.06
+            }
+          ]
+        },
+        {
+          "need": 3,
+          "name": "Cyclone",
+          "desc": "The dash returns much sooner; coins come from farther.",
+          "effects": [
+            {
+              "stat": "dash_cd",
+              "op": "mul",
+              "value": 0.85
+            },
+            {
+              "stat": "pickup",
+              "op": "add",
+              "value": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "element": "gold",
+      "label": "GOLD",
+      "color": "f5c542",
+      "tiers": [
+        {
+          "need": 2,
+          "name": "Midas",
+          "desc": "More coins, pulled from farther.",
+          "effects": [
+            {
+              "stat": "coin_find",
+              "op": "add",
+              "value": 0.15
+            },
+            {
+              "stat": "pickup",
+              "op": "add",
+              "value": 40
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

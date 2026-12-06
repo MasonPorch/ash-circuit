@@ -1,0 +1,135 @@
+{
+  "modes": [
+    {
+      "id": "endless",
+      "name": "Endless",
+      "need_stage": 10,
+      "unlock": "Clear stage 10.",
+      "desc": "No clock and no exit. Foes grow tougher every minute and a boss comes every 2.5 minutes. How long can you last?"
+    },
+    {
+      "id": "daily",
+      "name": "Daily Run",
+      "need_stage": 5,
+      "unlock": "Clear stage 5.",
+      "desc": "One stage, one rule and one weapon, picked by the date. Same for the whole day. First clear each day pays 50% more ash."
+    },
+    {
+      "id": "bossrush",
+      "name": "Boss Rush",
+      "need_bosses": 3,
+      "unlock": "Defeat 3 bosses.",
+      "desc": "Every boss you have beaten, back to back. A draft before the first and after each one. One life."
+    },
+    {
+      "id": "trial",
+      "name": "Weekly Trial",
+      "need_stage": 12,
+      "unlock": "Clear stage 12.",
+      "desc": "A new twist every week, in three tiers. Each tier pays a one-time ash prize per week."
+    }
+  ],
+  "trials": [
+    {
+      "id": "glass",
+      "name": "Glass Circuit",
+      "desc": "You have two hearts, whatever you wear. Ash x2.",
+      "max_hp_set": 2,
+      "ash_mult": 2.0
+    },
+    {
+      "id": "parade",
+      "name": "Elite Parade",
+      "desc": "Most foes carry an affix, and elites come twice as often.",
+      "affix_chance": 0.55,
+      "elite_mult": 2.0,
+      "ash_mult": 1.5
+    },
+    {
+      "id": "swarm",
+      "name": "The Swarm",
+      "desc": "Half again as many foes, arriving faster, but each is weaker.",
+      "cap_mult": 1.5,
+      "interval_mult": 0.62,
+      "foe_hp_mult": 0.6,
+      "ash_mult": 1.5
+    },
+    {
+      "id": "gauntlet",
+      "name": "Twin Crowns",
+      "desc": "The stage ends with two bosses, one after the other.",
+      "twin_boss": true,
+      "ash_mult": 1.6
+    },
+    {
+      "id": "marathon",
+      "name": "Marathon",
+      "desc": "The stage runs twice as long. Ash x1.5.",
+      "clear_mult": 2.0,
+      "ash_mult": 1.5
+    },
+    {
+      "id": "tempest_trial",
+      "name": "Stormfront",
+      "desc": "Foes arrive 25% faster and carry more affixes. Ash x1.75.",
+      "interval_mult": 0.75,
+      "affix_chance": 0.45,
+      "ash_mult": 1.75
+    },
+    {
+      "id": "astral_trial",
+      "name": "Crucible Wrath",
+      "desc": "Two bosses guard the exit and foes have +25% health. Ash x2.0.",
+      "twin_boss": true,
+      "foe_hp_mult": 1.25,
+      "ash_mult": 2.0
+    }
+  ],
+  "trial_tiers": [
+    {
+      "name": "Bronze",
+      "stage": 12,
+      "prize": 120
+    },
+    {
+      "name": "Silver",
+      "stage": 30,
+      "prize": 240
+    },
+    {
+      "name": "Gold",
+      "stage": 48,
+      "prize": 400
+    }
+  ],
+  "endless": {
+    "biome_stages": [
+      8,
+      18,
+      28,
+      38,
+      48,
+      58,
+      68,
+      78,
+      88,
+      98
+    ],
+    "boss_every": 150.0,
+    "wave_len": 40.0,
+    "draft_times": [
+      25,
+      60,
+      100,
+      145,
+      195,
+      250,
+      310,
+      375,
+      445,
+      520,
+      600,
+      690
+    ]
+  }
+}
